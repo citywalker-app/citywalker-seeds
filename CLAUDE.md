@@ -4,9 +4,10 @@ Public repo. Region seeds for CityWalker — each seed divides a city into
 walkable regions (districts, boroughs, clusters) so the app can show which
 parts the user has covered.
 
-The Android app downloads `region_seeds.json` from this repo's `main` branch
-every 24 hours and caches it, with a bundled fallback. **Pushing to `main`
-ships to every user on their next refresh — there is no staging.**
+The Android and iOS apps download `region_seeds.json` from this repo's `main`
+branch and cache it, with a bundled fallback. They check for a newer one at
+most every 5 minutes (a conditional GET, at app open and before Add City), so
+**pushing to `main` reaches every user within minutes — there is no staging.**
 
 ## Layout
 
