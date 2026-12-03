@@ -1,0 +1,92 @@
+{
+  "id": "vientiane_la",
+  "name": "Vientiane",
+  "countryCode": "LA",
+  "aliases": [
+    "ວຽງຈັນ",
+    "Viangchan",
+    "City of Vientiane",
+    "Vientiane Capital"
+  ],
+  "centerLat": 17.921113,
+  "centerLng": 102.638714,
+  "radiusKm": 32.26,
+  "regions": [
+    {
+      "id": 1,
+      "name": "Chanthabuly (ຈັນທະບູລີ)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 17.9551161,
+        "maxLat": 18.0384886,
+        "minLng": 102.5822493,
+        "maxLng": 102.6306971
+      },
+      "encodedPolyline": "oj~lBarbqRcD_LiByNAG]qCAEeAmDeLcI}HiH{GwH}AyEMqCj@uDj@yBc@gFuEoIuE}IkPcEkJsCmNeFGC{@_@dHuKrI}HCuFqGkEaJuH{EkIcHmN|@oJ`CcAz@a@lBy@fAe@dHsBjA[??hBo@vDqA~CgAj@i@fB_BzBsBjIuHfKiR|WPxb@~A`DQ~Ls@lBd@tP~D~G~ATWjH}IdKsLtNtEtNlEvH|BbCmG|@_Fd@FrAoGzA_E`Oo@|IEhDAlQRdEF\\Hh@jAf@BTVhGdEzG~DnGbD~HlCbIxCLDH@rFrA~Ct@l@FtBR`E^bDBZb@vJdM|@tAl@z@lAlBdAc@r@WTrA\\vApBdC|AzARP|@r@bBzBNMhB_Bj@[RMbAUzBURClACT|ALf@J^\\hAhAnCf@r@VZ@BFDlAdANLjCpBdAr@|EhDbA`AjBhBhG`IbIxKhE~F`IvMj@~@|JpOyAdB}Ptd@sa@aQuEyAmBi@sAl@q@fCsAf@u@`@uE`CcE@}C}@e@OkDmD??m@k@wCoCcG@eGuBiCKgCKe@MqEmAeG_DuIwGyDgCkFkD_@YaI}FeGmDqGBqEVq@DeIl@uHnEYTkJjHaCNwBaDoCkAcHBsD~AcAdAYTMb@Jj@\\T?f@w@Xg@WYmAWk@c@P}@^uAv@{@pCUp@jDpH@BdBpCHLdBpC?@rIxN~CtFhD~FhD|DlJe@l@ClF_@fEo@|@nTBR`BfMlBlHcFJ_HpD}DzCwErDKHAAmKgEuCtBmBLsGuDaDxEyKhBuGeEuCkDy@cAcEqFgF`DmE@eMoAmGZqF|AyEpCeIdGyKfG_VvH"
+    },
+    {
+      "id": 2,
+      "name": "Hadxayfong (ຫາດຊາຍຟອງ)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 17.803142,
+        "maxLat": 18.0205458,
+        "minLng": 102.588521,
+        "maxLng": 102.918316
+      },
+      "encodedPolyline": "au|kBgycqRaOaB_SkF_QaEmMeDuT}E_KoEsPuGgRiMqJgGgR_IsPqHgRgJ_MsDyMcEaSuGmQeDmQi@_O?qQgE~DmPj@gQ?sI{B{F{@GwE_@uGkC}OmF{DWuKu@uB}@e@SuF_CvB_Id@}H`DqCpPeMpByCxOoUoLoFmUa@sJhBsIiCcHaBUC_MkAsG_Dk@WQkFxHqMpIqIrDj@xRtChMEdB?B??AEoBOaIKeF_Lv@gUcAPsPqDe@cGw@{L_B_C[EaAiFqhAhD{mAz@ukAkSedBaDqt@iZgj@oXmOkUcOiOcIk[_S}SqRwPsNaMiMsQkOkQwQiQwQoRcR}QgS{OwRaK{PoRo_@iE_MeJoWaK{Wcq@{t@qSyQAc@Qi@]c@a@OoCKg@@}@TMEAg@R[pBWl@u@\\gADm@Y}@m@SuBJwAGi@QUOIUJsBc@gAFsAH]`@c@J_@B[Ic@FeAZkCjAuCF]Bc@?y@c@aA}@W_AZi@Am@[a@GgA@m@Eg@m@o@[oADOOSq@w@Bm@B}@g@Ng@T_Aw@m@q@d@KGb@{AeB_F}@k@Ic@lAmAh@oBb@_CmBmBiAcAaFOuB]yCeAm@Qq@k@QeANaBKy@c@yA}@kDcBaFq@BUY@sA}Ag@eAu@cBoAWcBBo@_@_BQw@GmAe@[Q_@qAsA{@rAk@l@m@MGm@b@wAV{@M_Ak@{@m@U}@QaADc@Xo@CSa@?u@UkAeAg@u@Dg@JQIYw@o@kADYgUUgHwIsNk_@gMmWqYuk@sK}b@P{AOyA@a@l@[dCEGw@[c@aAM[q@BSj@[d@m@AiAa@Y_ATa@Hm@SHi@Vi@p@Y~Bh@jACp@[Hm@L[d@OhA\\v@DfA_@`@@^z@`CvBfADd@T|BK~@q@Z_Bb@wAxB{At@E\\\\CZiAbAUj@Fr@j@GrA{@rAQ~Ak@f@M`BXdCoBvAiANm@[q@Y{@Bu@Eq@JgBPKf@XhAHxA]v@k@Us@w@KKWJa@h@o@r@_Av@Cz@CpAi@vAa@y@iBuCMOKXq@jAG`Ca@\\}AYqAyBi@Qo@Fi@TYXs@SuASc@l@oBMeB{ASy@q@ZeAi@kBiBCgBiAs@A_B@Im@x@kABcBa@iAIc@`@K~@EgAcC_BgA_B@eArAk@i@`@iBl@iCcAgAgAqCi@}@FuBVyCl@mDt@yBJeCToETc@l@LpAx@hCVvBE~Bd@vC|@~@d@pAb@nAH`AU`@eAO_CWgAu@QqBpAeAT{@MqAcAa@_BH_An@oAr@U~B_@jBmAnBwBv@kBd@_Al@W`@FPZL`Bd@jB`ApAvA`AxAh@hAAlAe@|@i@f@?NfAv@Ll@k@jBmE|@oBh@i@vA_@Dk@]_AgBOuBeAmBOuBkAiCwB?YVk@tByAN_As@sA}FsBcANuAlAiA~@qBz@gBRgAkAeAyBH{A|BaDN_@F_BuAOcA[yBqBeCcBsBs@gDk@q@o@OeAX_BPcBn@yBr@eBbAwAfAs@fAStAt@bAn@~ANv@e@NmBVaAb@MhAVAoAiAeA?w@l@o@Py@cA_@kAf@oAx@u@I?]l@y@hAgDr@QxADr@SJsAo@i@q@eAWgAx@cAJuBi@qAmBcCgCq@sBUoBQuA_A}Au@kAL_BVw@nAs@~@a@MSaASyAIyBh@w@^w@rAW`@gA[eCDqBo@wBw@aBk@kBMoCBgBXk@`AInAElDsAbB_BrAs@zAE`BHnAb@`BrAnAj@b@pAHpAf@`AxA_Ad@cBTcBo@}AmAeB}BgAu@a@WmAn@kAdAoA~@eAHiBYaALYxAHtAa@dA}Al@kAh@yADcAa@mBSi@ZMt@J|@r@t@v@dA`@vAPr@s@n@eAdA_Ar@_A^eATIXz@d@j@dAI\\}@LaAq@{Aq@_AY}Aa@oBmAoBoBeBg@g@Be@v@Y|AWtA_ATeBY_BSgAq@iAaB[q@g@@k@~@UzA_@|AGbAg@dAcA]y@Wc@A_BRoAW}@mAQkAf@aADUWNu@TkAGeAi@{@{@o@{Aj@Sp@g@NYUEiASaAMwAGoAGeALuAPeAr@_A~Aq@`A}@rAk@z@A~@t@hAf@x@`A|@z@dANbA]VkAd@iBH}BEoAIwAUcAwBHe@IM{@@aA`@]t@UbAEb@Yj@iARm@l@gAj@_@m@gA?k@Ro@nAm@p@eAo@aAgAU_DkAoCu@YYAe@^y@~A_Dv@y@bAm@fAY~@a@PgAE{@i@k@Qm@Lo@b@]p@FnBl@|Cv@vAVn@Mn@Uj@mBe@{B]y@\\wAz@kBt@Ur@Vp@X`ACzXoHlLnUxT|_@~GxOdEjNfFvQrFtNlBbRhGlm@bBtWbCh]nCp_@nCnUhH`d@dCdPlKnUfF|SxKrM`J`O`S~StRdSrP~SjRlU|PtQlJvNl]pe@lKfPlJzRhB~E|DlKdCxLHjQUp\\IdV?vNv@dPbDjNrE~PjIdVbLdSdNvNbKbInMrGnHrCnHtCpN~DnUnFfYbFzNjExKhEpOfGvSjNbTxObLbOjJhNbJnOhInRzM|_@xDlP~D|ExIlIxE`ExCtGjCjIlCjSdDf^lC|p@n@x]tB`Xt@vJpBbWvExX`Kzc@~FtQjGhMlKjSlKdNfPvMjGjF~LhJrJvFlMxFfPfGlMfDxMpA~NxCrNt@xOKlKsAfLkC~DcAjCyCxGoEzImLxMgTxMkPxQ}R`WiWjIgGlIoElI[rH`BrRtJ~P~KxQvM`OzSjIdQlCnO?pUXhWYnReDzLmGxPsLrNsXd[a_@l`@sPhPq[hUeT~WcNzVsFdN_ExP_ArQ?vW|FlQaAhLiA`XY|\\q@p_@yAxPmCjVqD`YsF`RsHrKsNlL_QpH{MdDeJL"
+    },
+    {
+      "id": 3,
+      "name": "Sikhottabong (ສີໂຄດຕະບອງ)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 17.9584433,
+        "maxLat": 18.039084,
+        "minLng": 102.3591126,
+        "maxLng": 102.6081603
+      },
+      "encodedPolyline": "syamBm_woRuCiOyCwLwBmWKoYx@_MVqDvBud@lF}h@dB}TrAcu@z@__@tA__@fAwXxC{WrCod@zDc^nCw\\h@e]lCq\\fCsk@|@a\\jD_p@hCub@hBo^jBiYx@ez@Ta^?mi@XoXM_a@KgZH_VJk_@Eqd@G{Qp@uJnA_YaQac@aAsG@_Q|@ieB`AmfBAiBEqBQaCqCiXLqDvSue@zGvH|HhHdLbIdAlD@D\\pC@FhBxNbD~K~UwHxKgGdIeGxEqCpF}AlG[dMnAlEAfFaDbEpFx@bAtCjDtGdExKiB`DyErGtDlBMtCuBlKfE@@JIvEsD|D{C~GqDbFKmBmHaBgMCS}@oTgEn@mF^m@BmJd@iD}DiD_G_DuFsIyN?AeBqCIMeBqCACkDqHTq@z@qCtAw@|@_@b@QVj@XlAf@Vv@Y?g@]UKk@Lc@XUbAeArD_BbHCnCjAvB`D`COjJkHXUtHoEdIm@p@EpEWpGCdGlD`I|F^XjFjDxDfCtIvGdG~CpElAd@LfCJhCJdGtBbGAvCnCl@j@??jDlDd@N|C|@bEAtEaCt@a@rAg@p@gCrAm@lBh@tExAra@`QkItSsSdfAq@vWaAtTwC`R_ElVsF~UmEzVeF`f@MjI~BvJz@dEdAfFtEhKnArCdHlLxCpKxA|O~@~Uf@jSMpR_AlOyAfGkEdKsFhMmGzLkElLyEzLyCvM_CdK[~H`BvHnCxRlEjUrFjSxAvPdBzV~@l`@XjSs@bR_AzOkApU_I~_@sDtTgFtTeRxg@mGjSyI~UyIjSsHlVkKjZaIlYyOj]sPfa@mGvM_MnOeLvMsHrNgRd[oKvTgB~FmGjIcD|B}RtLaOdNgVtWeNtQmWx`@sR~\\mS~XaSd[gVn\\yRv]"
+    },
+    {
+      "id": 4,
+      "name": "Sisattanak (ສີສັດຕະນາກ)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 17.8978766,
+        "maxLat": 17.9673542,
+        "minLng": 102.6037193,
+        "maxLng": 102.6601166
+      },
+      "encodedPolyline": "ozqlBgxfqR}JqOk@_AaIwMiE_GcIyKiGaIkBiBcAaA}EiDeAs@kCqBOMmAeAGEACW[g@s@iAoC]iAK_@Mg@bK}BxCiCb@wCPgAmBgBwE_J|CsDOKsGeE@]RmFWaF`@mIFwGfFoCnGk@rHo@rKp@Tk@fByEl@{Cz@gDLy@XoBBqAYqBIi@hAK~IYNcKrPF|D@dFADIdBiD`AyLCoHjNq@~X{@{@ki@UwN~@ke@p@EhOy@rBMj_@IrL?~GAdTPrORlNNhMRdVxBhFphAD`A~BZzL~AbGv@pDd@QrPfUbA~Kw@JdFN`IDnB?@C?eB?iMDyRuCsDk@qIpIyHpMPjFj@VrG~C~LjATBbH`BrIhCrJiBlU`@nLnFyOnUqBxCqPdMaDpCe@|HwB~HtF~Bd@RtB|@tKt@zDV|OlFtGjCvE^z@FzBzF?rIk@fQ_ElPo`@gOaKcEkL{@uNcAsa@s@wNAwEWuYdAgS`@ua@UmWaC{RK}U`G_DrBqVnSkHbE_HlEyUhT"
+    },
+    {
+      "id": 5,
+      "name": "Xaysetha (ໄຊເສດຖາ)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 17.9167714,
+        "maxLat": 18.030541,
+        "minLng": 102.6182986,
+        "maxLng": 102.7815656
+      },
+      "encodedPolyline": "ovtlBksiqRcB{B}@s@SQ}A{AqBeC]wAUsAs@VeAb@mAmBm@{@}@uAwJeM[c@cDCaE_@uBSm@G_Du@sFsAIAMEcIyC_ImCoGcD{G_EiGeEUWg@Ci@kA]IeEGmQSiD@}IDaOn@{A~DsAnGe@G}@~EcClGwH}BuNmEuNuEeKrLaF_j@sBcPkFea@]q@w@aBWk@_AoBmAgC_BoGqD}RWeNqBeGaI}FoFyByDiAaI{D_JaGuLkF{GgDsIiDaMkKcEm\\_CyUrBiOdBe[FeN]w_@x@cWnDug@hCmVpHqf@~D{TrEaV|f@saBfHiRtFsYtHq[hIu`@ViAjG{RdOgm@f@sBxRgS~UeTjHiSfMuLvLkSzGyN~T}YvFwLjGcCpSxQbq@zt@`KzWdJnWhE~LnRn_@`KzPzOvR|QfSnRbRhQvQjQvQrQjO`MhMvPrN|SpRj[~RhObIjUbOnXlOhZfj@`Dpt@jSddB{@tkAiDzmAeVyBiMSmNOsOSeTQ_H@sL?k_@HsBLiOx@q@D_Aje@TvNz@ji@_Yz@kNp@BnHaAxLeBhDEHeF@}DAsPGObK_JXiAJHh@XpBCpAYnBMx@{@fDm@zCgBxEUj@sKq@sHn@oGj@gFnCGvGa@lIV`FSlFA\\rGdENJ}CrDvE~IlBfBQfAc@vCyChCcK|BU}AmABSB{BTcATSLk@ZiB~AOL"
+    }
+  ],
+  "source": {
+    "method": "geojson",
+    "url": "https://download.geofabrik.de/asia/laos.html (OSM via Geofabrik Laos extract, 2026-12-03: the five urban districts (admin_level=6) of Vientiane, relation 6979808 'Vientiane Capital' (wikidata Q9326): Chanthabuly, Sikhottabong, Xaysetha, Sisattanak and Hadxayfong; the prefecture's rural districts (Xaythany, Naxaithong, Parkngum, Sangthong) left out. OSM's village (ban) boundaries cover only 52 of the 552 km², so districts are the finest full layer)",
+    "license": "ODbL-1.0",
+    "attribution": "© OpenStreetMap contributors"
+  }
+}
