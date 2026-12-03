@@ -1,0 +1,299 @@
+{
+  "id": "denver_us",
+  "name": "Denver",
+  "countryCode": "US",
+  "aliases": [
+    "City and County of Denver"
+  ],
+  "centerLat": 39.764245,
+  "centerLng": -104.854774,
+  "radiusKm": 26.65,
+  "regions": [
+    {
+      "id": 1,
+      "name": "Denver International Airport",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 39.7982543357496,
+        "maxLat": 39.9141784708733,
+        "minLng": -104.790966484297,
+        "maxLng": -104.599581003919
+      },
+      "encodedPolyline": "qb|qFxml~RSh@?L@dCAfA@v@?dA?lA?x@@~BBtUPf@ElA?bB@d@@h@@r@?|A?~@SlAIvI?rD?`FFbHDzBFvDC|B@zBC|LA|BExCEhC?|BHz@@dB?HAJ?D?pD?ZA`B?jCBhAJ|BD|@B|@@`A@n@I?ol@Lol@Nil@Ouk@k@ol@Nkl@L?}y@D_z@Ce{@qUGHmx@VcuBDgSmeA[_yA_@azAa@yaAQNw`BRofAscAWNadAyl@QL}lAjk@Nj@y~BF}y@RwtBhl@?Daz@`@sy@\\yy@@oRnyA\\hSNGj`@nr@TUxuA~|H`Cu@l}E`{@VOtaAu{@WcCtyQxSHjl@Tnl@Bhg@@~C@"
+    },
+    {
+      "id": 2,
+      "name": "Downtown",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 39.7269440636269,
+        "maxLat": 39.7604060402373,
+        "minLng": -105.017385186303,
+        "maxLng": -104.987376177189
+      },
+      "encodedPolyline": "qspqFdjx_SjFBzHC|H@vGBjJC|H?nG?hJBbA?KT[n@]|@Yl@[l@U\\CHAHGREJST]d@MVMRKNGHIHGJOPMJQLMJIHKLMJIHg@d@KHOLQJYPSLWRSL]VUN]XSLSNc@ZUP]RSNMHWNWLSLMHSN_@Xa@Vc@VWPi@^_@VWNWPa@X??UN[RSLKFQJ_@XMJk@XMJQJYNWRUPURKFMFOJk@`@UNWPWPQLa@Xa@V]TWPYROHYNYNQLMLaBdAYPYPu@f@o@b@_@VMJCBYR[J_@b@KJGDKJIFMHIBQHOHKFMLGFIDKDODEBMHMHGDEHKJKHIFIDKDu@^CbA?^?rD?N?L?DFzG?\\@zE@pC?rBCx@CfACxAEbCCjBOfQEnHOdVCrCI|K]Kq@UmA_@yF}A}@S[IKE]Ma@OwAe@i@Wg@UA?UG_@I]Cy@EcACmBIi@Ay@?e@?]Ay@Cy@Aw@Cc@CqCKy@GuAMw@KWGa@OKEECMKUW[c@OSKOSg@wAaDGQEKCKEOOe@M]We@a@o@q@{@c@c@aAiAOMQMKIQSMMUYy@iAYa@QYe@q@KSO]IS[_@o@u@OQGGGEQKYWOOGKg@y@MQEIAGASASAMAIAEyByBaBuA_@Yg@c@WQ[SIIWQMMYUc@]OKSQUQSMKEMAQCMAQGWKMIIGYUeAcAMQa@g@W[e@e@]Wa@YMGSKUOUOOUOSOSOYQ_@e@s@`C_GPUh@yAp@cBhAqC`@u@f@w@nCcEdEmFx@gArCsDrCaE`AyA~@uAfAwA`AqAfAuAbAmA`A{A`AyAjCkD`CiDhCoD~@uAbAwAjBkCZYjC?hD?lA?x@?`B@r@?zA?pA?l@@dHGz@@hDDr@Ar@?j@AzBCrC@R?nA?"
+    },
+    {
+      "id": 3,
+      "name": "East",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 39.7255997479797,
+        "maxLat": 39.7510849666955,
+        "minLng": -104.940700783792,
+        "maxLng": -104.884649400916
+      },
+      "encodedPolyline": "e|mqFfdl_S?zE@|E?zE?zE?|E?zE@zEAzE@|E?xE?bF@dFAfF@rF_G@uA?_KAyF?mB?oEA{C?}CAqE?oAAcI@yHAqJ?{F?gA?e@?}BAeD?eA?qFAiF?{FAqJ?gJA?iF?}EA{E?{E?{E@}EA{EAaF?oF?iF?iF?iFAoF?eF?iF?mFAiF?kF?iF?qF?sF?iF?iF?cFH{ABU?]?yA?iF?cF?qF?qFAcF?iF?qF?mF?kF?iF?gFlFB|MB?qFAkFAwM?iF?iF?iF?kF?gFAiF?iF?iF@?rl@Atl@H?@?fF?jF?jF?lFAjF?hP?lJ?zCAhB?fA?nC?`@?fE?`FAxE@rEEzGpF?`E?dC@`@?z@?z@?xBAvB?pE?Z?b@ArEG?|D?t@?hF?bF?pF?pF?bF?bF?`D?bA?fF?zE?zE?|E?zE@zE?zEAzE@bF?zE?zE"
+    },
+    {
+      "id": 4,
+      "name": "East Central",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 39.7255997479797,
+        "maxLat": 39.7511654650411,
+        "minLng": -104.987419619209,
+        "maxLng": -104.940621034984
+      },
+      "encodedPolyline": "mapqFdfo_SbIAnA@pE?|C@zC?nE@lB?xF?~J@tA?~FA?~B?fB?P?xA?\\?jA?l@?|@AjB?lB?lB?lB?fB?rB@D?vB?jEAb@?hA?n@?~@?v@?j@?~@?J?xB?bB?T?vB?xA?^?vB?lAAj@@fA?n@?`A?t@?|@?z@?x@?~@Ar@?bA@l@?hA?h@?hAA`C@pB?Z?rBmHAg@BeJ@?rB?rB?rB?rB?rB?pB@rB?rB@rE?fC?rB?tB?rB?rB?pB?fF@fF?fFfJ??pB?pB?hF?fFBdF?pFAtB?rB?nF?xBAxB?zB?~B?|F?zF?|FiJCoG?}H?kJBwGC}HA{HBkFCoA?S?sCA{BBk@@s@?s@@iDE{@AeHFm@AqA?{A?s@?aBAy@?mA?KQSUAyE?uAMUBQ@S@_@@Y?]?Q?QAkB?w@@eA?}A?a@?_C?{B?{B@kF@iF?gAB]@EjB_CnAmBjAcBt@eAtEoGxB_DxAwBsE@q@AiDAkEEqB?uBAo@D_F?wF??}B?{BAyB?{B@yB?{B?yB?yB?{B@}B?yB?}BAyB?{B?{B?_C?yB?yB?{B@yBA{B?yB?mBCuAIqAMeBMyBMwBYoGCgACwA@_\\@_D?yS?qNBgDPcJfJ@pJ?zF@hF?pF@dA?dD?|B@d@?fA?zF?pJ?xH@"
+    },
+    {
+      "id": 5,
+      "name": "Far Northeast",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 39.7691862679779,
+        "maxLat": 39.7984519758909,
+        "minLng": -104.866057610699,
+        "maxLng": -104.734371967286
+      },
+      "encodedPolyline": "mb|qFtxs~R@az@H?Ao@AaAC}@E}@K}BCiA?kC@aB?[?qD?E@K?IAeBI{@?}BDiCDyC@}BB}LA{BB}BGwDE{BGcH?aF?sDHwIRmA?_A?}AAs@Ai@Ae@?cBDmAQg@CuUA_C?y@?mA?eAAw@@gAAeC?MRi@G}y@F_z@Baz@jl@Pnl@LrL@x^Bnl@FGxy@Czy@Nty@@|I{MCLtn@u]CEvy@vUBEvy@?zy@?no@?zIBly@Btv@h@?e@|LSjFe@`MK~Bu@tRw@zRQdFu@lRa@lKQhEs@xQObDa@rJq@xPu@~R]|IUnGs@dQ?NS?aE?a@?aI?a@?{I@oI?_@?uJBgNBeTFc@?oD@gH?mJ@eNHgG@YCC?D}y@D{y@Nuz@Luz@Iwv@Ksz@?oy@"
+    },
+    {
+      "id": 6,
+      "name": "Far Northwest",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 39.7439508778815,
+        "maxLat": 39.7920476093883,
+        "minLng": -105.064995187149,
+        "maxLng": -105.025184566589
+      },
+      "encodedPolyline": "metqFtv_`SFHjB?tFAlB?DIvB?|C?DJnA?nFBjC?DO~A@~A?HFfC?pF?dC?DGdB?~AAZ?vBAA`I?xB?dA?vB?bC?n@?bC?vCA`D?`DApC?tCAzC@fA@p@?rBrF?pF??xB?xBArB?tB@pB?rBC~R?`A?jF?pB?pB?tB?pBAnFAnB?xB@rB?jB?dB?vB@vB?pBAlB?pBsU@}bABsU?el@?A?gl@?kk@???A?Y?Gzy@a[A?tMkKA?uBwC??}IrB??kDsBaABir@Gqx@Guy@uD@Bm\\rDABk\\AIvJAbJFpJE~D@t@A??L?lA?xD?rAHrA?nF@hCKtAJ|C@lF@pFIlDLrE?|F?bBKdBJjA?tD@z@?zBKzA?|A?zD@d@FnC?xD?tA?|AKfBHrA?pD?rBGvC?rA?fFCvBBbJArB@LA"
+    },
+    {
+      "id": 7,
+      "name": "Far Southeast",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 39.6240830070492,
+        "maxLat": 39.6748739193339,
+        "minLng": -104.931873448188,
+        "maxLng": -104.84725079928
+      },
+      "encodedPolyline": "oazpFtpi_S?bJsGCyc@Mcl@QO?}^zg@yB|CiGtIKLW^D?Bpy@sUOoUO?A@kFAiF?iF?cEAiE?S@qDAc@?cD?o@CeFAuE?_G@mA?wD?oB?[y@ZmBr@yP|F{KxDsKpDsHfCuDpAcDpAeBt@aB|@oJ~FiBfAAsA?e@EiFIa@?uE?qA?aA?cB?Q?eBDEvA{A`@t@AfI|RBDQB@@@B?@?B@@?BA@?BA@?BA@ArBgBBADEFCDAFAFADAF@F?F@D@FBDBDDDDh@j@|JiD?mLrAB?w@pBgAf@gA_@Oz@qEh@Rx@_ENDbA~@tBk@???EAE?E?E?E?iAjA?ClAj@V`DlBLmCI?MCOCMEECb@gBAoLmj@GAlKUlBk@dAwO@?vA}GAAQ?wAAm@@cEGaJAcK?iF?iF?mF?mH@uMD??O?_\\@o\\?OhRwViFuJKbB?FAFAFADCFAFCDCDC@wAfBKLMJMHKFmEpB@c`@vUeb@?wSOWQUSSUQSMWMWIWEWEWAQ@cDAcIQ}DK_@?a@B[FeKdDUFSJSLQNQPOREDgA`Bg@l@@sKqPC@g\\lUmZ~@kAlTCtUDrUF?sEC{r@?c@?MASAQESCSGQGOGOd@a@?qB?UZwANq@z@iF`@qE\\aAhAeNGkADe@@IxF??OxC@AeGr@dCh@jC^fCxA`Lj@tDv@rDbAhDnA`D^z@rj@~iAx@bBp@jBj@lBTfAzA|DH`FnApJv@lEdAdEj@dBwDC_c@SuGtFAhTvk@\\t[PtMv\\`A?hl@Nhl@NBty@Bbl@?rL@ln@"
+    },
+    {
+      "id": 8,
+      "name": "Far Southwest",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 39.6143114089693,
+        "maxLat": 39.6823391358352,
+        "minLng": -105.109967079622,
+        "maxLng": -104.997314156207
+      },
+      "encodedPolyline": "wkypFjsg`SwO|p@{DlNA_IkD|IiZvWuJnCDxBE??lLzEB?wKdQJ?zKqFC?dJbNHJ~IoEA@rV~PDC`z@@bj@_QC?zA@lKiZEsUECsy@@yy@sUCAee@?sT?UlNHLe@DuACo@I}@sAcAIk@Is@BuAr@sGFyAAsBSaD@uBUcAKSJCYwBh@uDyJ@O?[?@tU}A?O?OAOAOCOCOCOEOGICCCkF}BUIUGWEWAGAc@?UAUCSEUGSICC{JuFWQUSSUSWQYO[GQeBiFEOAAGKGKGIIIIGIGKEKEKAKCK?S??QA}u@O?eUG?uBI?Aoa@kHCK??aHL??uKk@XW|A?LALANALALCJCLELCJEJGJEHGJGFGHIFMJ?L?~IkDA@bEtGB?b@f@?@pVk@?I??rBH@hF@@~FlB@R??N?`A@L@jg@mA?@wDaA]]MgAw@_Ao@]IMMcDiD?[I?q@A?oBwCA?m@I?_J@kJ@@`QqB?mBI{EIeB|JsA?z@tMlAtMsB?oDnH}CnC{Az@?pLqb@@cN@DU?AFSFUF[F[F]D[D]D]B]B]@IBa@@a@@_@?]??pAD@c@A]?_@?[?Y@[BYB[h@qGeA?TiCiCOKyBuAgAl@yAzAgHCw@jAg@LkB|HA???yT?_F?O?i\\?sy@kl@?Dry@wY@rA}A~BsCh@oAPgCkAgEiAsHqA?{R?Cm[?C@}E?oE@oE?qE@cE?yD@wD@yD?_E@iE?eE?gE@eE?uE@wD?{E?wD@yDA_EAcF?cFAcFAgFAeHA}D?gFAiF?aGAqEAgFAiF?kFAgFAiFCiF?}D@wD@yA?_BBqJ@qEBuE?m@B{J@uA@a@@}DBgFBkI?uB@wAVG`A_@PIVSRSNUf@kA`@kANm@Ls@H[DQFSFQLSX[b@e@RQROd@Uh@SpAa@t@Qh@K`@EjBMZE`@Gj@Er@EzCAX?^?j@C`@Cb@GVCRCZ?J@LAb@GLCx@Kd@If@KVCLAN@JALA\\ILGJ?`@FZDR?V@Z@N@\\BL@NDXF^Hh@L`A\\n@R^LXHf@Jb@FXD\\BN@LBPHTLTJl@TPFVDTD`@JTJNJ^ZZZPVRXT\\Tb@P^Rj@Ph@vAExCrNDNRl@Rj@Vf@Xd@DDJLJHLHLFLDLDL@N@L?rFnBjBn@fA`@?`@xJQr@Cr@Kp@Qp@Uf@W?lJEd[_U_P?OKGsBqAyBaAkAc@kKcD?Fml@?iJ?CpMkJ?Ixj@|U@jl@?dl@T@rj@bVD?tMC?B??`@O??tl@LSLSPSNONKJGLIfRD?jNlV@xU@?w@p@?JJ`JB@qIzDDDoPnB??SpLB?TbHD@b\\`a@H@i\\j@?n@s@DEHEHEHCHCHAH?BkB???I@K@IBK@IDIpB{GHYJ_@Hc@Dc@Dc@@c@Ae@@{CN?zPD@l@?^BlBJlBRhBXhB`@dBZlATtAAdJOdB]zCQlBMlBAbGlA@?bE?XAVCVEVGVITIRKR?@KPbCtBfA~@t@z@}DdHINIPGPCJQl@PHPJLLHHq@jAn@t@s@rAbAjAkArB|A`BWn@Ut@Qt@Mv@Kx@?BmTCIjx@kl@M@xa@i@K^pAHVFZBZBZ@RAsCz@J`VnC|RkPvLuU|HBtIpM|ID?qMbTFH`Dm@jEIvDd@`ErA\\pBsDlB|BAEnKtEpQKRdrFwXBQwfEqHBmBpB"
+    },
+    {
+      "id": 9,
+      "name": "Near Northeast",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 39.7507175501221,
+        "maxLat": 39.7910392815943,
+        "minLng": -104.973352176024,
+        "maxLng": -104.903393728135
+      },
+      "encodedPolyline": "u{rqFfvo_S?pN?xSA~CA~[BvABfAXnGLvBLxBLdBHpABtA?lBwF?yF?{FA{F?yF@yFAyFA}F@wFA?zB?xB?xB?|B?xB?zB?`C?zB?zB?zBAxB?xB?|B?xB?jN?xBA|B?tB?b@GxAiA?gD?iBAsA@{@?_CA{BAO?i@@uABaB?i@?qCAo@?mE@}E}GoIwLyDwFB{NAuF@e`@CcF?yE?{Q?kB@oBAmB?oB@{E?mB?}A?kB?Q?mB@{E?oBAsBBuT?wF?kC?iAA?_EAuFFqN@gB@yD@mC?{@AmBEaB?y@E[AyCGkHGuTFiC@cBCk@?k@?w@C_AEq@Ki@IIAo@Io@O{@Qk@MGus@Ck\\jl@BCm\\Cqy@?uy@bEBpG@hLAJ@X@`BB`@?J?V?L?H?tCAHKNLzCBbGApANP?VAXAZClAK\\CNA\\CX?XArB?~DAdC?jJ@~C@x@@ZKtBApC?xE?fJCrJ@nBBnF?hJ?lAMpS@fGBnF?lF@?pF?hF@bF?pF?pF?bF?hF?xA?\\CTIzA?bF?hF?hF?rF?pF?hF?jF@hF?lF?hF?dF@nF?hF?hF?hF?nF@`F@zEA|E?zE?zE@zE?|E?hFQbJCfD"
+    },
+    {
+      "id": 10,
+      "name": "Near Northwest",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 39.7433899314107,
+        "maxLat": 39.7944748637983,
+        "minLng": -105.025299181578,
+        "maxLng": -104.998121811145
+      },
+      "encodedPolyline": "ujsqF~v|_SHRN\\JRd@p@PXX`@x@hATXLLPRJHPLNL`AhAb@b@p@z@`@n@Vd@L\\Nd@DNBJDJFPvA`DRf@JNNRZb@TVLJDBJD`@NVFv@JtALx@FpCJb@Bv@Bx@@x@B\\@d@?x@?h@@lBHbABx@D\\B^HTF@?f@Th@VvAd@GHkBfBuBtBg@ZoAz@mAj@cAZyARG?AbC?`C?hDwA@yCB@vH?tH~A?tC??|HwB@[?_B@eB?EFeC?qF?gC?IG_B?_BAENkC?oFCoA?EK}C?wB?EHmB?uF@kB?GIM@sBAcJ@wBCgFBsA?wC?sBFqD?sA?gBI}AJuA?yD?oC?e@G{DA}A?{A?{BJ{@?uDAkA?eBKcBJ}F?sE?mDMqFHmFA}CAuAKiCJoFAsA?sAIyD?mA?M?u@@_EAqJDcJGuJ@?HyPBAEIg@CIAKCg@?G?I@I?I@G@I@I@G@IBGBGBGBIBEBGDGFIFGVYFGDGDGDIDGBIBKBI@K@I@K@K?K@IAK?K??????AKAMCKCKEMEMGKIKg@q@EGEEGEEEKGGEGCIAGC]G]Kd@uCtEzAd@sDVUhJCBi\\B_z@Dwr@?Azs@JjYBdJArE?|F?vFBxF?tFA|E?P?\\@zE?`d@FBJBXBVBTBF@FDNJZFLP^NXJVL\\Rh@Ph@^vAVlAFb@Bb@?Z?XBZBTFXHVJ^LXLd@@JDXDZ@HDFJPFHR\\d@r@P^NXNRNRNTTNTNRJLF`@X\\Vd@d@VZ`@f@LPdAbAXTHFLHVJPFL@PBL@JDRLTPRPNJb@\\XTLLVPHHZRVPf@b@^X`BtAxBxB@D@H@L@R@R@FDHLPf@x@FJNNXVPJFDFFNPn@t@Z^"
+    },
+    {
+      "id": 11,
+      "name": "Near Southeast",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 39.6674875208359,
+        "maxLat": 39.7112824179375,
+        "minLng": -104.940708408604,
+        "maxLng": -104.889308718137
+      },
+      "encodedPolyline": "stdqFnih_SLYLYNUPSHIrFcGzJ@hHAnL?jU?AtM?lH?lF?hF?hF@bKF`JAbE@l@?vA@P?vC?nAw`@BsDjIA@ELCLCJANALAL?N?P?RARARERCPGPGPINIL_ApAw@?@nF}C?CHEHAJAJAJAZ?J?F?B?D@H@F@F@HBJBFBHFNDLDHDJ{E@?nEhA?Jz@g@A?hBmA@?xA^@?DtCA?IlB@@pJvA?@nI?`Dz`@sVAcD?M?O?O@OBOBODMdA^\\Yf@If@g@lBeJFq@b@AAeGONsAqCXYr@vAf@i@???dB?P?bB?`A?pA?tEH`@DhF?d@@rAy@h@mBjAyHxEyAbAcGrDiNpIq@b@s@f@a@T_At@yIhHcCtBqCdCURWR??[X[TqAfAyC`CkAdA_AbAq@x@cAxA]n@c@t@iAxBm@zAm@fBWz@[pAo@xCGb@Kt@O?Q?{@?iE?yAB_DCgJGmJCiJBiJCkJ????O_C??oEx@?dA?AiSiJ@?\\{F??eBzF?AmJ?Q??AaM?aUE?eJ??tBiJC?hBB`NU?BfFkE?@hFqC?wI?AwC^uAvHBAiFcF???cCA?qH?{RwP?@bGS??dDjA??rAcL@zAaOK?}A`O[hC[nBI^k@nCgKAWSBaM@iF?iF?kF?kFCiFAgF@iF?iF@gFAiF?gF@kFCeF?qF?Y@cEAiC@oD?mBAgE@{LAsKCaDI]\\Bx@?nF?xE?B?xA?pB?tUAdUBf@@rA?hF@BExJ?|UiTEhTvU?@o\\oG@AeCoCdCsH?@{[NSdUAvUA@q\\rUC?r\\pU@?fMC|k@qUA}OAwD|H?NtJA?qB~I?hJA?zTzA??gB?uBhE?t@oCH[?aAF]H[H["
+    },
+    {
+      "id": 12,
+      "name": "North",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 39.762119586281,
+        "maxLat": 39.7983163547524,
+        "minLng": -104.998246599334,
+        "maxLng": -104.940088427907
+      },
+      "encodedPolyline": "qqwqFvrv_SVP\\V\\VRPZXRRNLb@d@f@`@PNVPRNZRd@^RLt@f@\\RvCzBf@\\nA`A^XvBdBl@f@dBrAlA~@ZRNJZPh@XfAh@l@Zn@XVPVR\\\\LNR`@`AnCDTdA|Ex@dEBP|@xEDXLp@L|@Dh@TfE@TBVDXPnAPt@FZNb@N`@Vp@JZb@x@PZPXPT^b@d@p@X`@RXTVVZvA~AjAdBRZJRHPL^Z~@Pj@Lb@Lh@Fb@Bb@?P?P@XBLF\\HVHRLRFRJj@DVad@G{E?]AQ?}E?uF@yF?wFC}F?sE?eJ@kYC{s@K?cFAkViE?AiOhBiA`B?A}O?kFeD??uBh@?AuB|B@A}j@eD??yAdD@?aJqGA?_QqIAAbI}HAB}TyA?AbBqLCBgQ?SnOBfN@@w@KC?cDD@tA^f@RxCX?jAZX\\b@V\\F?dA?FHGI@st@}BgDoQkWCua@F{y@tU@AoAj@Lz@Pn@Nn@HH@h@Hp@J~@Dv@Bj@?j@?bBBhCAtTGjHFxCFZ@x@D`B?lBDz@@lC?xDAfBApNAtFG~D@@??hA?jC?vFCtT@rB?nBAzE?lB?P?jB?|A?lBAzE?nB@lBAnB?jB?zQ?xEBbFAd`@@tFCzNxDvFnIvLaAxA}@vAgClDgClDaAvAaAvAaAtAcAvAeCnDeClDk@p@WTb@T"
+    },
+    {
+      "id": 13,
+      "name": "North Central",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 39.7437795337829,
+        "maxLat": 39.7753058873622,
+        "minLng": -105.003168867383,
+        "maxLng": -104.959752576191
+      },
+      "encodedPolyline": "_yrqFjas_S@zBAxB?zB?xB?xB?~B?zB?zB@xB?|B?xBA|B?zB?xB?xB?zBAxB?zB@xB?zB?|BvF?~E?n@EtB@pB?jEDhD@p@@rEAyAvByB~CuEnGu@dAkAbBoAlBkB~BADC\\?fAAhFAjF?zB?zB?~B?`@?|AAdA?v@@jB?P?P?\\AXA^ARCPLT?tA@xERTJPiD?kC?[XkBjCcAvA_AtAiCnDaChDkCjDaAxAaAzAcAlAgAtAaApAgAvA_AtAaAxAsC`EsCrDy@fAeElFoCbEg@v@a@t@iApCq@bBi@xAQTaC~FS]GIKQEGAIE[EYAKMe@MYK_@IWGYCUC[?Y?[Cc@Gc@WmA_@wAQi@Si@M]KWOYQ_@GMK[EOAGCGCUCWCYCKEWKk@GSMSISIWG]CMAY?Q?QCc@Gc@Mi@Mc@Qk@[_AM_@IQKSS[kAeBwA_BW[UWSYYa@e@q@_@c@QUQYQ[c@y@K[Wq@Oa@Oc@G[Qu@QoAEYCWAUUgEEi@M}@Mq@EY}@yECQy@eEeA}EEUaAoCSa@MO]]WSWQo@Ym@[gAi@i@Y[QOK[SmA_AeBsAm@g@wBeB_@YoAaAg@]wC{B]Su@g@SMe@_@[SSOWQQOg@a@c@e@OMSS[YSQ]W]WWQc@UVUj@q@dCmDdCoDbAwA`AuA`AwA`AwAfCmDfCmD|@wA`AyA|E|GlEAn@?pC@h@?`B?tACh@AN?zB@~B@z@?rAAhB@fD?hA?FyA?c@?uB@}B?yB?kN?yB?}B?yB@yB?{B?{B?{B?aC?{B?yB?}B?yB?yB?{BvF@|FAxF@xF@xFAzF?zF@xF?vF??xB"
+    },
+    {
+      "id": 14,
+      "name": "Northeast",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 39.7474425992407,
+        "maxLat": 39.8128455787985,
+        "minLng": -104.903660106327,
+        "maxLng": -104.828163414852
+      },
+      "encodedPolyline": "ac|qFvs`_SB?XBfGAdNIlJAfH?nDAb@?dTGfNCtJC^?nI?zIA`@?`I?`@?`E?R??Or@eQToG\\}It@_Sp@yP`@sJNcDr@yQPiE`@mKt@mRPeFv@{Rt@uRJ_Cd@aMRkFd@}LR?vS@Aj\\fO?f@@k@tDg@zD_@bEYdEQ~DwGbtBtD?jb@GdWC`AcDYcBP]k@gBvAkDZ}A^cErByF~@cO`Ei@h@w@?iDfBACtmEpl@@An\\A??hF?hF@hF?fF?jF?hF?hF?hF@vM@jF?pF}MCmFC?fF?hF?jF?lFmFAoF?gGCqSAmALiJ?oF?oBCsJAgJByE?qC?uB@[Jy@A_DAkJAeC?_E@sB?Y@Y?]BO@]BmAJ[BY@W@Q?qAOcG@{CCOMIJuC@I?M?W?K?a@?aBCYAKAiL@qGAcECsl@Bml@B?iLiJ??uMhJ??s]@sz@?c@ql@Cuk@CAww@Cuw@tk@Cpl@E?a@"
+    },
+    {
+      "id": 15,
+      "name": "South",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 39.6530445860535,
+        "maxLat": 39.6898239730851,
+        "minLng": -104.987584278019,
+        "maxLng": -104.918448167495
+      },
+      "encodedPolyline": "uv_qF~`q_SApT?T?fG}OoBOgDa@@eCl@Ahb@O?cUAuF?CvUpF@Izb@y`@EAfFAhFCxMgJACj\\Bry@iJ@gJ?gJ?gJAkJ?iJ?EoFAeF?eF?kFAqF?gFBgFBuF?sF?gF@gF@gFkJA}ICMBmJ@aJAiJ?gG?_@?_A@_A?[AL[hIaThBuETm@h@sA|GaQ|@aC`@qAd@kB\\iBVmBL{AFsAFqB?_F?wB?qD?eRA{I?wN@}B@u@?q@B_BJcENwCZeEViCt@_Gx@aF`@mCv@_F`@iCLs@P{@Ju@Fc@n@yCZqAV{@l@gBl@{AhAyBb@u@\\o@bAyAp@y@~@cAjAeAxCaCpAgAZUZY??VSTSpCeCbCuBxIiH~@u@`@Ur@g@p@c@hNqIbGsDxAcAxHyElBkAx@i@hBgAnJ_G`B}@dBu@bDqAtDqArHgCrKqDzKyDxP}FlBs@x@[?Z?nB?vDAlA?~F@tEBdF?n@?bD@b@ApD?R@hE?bE?hF@hFAjF?@C?B`w@?BCry@"
+    },
+    {
+      "id": 16,
+      "name": "South Central",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 39.6785129456353,
+        "maxLat": 39.7405155357056,
+        "minLng": -105.018061737889,
+        "maxLng": -104.972910661022
+      },
+      "encodedPolyline": "oyfqF|ru_S~@A^?fG?hJ?`J@lJALC|IBjJ@AfFAfF?fF?rFCtFCfF?fF@pF?jF?dF@dFDnFiJ?kJ?kJCiJCeJCmJAaJCqJAcJCmJCC~N?Z?T?nEAtB?dBI?[?S?O?SCm@Ga@Eq@Co@Au@?_@?c@@y@BWDODSFMHKHOPILEDMB}@Ti@Tw@`@SPQPc@b@u@n@eBtAw@l@{A~@SNUNe@b@iAjAaCrCq@v@IJs@v@MNQPOLg@V[RWNSLQHYL[NOF]TQFWJWD_@Dc@J_@J]LaC|@s@XULWFSDUBs@NeBj@m@Tc@TkAh@qAj@QF]LeATa@HYFKDQHi@ZA?m@Z]PWHo@Re@NiC|@{@\\gAf@uAh@]JmAZy@RSJm@XUNoA~@YRQP_@`@s@z@i@p@MRo@lAi@dAw@|Aw@|Au@xAe@v@m@fAQZOVMPORKPQPSLm@d@UPyDzDuArAy@z@sAvA]^a@p@e@~@KTIZKj@UzAu@jFIh@Kd@EPK\\KTILKJKNWf@kAdCQ^e@v@Wd@cAzBMXSVWVc@^C@KHSJSHM@]A[ASAkAIe@EA?a@CWC{@CA?u@Cw@C]?c@?a@@_@DE?[Fs@Rg@RULYRiA|@a@Zc@ZSHi@R_@LUDMDO@cD@kB@oDBmDAmA?eB@{DAgBD}@Jw@L_@HuAj@gBp@oAb@w@PUFc@HYBc@?g@Ck@Ei@EMCYISGMEyCy@q@OAAi@MH}KBsCNeVDoHNgQBkBDcCByABgABy@?sBAqCA{E?]G{G?E?M?O?sD?_@BcAt@_@JEHEHGJIJKDIFELILIDCNEJEHEFGLMJGNIPIHCLIHGJKFEJK^c@ZKXSBCLK^Wn@c@t@g@XQXQ`BeALMPMXOXONIXSVQ\\U`@W`@YPMVQVQTOj@a@NKLGJGTSTQVSXOPKLKj@YLK^YPKJGRMZSTO??`@YVQVO^Wh@_@VQb@W`@W^YROLIRMVMVOLIRO\\STQb@[RORM\\YTO\\WRMVSRMXQPKNMJIf@e@HILKJMHILKPMLKNQFKHIFIJOLSLW\\e@RUDKFS@IBIT]Zm@Xm@\\}@Zo@JUcA??}F?{F?}F?_C?{B@yB?yB?oF?sB@uB?qFCeF?gF?iF?qB?qBrIEnJ@dJAvI?VBZJ^T\\Nl@LH?zB?HB|@Cf@Cd@OdH?hJ??n@hJ@pGAvA?hJAhJAjJ?hJ@fJ?rJ@`J@NC|I@pJBbJ?nJBjA?v@?|AAb@?Z@~@?"
+    },
+    {
+      "id": 17,
+      "name": "Southeast",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 39.6953219090435,
+        "maxLat": 39.7328950518737,
+        "minLng": -104.912781294402,
+        "maxLng": -104.865962934428
+      },
+      "encodedPolyline": "wfhqFbtf_S?@?H@HBF@HBFBFDDBFDDDDDBXLr@nBdChFsApAHLuDnDmB{BqGfVCDiFAsA?g@AeUCuU@qB?yA?C?yE?oF?y@?]CH\\B`D@rKAzL@fE?lBc@[_@W_FoDsAaAsGwEy@m@?AECC~O?|NaH?uK?ON?cF?}D?_EA}D?oA?C?E?I?K?IQ?a@?a@A{F?aHAa@?e@?[??i@?uE?i@?[?eB@k@?kE?oE?e@mAAqD?uHAi@Ai@CmAOsEFc@@[?qE?wB?yB@{@?{@?a@?eCAaE?qF?D{GAsE@yE?aF?gE?a@?oC?gA@iB?{C?mJ?iP@kF?mF?kF?kF?gF?AfM@JFLFJFJHHFJHJHHJHHJJHJHJFLHJFLFL`BdDFJFHhEiHHOJOLMJMlM{LhBeBSc@KWMYKYIYK[G[I[G]?e@??@s_@tf@@?UNANANCLENGLILKJKJMHMHQFOFQDSBSBS@S@S?iTjl@DfDAb@@P?}Ek\\lk@?DJDLDJBLVdAJd@Jf@Jd@Jf@n@zDHXDJDJFJHHFFHFJDHDfGfBLDLFLHLHHFHHFHHJFJFJFJDLN^FNBNDNBPDd@@D?@hM??kNiJ??sErD??iF~OA?hF?~T?b\\wJ@?`NvJA?hj@E`z@nCA?fCqC??pK?F"
+    },
+    {
+      "id": 18,
+      "name": "Southeast Central",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 39.6829623157238,
+        "maxLat": 39.7291094077256,
+        "minLng": -104.97342685219,
+        "maxLng": -104.903407530046
+      },
+      "encodedPolyline": "g{gqF|eo_S??jJ?hJBhJClJBfJF~CBxAChE?z@?P?N?Qz@Mr@a@hCw@~Ea@lCy@`Fu@~FWhC[dEOvCKbEC~A?p@At@A|B?vN@zI?dR?pD?vB?~EGpBGrAMzAWlB]hBe@jBa@pA}@`C}G`Qi@rAUl@iBtEiI`TMZc@?}A@w@?kA?oJCcJ?qJC}IAOBaJAsJAgJ?iJAkJ?iJ@iJ@wA?qG@iJA?o@iJ?eH?e@Ng@B}@BIC{B?I?m@M]O_@U[KWCwI?eJ@oJAsIDgJ??gFAgF?gF?qB?sB?sB?uB?sB?gCAsE?sBAsB?qB?sB?sB?sB?sB?sBdJAf@ClH@?sB?[AqB@aC?iA?i@?iAAm@?cA@s@?_A?y@?{@?}@?u@?aA?o@AgA@k@?mA?wB?_@?yA?wB?U?cB?yB?K?_A?k@?w@?_A?o@?iA@c@?kE?wBAE?sB?gB?mB?mB?mB@kB?}@?m@?kA?]?yA?Q?gB?_CAsF@gFAeF?cF?yEA}E@{EA{E?{E?}E?{E?{EA}E?{E?{E?{EAcF@{E?{EA{E?{E?}E?{E?{E?gF?cA?aD?cF?cF?qF?qF?cF?iF?u@?}DlANh@Bh@@tH@pD?lA@?d@?nE?jEAj@?dB?Z?h@?tE?h@Z?d@?`@?`H@zF?`@@`@?P??H?J?H?D?B?nA@|D?~D?|D?bFNOtK?`H??}NB_PDB?@x@l@rGvErA`A~EnD^Vb@ZAnD@hCAbE?X?pFBdFAjF?fF@hFAfF?hFAhF@fFBhF?jF?jF?hFAhFC`MVR@jw@ll@?~d@@?eCg@??eH|F??dEP??rE?PhF?~B??M"
+    },
+    {
+      "id": 19,
+      "name": "Southwest",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 39.6676606546757,
+        "maxLat": 39.7113443705995,
+        "minLng": -105.053264436518,
+        "maxLng": -104.987430740281
+      },
+      "encodedPolyline": "kpgqFtjx_SpJ@`JBlJ@dJBhJBjJBjJ?hJ?hJ?jJ?fJ@fJ?fJ?hJAB~y@AvRwADQi@Sk@Q_@Uc@U]SYQW[[_@[OKUKa@KUEWEQGm@UUKUMQIMCOA]CYEc@Gg@KYI_@Mo@SaA]i@M_@IYGOEMA]COA[AWAS?[Ea@GK?MF]HM@K@OAM@WBg@Je@Hy@JMBc@FM@KA[?SBWBc@Fa@Bk@B_@?Y?{C@s@Dk@Da@F[DkBLa@Di@Ju@PqA`@i@Re@TSNSPc@d@YZMRGPGREPIZMr@Ol@a@jAg@jAOTSRWRQHaA^WFAvA?tBCjICfFA|DA`@AtACzJ?l@CtEApECpJ?~AAxAAvD?|DBhF@hF@fF?jF@hF@fF@pE?`G@hF?fF@|D@dH@fF@bF?bF@bF@~DAxD?vD?zEAvD?tEAdE?fE?dEAhE?~DAxDAvD?xDAbE?pEAnE?nEA|E?Bkl@Acl@?G?ml@Bkl@@?A?oF?gE@c@AgDFqH@cH@}D?wE@}I?kFBoF?kF@qF?qF@oB?_C?sB?{B?uB?yBBsF@{B@{B@yB@eC@mB@{B@yB?}BAwBAyBAuFBsFAgF?qB?}B?iBAaC?cB?eC?eBAqB?sB?uBAuB?{B@kFA}TAwMB{MC{MBqMCuD?eB@?h@[PIJEXG`@IdAU\\MPGpAk@jAi@b@Ul@UdBk@r@OTCREVGTMr@Y`C}@\\M^Kb@K^EVEVKPG\\UNGZOXMPIRMVOZSf@WNMPQLOr@w@HKp@w@`CsChAkAd@c@TOROzA_Av@m@dBuAt@o@b@c@PQRQv@a@h@U|@ULCDEHMNQJILIRGNEVEx@Cb@A^?t@?n@@p@B`@Dl@FRBN?R?Z?H??eB@uB?oE?U?[B_OlJBbJB"
+    },
+    {
+      "id": 20,
+      "name": "West",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 39.7111419617613,
+        "maxLat": 39.7475999204415,
+        "minLng": -105.055596147182,
+        "maxLng": -105.000143070363
+      },
+      "encodedPolyline": "kxmqF|{}_SZ@\\@LARIRKJIBAb@_@VWRWLYbA{BVe@d@w@P_@jAeCVg@JOJKHMJUJ]DQJe@Hi@t@kFT{AJk@H[JUd@_A`@q@\\_@rAwAx@{@tAsAxD{DTQl@e@RMPQJQNSLQNWP[l@gAd@w@t@yAv@}Av@}Ah@eAn@mALSh@q@r@{@^a@PQXSnA_ATOl@YRKx@SlA[\\KtAi@fAg@z@]hC}@d@On@SVI\\Ql@[?dBBtDCpMBzMCzM@vM@|TAjF?zB@tB?tB?rB@pB?dB?dC?bB@`C?hB?|B?pB@fFCrF@tF@xB@vB?|BAxBAzBAlBAdCAxBAzBAzBCrF?xB?tB?zB?rB?~BAnB?pFApF?jFCnF?jFA|I?vEA|DAbHGpH@fDAb@?fE?nF?@A?il@B_l@EI?kl@A@jFkB??p@O??bAzB??tBiJAAwM_a@EsU@?qB@mB?qBAwB?wB?eB?kBAsB?yB@oB@oF?qB?uB?qB?qB?kF?aAB_S?sBAqB?uB@sB?yB?yBqF?sF??sBAq@AgA@{C?uC@qC?aD@aD?wC?cC?o@?cC?wB?eA?yB@aI?}HuC?_B??uHAwHxCCvAA?iD?aC@cCF?xASbA[lAk@nA{@f@[tBuBjBgBFI`@N\\LJDZH|@RxF|AlA^p@T\\Jh@L@@p@NxCx@LDRFXHLBh@Dj@Df@Bb@?XCb@ITGv@QnAc@fBq@tAk@^Iv@M|@KfBEzD@dBAlA?lD@nDCjBAbDANALETE^Mh@SRIb@[`@[hA}@XSTMf@Sr@SZGD?^E`@Ab@?\\?v@Bt@B@?z@BVB`@B@?d@DjAHR@"
+    }
+  ],
+  "source": {
+    "method": "geojson",
+    "url": "https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/ODC_ADMN_NEIGHBORHOOD_A/FeatureServer/13 (City and County of Denver statistical neighborhoods, 78, grouped into the 18 Neighborhood Planning Initiative areas of https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/ODC_PLAN_AREAPLANS_A/FeatureServer/277 by largest overlap (University Hills to South), plus Downtown (CBD, Union Station, Civic Center, Auraria) and Denver International Airport, which no NPI area covers; licence terms: https://opendata-geospatialdenver.hub.arcgis.com/pages/terms-of-use)",
+    "license": "CC-BY-3.0",
+    "attribution": "City and County of Denver Open Data Catalog (data.denvergov.org), CC BY 3.0"
+  }
+}
