@@ -332,7 +332,7 @@
   "source": {
     "method": "geojson",
     "url": "https://data.humdata.org/dataset/cod-ab-zwe (Zimbabwe COD-AB admin 3: the 45 wards of Harare district (City of Harare), grouped into 23 regions named after the OpenStreetMap suburbs inside them; Chitungwiza, Epworth and Harare Rural left out)",
-    "license": "CC-BY-IGO-3.0",
+    "license": "CC-BY-IGO",
     "attribution": "Zimbabwe National Statistics Agency (ZIMSTAT) ward boundaries, via OCHA ROSEA / HDX COD-AB (CC BY-IGO); ward groups named after OpenStreetMap suburbs (© OpenStreetMap contributors)"
   }
 }
