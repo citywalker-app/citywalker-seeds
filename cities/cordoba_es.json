@@ -1,0 +1,201 @@
+{
+  "id": "cordoba_es",
+  "name": "Córdoba",
+  "countryCode": "ES",
+  "aliases": [
+    "Cordoba"
+  ],
+  "centerLat": 37.84867,
+  "centerLng": -4.675014,
+  "radiusKm": 29.24,
+  "regions": [
+    {
+      "id": 1,
+      "name": "Centro",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.8725788,
+        "maxLat": 37.8959962,
+        "minLng": -4.7879739,
+        "maxLng": -4.7637284
+      },
+      "encodedPolyline": "yigfFxcf\\Oa@qLm[HAeEuMIWa@sAm@qBe@cBgN{d@tBuHdDmCDE|AwBtCgBRs@@CH]nBuCdCgKZqAtBwDhAm@XOpAs@nUoEvAxAdDbH~AlChDz@JBxMr@?TjC\\p@fCDtJ?BKt@H|DpBI{A~EZxFhDhKh@dBxDzItE~IxF`G`FdFbLtK`AAK@_DnHyDfDsAHg@DuCP}XiAqQu@cLe@A?qH[a@vBcRzK"
+    },
+    {
+      "id": 2,
+      "name": "Levante",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.8867039,
+        "maxLat": 37.9034116,
+        "minLng": -4.7732672,
+        "maxLng": -4.7472744
+      },
+      "encodedPolyline": "aqhfF|gc\\{DsL_DqJcN_b@ePyf@aBeJn@s@fAmArB}DlAyCl@g@zL_J_A_AyByDM}ApZoLxAv@@|CQnHB@HBNeAPe@b@k@d@_@^QTc@bBxJDG|Lt^lBxF|@xCvDrMjAhBMJtIjInDtDtBtBoUnEqAr@YNiAl@uBvD[pAeCfKoBtCI\\ABSr@uCfB}AvBEDeDlCuBtHAH"
+    },
+    {
+      "id": 3,
+      "name": "Norte Centro",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.8811721,
+        "maxLat": 37.8989475,
+        "minLng": -4.8114182,
+        "maxLng": -4.7832478
+      },
+      "encodedPolyline": "c`ifFlph\\jBm|@p@a[CEDEpN_Jx@uAzPqApLl[N`@`Qxd@`DrInI~TlMf]lDjJeKhG{LlE}Aj@eEx@u@NmJb@kBD?C{NJ_BIoCgBeIyN_@XWxByBkAm@vDK\\e@`Ff@hARbAPBVGLwApHpBoCz@WjEiBUWdDyA[qAYiF]eF_@SmAU]PcKP_L????????????????????????????????pA{d@K@"
+    },
+    {
+      "id": 4,
+      "name": "Norte Sierra",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.8919305,
+        "maxLat": 37.927381,
+        "minLng": -4.816817,
+        "maxLng": -4.7535869
+      },
+      "encodedPolyline": "silfFbxk\\YAYSg@QMc@`AuB]]GDIWFEBSQk@c@q@GDQk@w@TWTqAb@c@OSi@M}@Ca@EERa@GEZoAv@KfAZZ^jAGX]KYBa@VAh@MYkCOiBoAMi@Pc@b@Sv@q@LSQSG_@LYAy@a@_@_@k@B_@YI??e@Gk@zAYz@r@h@]p@En@l@p@Lz@wBn@kD{A{@BcCEgBXO]_@cA?OID{@EKGE@EqA{BcErCm@k@_@{@gAcAqAwCKQoAbAs@fB]l@w@bAWb@O?YmDW?KTWnAuAxCIO}BiARaAp@aAT_Az@s@N[Pu@Os@UYsAk@X{A`AkBlBsBGeCHg@W}FgCbDg@vAMjBUDe@s@YoACyCy@]kB{Ae@mAf@mCbAyBu@m@EcBQCcAzAeBa@gChDwCnBwDl@mCLAaBn@k@dB]pAOfA_A|AoBnBs@`CKx@Qp@y@n@qADa@[W{Ac@?c@nC{@JiACc@Q_@_@Oe@?i@DWzCmE^u@{@q@L_@]?cAi@k@aAn@y@i@y@t@KWKJu@e@WcCfDaDmA_CpAsAzArC|AiBr@s@d@CdABTIUm@?a@BUJK\\gDs@_CkAFo@IkAFkATwAYKW_@eB?s@TuBEET}@FBLa@l@a@AIbA[fDoAz@a@jAq@x@S`@QTUNUt@uBJOVQ\\KlF_@r@M\\M^UpC{BZ]V][g@mA{Ad@q@GGB]^ODFJQ`D{Bf@cBGCk@cAvBiAd@j@FE`@~@BCr@z@DA`AaBcBgBDGUUdFcKlBzBHBALKRLNNLxAl@fALVmBtDj@XEz@ABWHG^JlC`Bf@R`@@n@ETPPp@P?j@s@K}AAa@KgABwAEe@FcATiBK[B_@?i@Oi@sBh@c@Xa@QOP_@aAd@g@f@_@H??KKW@WEGDGDF`@o@p@jAlAqBXMnAK`@OBJp@SLMDCCIfC{@mBiBeAiBOi@@mAIAu@yBg@oBCSDEWi@DG?G~Am@AKdAUd@St@g@t@q@DFHGJO?KE@HKXCAKzCoEIa@fAkB|AkBDABI\\PPDjB@BM?I^a@FDRUEIhAoBz@oAh@?\\XnAxA~A|ApBbAXDDEb@tAFEHPHBDDl@pADFNTRP`@RVF\\C`@ItAc@r@e@AYJUXUFB\\kBPB@Ij@g@MYOOQGuASoAIKCc@[yFaGEKKs@ASF]Nw@j@qDh@kBn@}Al@yC?o@]cA_FmKISE[?i@EC?FaEcDCFA?sHwFE[FaAF?@kCH?RUCI|@]AKTQ\\GBJj@Uv@ZAJJNf@H@Kj@T|@FpA`@KMFCIKGGc@UqAYKa@iCcEEBw@_BQc@AO?[B[NaA@q@Kq@]RJl@A|@KT{AVAK[o@E_B{CNe@aBGBIWGWFEKYdA}BMoBBmBbEnAr@\\@ITF~@|@vBnCjAzDZ|AGDd@`BdCmBfB{@fAGz@XRCbA{@~@mAL[`BdJdPxf@bN~a@~CpJzDrL@IfNzd@d@bBl@pB`@rAHVdEtMI@{PpAy@tAqN~IEDBDq@`[kBl|@JAqAzd@Q~K_f@dCvAiJa@cEoJaH@`@YB@vBd@\\PfA?HKd@Y^aA`ByAa@?OJiAPa@Z]P]B_AKsAYM]j@YrCyAzCqAg@iAu@cExGkCaDSa@e@SEAkFdKBz@[^O`@vBhIcF|CKb@cBlB_@nAQhAJrBFrCc@|HAjB]Di@cAe@XWTWDUq@]U]GYHw@hASf@"
+    },
+    {
+      "id": 5,
+      "name": "Periurbano Este",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.6909894123308,
+        "maxLat": 37.889173836290176,
+        "minLng": -4.57,
+        "maxLng": -4.3514283
+      },
+      "encodedPolyline": "cm~eFfh}YqdCiqGv@gAzMou@pLea@F}AGmET{BDIXqA`@e@tBm@fPeBhh@bc@`JlG|@Z`R_@jDmg@z@yBlAeBnEsEfj@~GnDnAnFnEJLjCxCrJtJzBbElCnH|BE`CWrCeAfFaCv@K`DbArEpBlJlCbJLdEIvM_AXnCdChh@h@rYr@`r@g@nl@cCtCoBhBqCnE}AnBgBrA{DtBmGjCuBlKiBtMsE~Fe@`EeAhMqA~LhIsA|R_EpQeEdq@yM~NgDvd@uNdBE`DVn@xBr@bFzAhHnCPvHUpQ_ApMkA`_@qB|Fm@zFLvFb@~Bt@tDOhEs@xFjBdAbAp@lBz@pFjB|PvBxVBnD]tMH|C^hCd@jQGzLi@xFkA`@iFMuBNiA^kC~BwBvCcBnAmDv@qFt@iCjAkEzE{B|GYdBlBr@vDhF`AfCrAhG\\~@|@n@rGlBjAjApAjB^z@^nB@`BUvB?`ApJj@nBXbAb@z@v@xAzBfBdBhBf@nBN|BGpBJlAr@fApA^|@`Al@`G|Ax@p@d@dB^hChBrEdAtB^hBBbEaAvFq@hCKjBBzAd@rCI`M[zG?nELtGr@pGfEtN|FjPtBnCfBfF~AvH`AjG\\~EBjElO`DaDvEcB|AtCtRl@`DfAzCdBbD~@bCf@rB@pJg@vHeDpU}@rHAlDT|GpArQfA`Ll@jIl@lDz@xCdAvBbBjAfA^d@h@JbACbDQj@}@k@Wi@_@iC[Ce@v@KlC}@hCs@lAwDLs@lAb@lBVvC@hDb@nAnFrKPbAAdBm@rEcArFBdArBlDoAr@]v@i@lCRZpBE\\RM~@}AlDWhBJxBjBjHj@pFz@rGAbC]nFFhAj@zA`@f@Ab@_AzAOz@C`AmBxBF~@bD~KrAlC|AxBrDjCh@fLhCbB`@tFv@nBnErNzAjC^xAHtCb@jAfANn@\\l@|AKxA_@fAV~@fBR`AS`AHV|@tDjChAdC^`CGfZj@nGYrAoAfDBv@bBdElBhCdB~@h@KtAwC\\Wz@f@nAtAx@h@z@GfA|@BtA}CdEtCjCxInF~HpFxHtEdJnErFdEhWxPxKvGfBzCxCjGtEZjD?hCUdJsEtHwF|SeLhEcErE}BpCcCfDwEjD_G|EwFxE}DpFaDDrEr@~E`DhNhAzUvElS|E|LzEfKzBxBhEjD|C~ChBdCxHcCfIqDtE{AdCm@rKxD`JvD`KpFnIbGdKrInLrIsue@??}`VdxGifF"
+    },
+    {
+      "id": 6,
+      "name": "Periurbano Noreste",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.889173836290176,
+        "maxLat": 38.0315171,
+        "minLng": -4.786131710768069,
+        "maxLng": -4.451933699573189
+      },
+      "encodedPolyline": "me`gFtve\\hIsFvIkFpCw@`C{ClAcCnBiCxB}AmJqIvBkDfE{EwA{CxFoH^Y~AmAhCWbBHhC_GbAo@lBBvJ}C|B^fByLzAoG~@sDvAyFjCyC`@g@sAqVx@gStAiObAcJP}CCaDF_A`@mAbBqCn@iBz@kFJ}FH}DU_QJsBvEkVtCaRhAeFrC{VjAgGrBsOhCgJbBwIxA_C`CmFrIkRjSe`@lGwNrFyKpFcJl@wA^cBr@cK\\oJt@mKxFwm@rAcKxB}LlGyWX_AdCsHzBuIF{CM}BOkC_@oDNaBhA_EpUwo@t@oC@gDAYa@{E_@mCa@iAeC_AiDkBaDeCsFuFiE{E_CgE}CeHaAmFm@qFi@aC}AaC}GsGoKqGgFs@_C`@_IjCuG|GkBzBaBbCsBhFUzWAvJDrIr@vHxAvFx@jFrBnFzPrRrCdE~AzC|@bDp@tDBpDc@dCgBrAmEfC{C^mDGgEmAgDqCwK{OkC_OS_DSoAw@iAkBq@oEwByF?kB@yBLkCd@wCUwAZqGlA_F\\oC@kAd@gBfAyDxCqNxHmQzH{B`AeAVqIb@wAE{A]_Aa@s@KwBoAsBmBaBsC}JaH}DmEc@gBe@kAgAmAgB_DaFqEeD_CyCkDw@OqEv@kBl@wAhA}@tA}@vBy@lI[hBa@d@_EaQoDeJkCmBcBkBeAgBq@mCmB{L{AaOBiERkE`@eDLqLhI}DbDu@rByAdD}AbEkCfFeEvCrAr@{@fAwCtAuCrAsBzBaCy@}A_@_BDqCYiAiAcBoCyBgAwAi@_BMuAX_BrDqKhB{CX_BDsBJqAd@cBOiFJcCE_ByBuH{AsD?w@LcBz@mEhBaHNaDp@wCRgBn@eBvFwH~AsDViAT}EvAgEl@_C~@sA|IyJzBsBb@_B|AoC~FsIdCwFpAwBjA}CjEgHjGmJzCoGtHeLlCgDd@d@XnAn@rAx@mD~Aj@xGyHx@g@dCqDtCoBtCeCf@gAxAqNFuBn@iBz@}FLs@`BwEpDyGfBVElBL`AhAl@bBNPeB\\iAf@c@hCfApDpBvBb@rAJOjADvCT`C^TjFqA|@@nBr@rC|AfEwBhAmBj@Nh@v@fAjGn@~EtEzDvAJtCy@lD_BvAgAbAqArBsA`EiApCY|Cj@tCRXBrCP|Ap@hGlHrA|An@`@pKeCrCa@nD?rC@jMO`PApAA~JKzKe@vJcA`Cv@vA`Ap@TnC]z@T`Bv@hCFtSQHfA|BZp@oIGeCk@gEe@_JJ{DbAoFt@kHxDqQz@kCvFeKzDgFtPkWnDgG`CuFnC}I`AaCnCyDbCyEHS|BsHpBeDvByFr@UbBv@vB|BvAp@n@gBr@hDd@nGL~Dj@pEp@vMv@|H|AxJhEbTt@tBzAyAdD_FrGeLzGkP`K}EjEm@xVAnKf@vUJbFb@v[bFz^fEdAp@~AlDrBdCnC~EfDfDnA|@lAL}AcZw@yIqAe]KmFMmGs@kSIia@k@uHUsX]gPq@kIe@mDGc@Pm[i@k[HqMWuTdAMrKuAhHmCdL{Fz@_BvBaJjBcL`DmL^aCJ}FKmOPmAl@k@pC{AvB_BJ{AQkBNuAvBcDhCmBdO{HoDyIy@}EkAeQgIl@jBed@jIdAtAePW_CsGg_@qJ{o@|I|@`Fgk@f@kHt@}_@JkB`@sAj@YlFVnARnDwo@r@wOVsC}p@g@S[Q_HrlA{~@?twx@qEuDyDeB{BkAOy@cDAmBHiBl@}Ax@uBxA_@fAOjAHxAt@lDUb@_@Pe@^c@j@Qd@OdAICCAPoHA}CyAw@qZnLL|AxBxD~@~@{L~Im@f@mAxCsB|DgAlAo@r@MZ_AlAcAz@SB{@YgAFgBz@eClBe@aBFE[}AkA{DwBoC_A}@UGAHs@]cEoAClBLnBeA|BJXGDFVHVFCd@`BzCOD~AZn@@JzAWJU@}@Km@\\SJp@Ap@O`ACZ?Z@NPb@v@~ADChCbEJ`@pAXb@TFFHJGBJLqAa@}@Gk@UAJg@IKO@Kw@[k@TCK]FUP@J}@\\BHSTI?AjCG?G`ADZrHvF@?BG`EbD?GDB?h@DZHR~ElK\\bA?n@m@xCo@|Ai@jBk@pDOv@G\\@RJr@DJxF`Gb@ZJBnAHtARPFNNLXk@f@AHQC]jBGCYTKT@Xs@d@uAb@a@H]BWGa@SSQOUEGm@qAEEICIQGDc@uAEDYEqBcA_B}AoAyA]Yi@?{@nAiAnBDHSTGE_@`@?HCLkBAQE]QCHE@}AjBgAjBH`@{CnE@JYBIJDA?JKNIFEGu@p@u@f@e@ReAT@J_Bl@?FEFVh@EDBRf@nBt@xBH@AlANh@dAhBlBhBgCz@BHEBMLq@RCKa@NoAJYLmApBq@kAa@n@EGEFDFAVJV?JI?g@^e@f@^`ANQ`@Pb@YrBi@Nh@?h@C^JZUhBGbADd@CvAJfA@`@J|Ak@r@Q?Qq@UQo@Da@Ag@SmCaB_@KIFCV{@@YDuDk@WlBgAMyAm@OMMOJS@MICmB{BeFbKTTEFbBfBaA`BE@s@{@CBa@_AGDe@k@wBhAj@bAFBg@bBaDzBKPEG_@NC\\FF[d@kzQ?pAs@"
+    },
+    {
+      "id": 7,
+      "name": "Periurbano Noroeste",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.889173836290176,
+        "maxLat": 38.0223912,
+        "minLng": -4.9985994,
+        "maxLng": -4.786131710768069
+      },
+      "encodedPolyline": "m{lfFpxn]cB}AgGgImLkUc@Ww@BcBlBw@d@gADuFQiAUcAu@kAQeEBkBU_JuDcKkFeHmGmFo@{DxAyAL{BOuDuA_FeCyE_DqBiCuA_C{AkEg@k@kBqAgDgBqFiF}AcAmCcAsAgAoE{CgAwAk@mB_@gC@oE~AiR@iCUeBq@cBiBuC_DmDeBgE}A}EsDiNuAwCaBgBeH_GkHqEsEgDyEyEsDoEsByDw@uCyAcE@_D`@yBxBsGPmBMoAu@kBuFcJ_@qAqAc_@u@oDmEcLmAiC}@eEMeEw@uF_A}C_G_OmAsEa@eE{HmKwCuJwBgG}B_DqBeF]uEHmD^aBdCsG`AyDEyF|@sV?}CIkBa@sDwBuIGgDBuOjBkXAoA_@iCQiCTgFA{COiD_BcMuA_E}A_D}AyDkA{D{AkOo@}MGoNMu@q@cBkFsJgBeEcFmOeAmA}BeB{CaBsCyDsDeJeA_EwBiFoBmCq@uAW}AAkFe@uBmDeImAiAsBwAaAaAq@uBOs@YmA_@_Jg@mCcE}BqBiGCeCyEu@cAo@eCiEq@{BaBwB[uAUqBO_Ie@cBaAaBaBe@k@iACoBa@kBqAqBi@eBBaAPy@jFaKjBoE`@oDMcDmCoIi@aDmAsB}BaDkBuBk@{B[iECuDNkFx@{FdAiDF{Bi@iEJ_B^cAp@gAzFcDzAeBt@oA`@aBJaCE{FJwUSwEDqBToAvAgBHqAIiAc@}@aFwDyAwBeBuE_@kCYgEQuG[cBu@e@uA]iALcA^_AbAkAtBgAr@_ALcJcBoBI_BXiCvA_ARcA?}Bq@{AUqBnAwARqAI{Bm@kBScBLgAp@]|@CFaAjAo@NaADs@aA}AaGkAcDq@gCWiBw@sIgAkEo@iA{DwDi@}@?mAbAgNv@oDfAqA`@s@^qArB_D`@eARcACyAUg@sAy@uE_B_Ac@]s@U_BBuAXeAh@aAPuAa@oBw@eBu@Yu@Ni@fA_@vAEfBNjBEv@UVwAFq@McAg@k@gBa@mD_@{Ae@u@q@_@qAd@uC|BsB`C_AbBYlBm@jCu@lBmAzA}A^gA@q@Ue@yAG_Bj@iCnAsDOwAk@m@{KoB_CHuBl@kBrAqCj@eBKgB_@{B_C}AaAqB_@_CIoAX_Bz@a@lA_AxF[Za@Hs@m@q@kB{AeHc@gD@kGL}CKoDf@oAfAwAlDaDdA{A|@kBn@uBhBaMPc@vEgCy@oGn@i@xDqABCjzQ?IJlAzAZf@W\\[\\qCzB_@T]Ls@LmF^]JWPKNu@tBOTUTa@Py@RkAp@{@`@gDnAcAZ@Hm@`@M`@GCU|@DDUtB?r@^dBJVvAXjAUjAGn@HjAGr@~B]fDKJCT?`@Tl@UHeACe@Bs@r@}AhB{AsCqArAlA~BgD`DVbCt@d@JKJVx@u@x@h@`Ao@h@j@?bA^\\p@Mt@z@lE_@V{Ch@Ed@?^NP^Bb@KhAoCz@?b@zAb@ZVE`@o@pAq@x@y@PaCJoBr@}AnBgA~@qANeB\\o@j@@`BlCMvDm@vCoBfCiDdB`@bA{APBDbBt@l@cAxBg@lCd@lAjBzAx@\\BxCXnAd@r@TELkBf@wAfCcDV|FIf@FdCmBrBaAjBYzArAj@TXNr@Qt@OZ{@r@U~@q@`AS`A|BhAHNtAyCVoAJUV?XlDN?Vc@v@cA\\m@r@gBnAcAJPpAvCfAbA^z@l@j@bEsCpAzBADFDDJEz@NHbA?\\^YNDfBCbCzAz@o@jD{@vBq@Mo@m@q@Di@\\{@s@{AXFj@?d@H?^Xj@C^^x@`@X@^MRFRPp@MRw@b@c@h@QnALNhBXjCi@LW@C`@JXY\\kAF[_@gA[w@J[nAFDS`@DDB`@L|@Rh@b@NpAc@VUv@UPj@FEb@p@Pj@CRGDHVFE\\\\aAtBLb@f@PXRX@Rg@v@iAXI\\F\\TTp@VEVUd@Yh@bA\\E@kBb@}HGsCKsBPiA^oAbBmBJc@bF}CwBiINa@Z_@C{@jFeKD@d@RR`@jC`DbEyGhAt@pAf@xA{CXsC\\k@XLJrAC~@Q\\[\\Q`@KhA?NxA`@`AaBX_@Je@?IQgAe@]AwBXCAa@nJ`H`@bEwAhJ~e@eCQbKT\\RlAdF^hF\\pAXmBtO_@`FiB}A{AYaAxEuAQs@|DhAP{@hF|Cb@eAzHuEu@q@xFgCi@kBfNgAx@yBhSjH|An@iHfF\\bBmOpEHl@{FeB]dAaK|DS@kC}@oAx@oJdAPZuEdIrCvElBlBBz@@rCq@lMK?b~]oKfUyTxg@aMtV{CdFcVzQ{YzUoEzEoO~C{A@oAGgc@qHcHoBcCkA"
+    },
+    {
+      "id": 8,
+      "name": "Periurbano Sureste",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.6658228,
+        "maxLat": 37.889173836290176,
+        "minLng": -4.786131710768069,
+        "maxLng": -4.57
+      },
+      "encodedPolyline": "{a`eFj|{ZzDlDDxC\\dFCpDo@|Cw@~AqCU}EHwFdAiDhAsE`@gEth@c@bFiAvJrLlFzLvGlBl@|Ks@z^gCzAAbFfPPhD_DfQQzD^`CtB`HtGpRhCpIj@xCcIvAyGzA{Az@iAvA{@tDkAfDiOdWkKvRuBrH}D|OyBhKlDjAvAp@HzB\\lAt@A~@s@zBA`@}C?cBrA_AlCHdEfBfBrAbA?x@OpCzF`AFi@zARd@jFs@lBBxJvHtHhFfB`BbAlB|@dAbBbAbAhB|@hCD`D_@dEMtAFxAlAzAnA`Ch@jIK~KH|Je@jWa@hBDr@f@vAClBeDnGYzAhFtDjL|GdUhP~JhKTt@nAbBzBfDkCpD_A~GoQ`P_I`Gr@fCaSjLqIvDsTfGaFpCmF~BiFfAyLhByJrB}CnAaCzBqQcAwJgAgFY{G~BkFTsF}AoHf@SdI`AlMpAfIzBjF|D`GhDdEzExJ~EbLMrFbClNy@|Ea@|DOjJ^|Er@dBrCxBtEvBfKjBiFtOMXmCnGo@|@{E`@}BxAcDnDoAl@wB\\yAU_CwCmB}Dh@yDyD_IaHaLmBl@{COgAbBBbBfJlbAi@`@oBNuCkAsAuAcBwDiAcByB_@mGAqIb@iKmCoEk@aCFtDrRwGpEsLbHsH|EqAhC{A~H}GvIuArAcBz@{Bv@y@yA{E_Lcq@pZuSpIiNtG}FkBoGcB{B{EuDuFyC{CWtDs@~FmJoEoGjUaSfy@O`Bh@~GvEeAeCbNsApMgAnG~J`Z~CeDhB_CpI\\pGnAbEtA|FjEpF~FjCbETtJKvK?bJTxK}BJqCd@cBxAqF|FbKp]UhDDvBp@pClBpDnBzBlDjAzGzDdDrCnFpK~Ap@jEpAcB~GPdBjBlGnBzJfAnH~AfBm@hCg@~DkArCnOvCdIdCh@jAb@pEDzJq@lMgAlMOj@alX?a@g@iDeDyAcEe@}JOmHA_@f@yEg@eD}@{CcAeCyCeFaDiGoAuBISgF{HqBmDuCiFkC{CiB_B{C_BiEkC}DoCyKwGkDvI}HpKwI`GuHxAwEJoEq@_Dg@wKy@}Ej@aCxCuA~DXlDbJfOjFxC~B@jA?~RlSpGtGj@b@LStg@r[}Q?c@Qq@]sAc@oFsBcPaGa@UM?GC}@DaA@cLuKaFeFyFaGuE_JyD{Ii@eBiDiK[yFzA_Fr@_CpDgE|AStC_@pFHbSnCtE{@~@Cp@Y`Dk@bB{An@WtC}CzAsAN[`@a@tBmFlAiCUMFO{Bq@ab@oUwQ{LcHiEiUoNo]gTCA~BgCuHoLaCyCiBoB][?wua@rue@?xLzI"
+    },
+    {
+      "id": 9,
+      "name": "Periurbano Suroeste",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.7136426,
+        "maxLat": 37.889173836290176,
+        "minLng": -4.974982470546029,
+        "maxLng": -4.786131710768069
+      },
+      "encodedPolyline": "q}feFb{e\\eU@qHJZ`BGvAeBrFUzIk@nAwApBcBxCu@xBvA`@tCMrKaAlCI}@lI|ApBjBzDnFhN`Fdd@]|@sHdKuG`GyCnBQjAg@fPw@dFLjDtFz@rElArDjBr@pAFtBGfCg@fDiBhEc@dCc@|DwG}@kNuAnAlGlBfIr@~EArCH~CVpBbAbFD`BWtC_AhHE`BjAdIM|Ag@zCEbDDbBTlARtBCfAc@t@cC~As@~@[TgBHsA\\s@l@a@bAOpBgAbEE`A\\nAp@`B^|DCdAs@jCMvAHn@MbAc@p@_A`JF`Ax@|B@xBHlAnAvAf@xE|@lEoBrDMpAJzCm@nFa@zAxDnCj@bA~GbH~@jA~@b@pGdBbDjArMpHjPzGxEzBrA`Ax@P~B?nASt@Jt@h@|BfDfEjEtAxFv@xBhBzC`C|EVfALfUNvBCbAg@dAeBlBsAhDKrEQzBmAnGs@jCkAtBeA~Be@~AiB~LkArAoBx@Wh@mDtS_Et[OfD?`D\\zD`A`F`B`GrCtGo@~E_@`FOpDTfFnC^lCPdFSpAjHoAxAgC`Fw@hCQjBTnH}JnFcArDa@lD_ArA{FjFiAN}BGgAPy@d@wGzKH|A|@rEjC`KNvA{@rHk@hH]dBcAf@oA~@sAhBq@nB_A|G[RqF`AmCEeARy@b@_GpF_B~ByAbG_@xKm@dMYnA}AdEiAlBy@tBe@jBOl@i@nDcA|EaDlM{E~FUhAs@g@q^eh@_OuUoHeM_EuHcRw_@eC{DqHiIkEqD}IeLyHgMeHoK}IaMqImMeLwNyFgG}CqBW~F^xJiBl@mCj@a\\|EoZdHyKtByDwLnAkMnFi_@JwCOiBi@mCiFwScAoHGoDhAkIJmECsFFcFPwCp@{CxEeMPsAWwJ~@cHzBaKqMfDeIxAiJz@a[hFkFZqFLyGCsh@iCmGoAiJcHeReMkF{C_CgAk@xAoAnE}@vFfChC~NvLxPrPrAbBv@nNp@vP~@pPj@nHj@~EdD~MHdBOnBkBvJaCrQLz@xI|Mn@lBdBlVj@|MRxHiHlVgBhHeGnBsAb@wBzAuBxBoBlDyAlEiA~Fq@fI[zFPbF|BrP_Cx@_c@lLeJrBuOpEwb@|QsLxFcOtGgKdFuVpKkFxCgBl@y@CeA[iAu@q@Mw@HkJvGuBh@}A?iBeA}BiEWeAy@cAcEqG_DmGqAqDeAuBiAgAwA}@sBe@cCDmC`AkAByBSaBAeBl@g@d@a@LuCaB_EuCoBk@_B@eEdBkIhIgBbCWbBs@bCqAbCmAvAk@TqDq@qCeAeBaBaBi@gAOoAt@yFvGgA^cDNaFf@iN\\oJ?u@v@}DjGaD|GeEvGqCfD{D~D{EhEiA^wObAsItAq@b@yDbEmA`B{BzAwFbFsOpPeJdJmHbGmGbJmHfJiE`FcB|BmJ|UiMpX?c~]xPOn@AL_BhFbAVBhBlUC@{@Jw@[gBIBxAt@`BFCRv@LbDt@^rAZAH`@HpKdD|Dr@VLh@NR?AEHATBw@_KnP{EiBmNFEqF}_@]yBfAa@KiBkBwIwF_ULGhMuHfKaCv]dAjFi@JArCtKVKFGAAt@a@pG_DlBcADBY[eA_AwByBwAiBnEmBfAy@|@{@f@y@EGKaAO{A?KISEg@q@oEFCRQCIl@a@l@pAh@g@^i@P_@}@_An@uAbCbDCFDDc@x@CCCF~A`BVa@FCNa@GEOg@G@EUG}@Bu@BGa@c@jAeBgAsA?KLg@RWZK\\D`@LVNBp@\\JP?Hl@b@K?Kx@_C@@DGPKnB\\W`AANEFtAhBXd@@Jz@xArC~GOLFRLDCDBDFVHb@oAx@Rn@rAo@@[F?Zv@vAu@aAoFHCQy@tAu@LDxDtQKBV|ACRH^\\D\\bB^OjAlGRTLC`DuA]}AFCe@uDCqB|B{NRWrNrFVS\\k@uIeMkVo]wKaRcQ{P_EuDuBy@|Q?`DpBrAhAfNrL`AjAzBpEtOv[hNlTfFpD\\VLFzAfAvGzA~HpDR@pC`Bx@@p@FbHn@LIBIH@Pq@nAwB~BiDt@cA^q@Nw@Vc@nAq@P]AUhBiJMSO]OcAj@mCJ{@JcACeAMmBSy@Ww@oB_DDG~@_@a@eB}An@EFu@aAEK@ON_@NQ`@Ka@E}@IcCMy@Ou@GqK}AyFu@eCm@{EiD_D{FiCmGsCiD`lX?a@xA"
+    },
+    {
+      "id": 10,
+      "name": "Poniente Norte",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.8778986,
+        "maxLat": 37.9017319,
+        "minLng": -4.8266663,
+        "maxLng": -4.8058954
+      },
+      "encodedPolyline": "mkifFtum\\kH}AxBiSfAy@jBgNfCh@p@yFtEt@dA{H}Cc@z@iFiAQr@}DtAP`AyEzAXhB|A^aFlBuOxAZVeDhBTVkEnC{@qHqBMvAWFQCScAg@iAd@aFJ]l@wDxBjAVyB^YdIxNnCfB~AHzNK?BjBElJc@t@OdEy@|Ak@zLmEdKiG@BMFvF~TjBvIJhBgA`@\\xBpF|_@GDhBlNoPzEv@~JUCI@@DS?i@OWM}Ds@qKeDa@I@IsA[u@_@McDSw@GBu@aBCyAfBHv@Zz@KBAiBmUWCiFcAM~Ao@@g_@ZsCp@{@AmBCwEmBeIsC[tEeAQy@nJ|@nAAjC}DReA`KdB\\m@zFqEIcBlOgF]o@hH"
+    },
+    {
+      "id": 11,
+      "name": "Poniente Sur",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.855255,
+        "maxLat": 37.8897287,
+        "minLng": -4.8059161,
+        "maxLng": -4.7837132
+      },
+      "encodedPolyline": "gtefF~si\\ACmDkJmMg]oI_UaDsIaQyd@bR{K`@wBpHZ@?bLd@pQt@|XhAtCQf@ErAIxDgD~CoHJA|@EFBL?`@TbP`GnFrBrAb@p@\\xCjA~DtDbQzPvK`RjVn]tIdM]j@WRsNsFSV}BzNBpBd@tDGB\\|AaDtAMBSUkAmG_@N]cB]EI_@BSW}AJCyDuQMEuAt@Px@IB`AnFwAt@[w@G?AZsAn@So@nAy@Ic@GWCEBEMEGSNMsC_H{@yAAKYe@uAiBDG@OVaAoB]QJEFAAy@~B?Jc@JIm@Q?]KCq@WOa@M]E[JSVMf@?JfArAkAdB`@b@CFCt@F|@DTFANf@FDO`@GBW`@_BaBBGBBb@y@EEBGcCcDo@tA|@~@Q^_@h@i@f@m@qAm@`@BHSPGBp@nEDf@HR?JNzAJ`ADFg@x@}@z@gAx@oElBvAhBvBxBdA~@XZECmBbAqG~Cu@`@@@GFWJsCuKK@kFh@w]eAgK`CiMtH"
+    },
+    {
+      "id": 12,
+      "name": "Sur",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.8437447,
+        "maxLat": 37.8796516,
+        "minLng": -4.8022552,
+        "maxLng": -4.7658206
+      },
+      "encodedPolyline": "g}~eFb}h\\cHo@q@Gy@AqCaBSA_IqDwG{A{AgAMG]WgFqDiNmTuOw[{BqEaAkAgNsLsAiAwl@e_@MRk@c@qGuG_SmSkA?_CAkFyCcJgOYmDtA_E`CyC|Ek@vKx@~Cf@nEp@vEKtHyAvIaG|HqKjDwIxKvG|DnChEjCzC~AhB~AjCzCtChFpBlDfFzHHRnAtB`DhGxCdFbAdC|@zCf@dDg@xE@^NlHd@|JxAbEhDdDtDpEhClG~CzFzEhDdCl@xFt@pK|At@Fx@NbCL|@H`@Da@JOPO^ANDJt@`ADG|Ao@`@dB_A^EFnB~CVv@Rx@LlBBdAKbAKz@k@lCNbAN\\LRiBhJ@TQ\\oAp@Wb@Ov@_@p@u@bA_ChDoAvBQp@IACHMH"
+    },
+    {
+      "id": 13,
+      "name": "Sureste",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.8677012,
+        "maxLat": 37.8950507,
+        "minLng": -4.7709828,
+        "maxLng": -4.7456222
+      },
+      "encodedPolyline": "kqefFryb\\I}DJu@?CEuJq@gCkC]?UyMs@KCiD{@_BmCeDcHwAyAuBuBoDuDuIkILKkAiBwDsM}@yCmByF}Lu^EFcByJu@mDIyANkA^gAtByA|Ay@hBm@lBIbD@Nx@zBjAxDdBnFpEhBnB`CxCtHnL_CfCB@n]fThUnNbHhEvQzL`b@nUzBp@GNTLmAhCuBlFa@`@OZ{ArAuC|Co@VcBzAaDj@q@X_ABuEz@cSoCqFIuC^}ARqDfEs@~BqBH"
+    }
+  ],
+  "source": {
+    "method": "geojson",
+    "url": "https://download.geofabrik.de/europe/spain/andalucia.html (OSM via Geofabrik Andalucía extract, 2026-12-09: the 8 urban districts (admin_level=9) of the municipality of Córdoba, relation 686415; the rest of the municipality, which OSM does not divide, split into 5 periurban regions along the urban area's centre lines)",
+    "license": "ODbL-1.0",
+    "attribution": "© OpenStreetMap contributors"
+  }
+}
