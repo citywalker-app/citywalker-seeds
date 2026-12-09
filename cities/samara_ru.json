@@ -1,0 +1,146 @@
+{
+  "id": "samara_ru",
+  "name": "Samara",
+  "countryCode": "RU",
+  "aliases": [
+    "Самара",
+    "Kuybyshev"
+  ],
+  "centerLat": 53.321417,
+  "centerLng": 50.060924,
+  "radiusKm": 29.15,
+  "regions": [
+    {
+      "id": 1,
+      "name": "Kirovsky District (Кировский район)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 53.1679905,
+        "maxLat": 53.3245481,
+        "minLng": 50.1125908,
+        "maxLng": 50.3904596
+      },
+      "encodedPolyline": "gdkdIurzpHoK}CkKiHkFyE_DgHnCsXFkQqCiPmIkWuGkSoFmLwQaPwEcE~Ci`Cje@mpBzf@so@|[kf@d@yGu@}GmAoq@Hq]}@aBmA_BmAyCAqBd@{AbAY~@PfAy@f@s@hBaCh@u@lA}Md@gH|AwApAoAr@uGcA{F|@y@iAuEAqGx@kJqHoKyLug@_AuDu@uCbB{CjCcEhG{I|CwC|BcBf@QxFiChF{BlH}ChMeGtMoHnCeA^Kvi@yTpc@gjEJgC\\wI~B{KhIsBrB_Dl@mK|UmYMcYrHx@vLeGlB_E`Rg`@bTyl@}AsD{NkK_J{EeR_BgL_@wUxGqLpFc^t_@aSujBmMp@Xad@\\aAxXJ`hA\\|Ks@vEp@rDqBtFpC|Ff@~@sG|AgGlA\\bA|EtAuAv@e@vAoH`ByHhAkFnGgVfD`DzX{dAtE{PdByEvCqFvBwDtCyHnCmJdA_QGiDOkBuAkBJo@gIeW{FmQ~@gA`CuCd@mBlPa[jC}Ez@cB~BiExCsFjGcFxe@ob@nCzDfD`@|F~GbGpH~CdFtErHzQv`@xBpKPbCnN|o@tBrHIjNPThAHp@v@|B}C`O|i@a@tG[vJTnJ`@vHzCnMf@vBX|CfBtEtHnL|CbBdAfD`HfIlDfFvMpPtMnONfTfAbDbI|FdReBtEa@hWaLzNmGxFcDjAi@hBXrZg\\vFuHxVe]pKca@zNnPpBjFjAdFe@pEfKdIXcDd@n@l@pEjAZlN`CgAdFiGk@fAbKqD|RfUuPpImBpET`PdEpCrBnElGlEtIbDhVfDbRrAhEdC~Rgm@~z@aYnTyErM{RhRet@v|@_CmH_EyMoJmJkWuKeNgFkFp@uHdDkCtCqByGsCnCaB}@eBvA}N`Q[fBCvBi_@lf@}AhBcBx@gCl@uCj@_D\\aJ`B_Et@yBx@kBtAgAvByBvFaJ|Wx@xINp@`AdEx@lCxInW~\\r_AHRqEfG_BfEgOjR_NhSs@|@SXQHhEhMaRtWuXn_@iWf\\iHhLgBaEcCsFgNfRkJjMmH|JyC|EgFzGgZha@yG|I_AkBWi@GIgIiPaBeDqLaVgKmTO[Q]]s@CGoIcR}EiLM[mAvCmDtI}HxRuC`GgEpIsBdEkB`EaCtGc@dBMf@i@xBS|@}@fEKf@]rB?DaBzJg@rDABOz@Ot@Id@oF|YBDHFnGtG`GrEhIpGb@`@XxA~FhEDtAaAfFmDbRoGn\\}BjLwAbE_OtR_QbWoC`F_CgGmN`U_BH_@vT__BjgCh\\dHdDo@fCoD|CcC`Ez@xDjEjBvFlDJ_IrAq@fFtAnFfEjAqA~Ej@xElAZzAeCz@x@w@jDTzDtCbFlGdGqEd_@aAz[kFts@Gv@iFuZ}HNqFkByPMqP`\\yLmEc_@eBxF~j@FpO{F``@aKjSkNrM}FlCcPpCuHF"
+    },
+    {
+      "id": 2,
+      "name": "Krasnoglinsky District (Красноглинский район)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 53.2647765,
+        "maxLat": 53.5509321,
+        "minLng": 49.7313889,
+        "maxLng": 50.3577635
+      },
+      "encodedPolyline": "}lleIedpnHa@ch@gBBmBpA_@_IVcEl@{B|@y@]uPWeBG_JePXw@wsB`_@QB_DqF_AgCc@n@_PrDu@LmEvAYzCsfGycA_NtC_dBo{@wE_KjfC{bAkVij@ga@N_Mv@_`@xAan@wsByP}SoTMxKyMkAErAgAGCr@{D]A`A_EgA^gJmXkDh@cQb@BhAyi@wBUNsIiOcGdAktAnx@|EvKkhEkfAaItLypHbYhCpBsiEeOE`P}XrFeMnJyThH}W~AuFxBsDdGqErLyJfCqI`C}E`Ps]rA`BhA`AzA{@pCg_@b@{Mz@eMlB}HlCsGzBwCXYdCiCpBcG~@}EQuCTqDbIuWu_@}Ff@}PHyCpHuL_@_u@hCbBfBiL|DsRxQobAxEuKfVhMpEsOgD}We@uDYmFH}Dd@wCn@kBlFiUpBwIvGm^lBsMlDcVfPri@hKx]xH~b@dDlJ`Id@x@snAFqK@y@xi@~`AEcKe@oYo@kNhJsTvm@pqA`Uk_@|PkYff@vhAhWqb@tm@gcAxd@gv@~AmCrKmQvHgMhHqLJQtBsDHMl@iAfAkBHU`@aARg@hA}B]}Hm@cOsAyXkFo_AysAoMaLzCey@r~@cJrCko@}AwAE_eBcIgC}B_CwCaBhEgAJ_Ag@yEaDqCpBlAj@d@t@?`Ao@ZqBDcAVu@nCwBt@]fDkAb@UsLsEuKqJnGuGn@gIqFkHcHyGo@oHfFsHjKyC_D_Ch@iAyJsN_w@nDeM|AcEvAgDYiIiB{AL}s@rBsBqDeUa@}GJsCFyEbE}BnAx@~ABv@oC@cF_@{FxP_MdM~n@CrDxF~TjEnGxFaFsFyUlHuFaCyKeHm[hDcQaB_WmG_HwEhB}EsDm`@bHgR~JeCoUnh@sWvDwIS_BaBiMxCyAdB~M|M}GXnBbKa@`NoHgFub@yEaWbEoCbH`Y`QlUlTsK{Gml@_G]d@{PbEbApJz{@tn@a\\p@iDRSrWqMhBoR|A_A~E|Npk@mUjDjXib@hTuNfO_AbCiA`JmDfBoa@pSm_@jRx@fe@d@dW`Ldg@fM~l@z@d@fT`cAtFtW|@`EqFhIZpCvIhx@uB`BaLuZeHyO{OHeSvNcJsc@AhKb@pLlCdOhAnEjBdHpHtN`|BdFlXl@xE_AlAUtk@go@lJkKdGeEbHSnDTtUzAfr@nEJDnI`DbAdJ~@hI|G|vAC`CBvKWrYW`KCvCvH`]vClCbEzC~AbAnBTnBO|AeAjD|ReAH^nBfAVzE_BpMuEdJy@hH{CnAIvAr@pAhBxBg@zB}An@cD?{C^iBnAiAzCeChBkDt@kDJqCz@iC|@yA|@sHpBmIdA}Hr@yK]aI\\kHz@aFG_Cc@oB\\aGzF{L`LgNhJeIbGq@`Fa@rDuF|A{E~BuDfCeD~@kMtBcNzGsK|Sm[`CeR~@_CsH{ReJsQyByB_FgKoAkEc@qDQiH[yCkDeNq@}@{AeFkAyCk@}Bc@qC?}BGgAo@mCi@}@cAZs@Ju@a@}@wBy@sBgK_QuAaE@sB\\kDf@w@EeAYsBDkCq@EYlDg@GFuCsI}TfDeKpF_In@}FlAoY{r@iCLwEn^`BrAyGqBgTd@m]d@AjEoCvB_BbEiI~EmGjGa^|Dw`@l@}DxHeh@nFaWnE{Slp@fIuG~xBqBlnArDvTlCtSpFl@w@`ScBzNHrtAlZmAtn@ev@Sas@aBIOqFvCgAgB{PlAs@jC|VxBDpKjFzF`OvCnA`MnDdDcAQyFlDg@_BiXjKmBrBnRdBhBtAyBf@y@PwFbBiJeAsA}@wCG{Cr@a@`AfFjAj@d@iDxDiDpCT|CxAvCwCzBhBzBiHhA}A`A{Q{@wAdCmFfA^d@{FxAwHpF_JbIaLr@qG`PR@yBjDeOj@n@k@nBZtAn@LxAw@p@{B`@o@h@w@t@Fh@sGD_GSoCj@B?_@EqF`IEjCeTv@oGq@aJyAwD_AyGjV{LdD_F`KuLtBsAbB{Dt@iGq@aBIsHf@AQ_UhFJ^wJ`@CxTu@|FX~Kf@hCm]OcBuC]TwCtEej@}D}A~@{ItKvCfE_I|FZbIcH`~@cx@xSqQr_BywAoBkFWwBk@Bs@Qu@k@}FgNkKs@nBgLeCoTD}CVqDdB}EZcBAeBs@KgA^cAzAuAKiCo@oDf@qE|BwA?eHFu@yRVmBeSbFMf^WxDwAvJaBfEiFvYwIzFyLxIE~@pBN]dIeDS?fF`@fGq@X_KgYgAgDm@A}CzBaBjA@o[dEp@b@Ax@EtKsZkBoEiCyD}@j@qC?o\\jNh@sKzDoEbCwG^oF?iD?wEaBmBiB\\?tBqACAbAC`AEnBmBdAk@HgC`@K}Ch@c@BmCg@[UHwAN@rH}HkCeBzAEfBwAD]yEVaErA{ENkD~NLfDX`DZ|BTpBbBlC[|@gF`BqBzDcAtAyDg@yDlAm@FwBxBsE~DqFxCpEjAbFnAtBz@bB~CwChHn@d@`BdBfGxVwEhDoFuBuLqEcJwAeQLwCYyAg@}Lk@_Mi@_MaAgUuEiCqBWqCcE}@_D_D{D{@CkAwAg@iBeAcB~@aHsKeNsA_AkGgLg@aCgAcCcPkJ{ExN[gAoLtLgUtRkEwNwJ`F_GvDQlKaMcAuc@`@HsD|BiERyXbb@kNbBwDeBwIgMxAcHFs@{AfEmNrFkGnBmC}B{A{B{ArBcIIkPgFt@aO_\\bOwSeFyILwB~BcDgCkLwD}H|AwEnAZtKaAi@kMf@cH~NrEfGrKpMhEdCpBfMmNjF`AbfAuPbHJtAeApB_@`B?fAElHbHhBzLdCvFe@jOp@dDbF|FdApC\\[LpC_@t@aAlCP`FPpDInEp@tF@fHh@`FMvFw@tFeCbIe@nCPtDt@fCx@j@@bChDbFrChCrCpGbBcCjDvBbBnCnAlA|AnAb@dAAhErA|GjD~DdDlBzEl@hEk@vDJzD~Ap@jC~FdCxAQnCf@pGdHvDfDdBDlBDjDfCpHlAzDb@xEpCrFu@p@FnAm@jCLrBV|Bt@lD`DjA~B~EdAhACv@Aj@b@vCbH|AtAvAHzBq@nCoBXmAEsCDyAZeCzKiKx@wDpBaBIgDhAmEKaa@lMq@`StjBb^u_@pLqFvUyGfL^dR~A~IzEzNjK|ArDcTxl@aRf`@mB~DwLdGsHy@LbY}UlYm@lKsB~CiIrB_CzK]vIKfCqc@fjEwi@xT_@JoCdAuMnHiMdGmH|CiFzByFhCg@P}BbB}CvCiGzIkCbEcBzCt@tC~@tDxLtg@pHnKy@jJ@pGhAtE}@x@bAzFs@tGqAnA}AvAe@fHmA|Mi@t@iB`Cg@r@gAx@_AQcAXe@zA@pBlAxClA~A|@`BIp]lAnq@t@|Ge@xG}[jf@{f@ro@ke@lpB_Dh`COrVm[yMmFvBqHwAwQ`MS`e@aV_CgWbAExJ`Q~EGrH{NyEmJmEsIyHCjU}QaBw^aAaCa@cSWeCe@i@{dE_KaAw]}EqM}BgBcC{VmEiH`JeGhFwMtHsNzIqGbE_F|OcHfOsY~l@kL~NgVxUaNhKkUrJmPzD{Lh@eScJqRng@}BbGkAzCmI~QqGdUeJxXqGlRyAjEoAbDUj@_@~@{B`G}Sjm@{Cf[gEpWkK`q@e@zHI@_@FaANmCb@?@?j@?LiRlz@iOz^}CbEsGxDoK`CwJv@mDkDqCX{BxBgArAu@h@_Ad@k@bAsA^mAx@gBzAw_@c_@y@a@]u@WGmBqJzDiRk@eJ~GqUv@{T^wInBkYOcu@m@m@yXp]_BpB}Xdb@aCfEqE|GaDnAb@xAwGjLkaAlwAEFiCvEs@\\gErGy@bFgKnS}EbKq@vA}H_Au@uLiEw@FmKnH{BpGtEzDqDB}KgKm@gBeEsBnAkFiAkCrDPxCbAfASvD}DjA}@VqFfGcGAaE`@qC{AgKgMiJuDsFsJiMcVcaA|HaFOgBoNaIfC|B|^_A|DvExFY`ArAjVDp@uDzCcCvCk[~e@cGbJuLxQe^|l@dA`B_@~@t@^A|Ck@dBV~EvCz@c@fBUvEmAZu@~@ShB@^XRVYRcAx@cA^?NfAi@~@F~@b@n@b@hBOlBc@h@c@g@[cBYoAe@Sg@W?vA`@p@z@bCFpAt`@zFJ@h@dDf@hDPxCG~AW^GFk@r@MvAFlWBlJ^nHx@jIV~BNlB]zAGrA@dANjAGfB[xBmNp^kNv\\iKhXaDjDuBrC}E|KgA|Fi@zAgAd@aC|AaAzCSrEYzCaAhBmBp@gVru@{C@eFfO~BzCai@jgB_CnjBYpTvBhj@{]ly@wDdUmJxj@`AlPlBjATv@@lBCvA?bGJ|Cr@vB~@d@xE[vAsA`BSOqCFoFb@cEVk@dHTFnBVjCl@vAlAlAbZhPE`^pJHSfiAjy@hGaE~_Bhz@~Iu@n\\_C|eA`wBrStJ}cE`{@dI~CekA|s@hCb@aL^mWEgNe@yQa@eRGiVp@qJ|D}MhAgJ?oGa@cKa@wM?qElpAbDsEt[oCj\\{Ct_@}AlSzh@p@NlHJvLC|IOlFEtId@fPx@rLbApGMfKWnGcB~AeHpAaCkAcOi_@{Mx@h@bIj@dFb@tKK|GPzLd@fJl@bKAzI^lKxA~WrFpu@te@GNvTb@l_A{Ari@L`Mb@rOEtFfBxU^nNaGYmcA}EoCrrBk@zFgEn[yCnZsKpp@yBbH_@hVmJpfAd@z]BlGw@dDkCbDwBz@_Cf~@bBfIf@~FXlHH`DDlEHvAPtCKnDEfGFhAf@zCdArBg@`Ea@hDg@tHWhKIbHCpBFRNf@AtBWRQl@?jBNxDA`FIrFKlDaTL"
+    },
+    {
+      "id": 3,
+      "name": "Kuybyshevsky District (Куйбышевский район)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 53.0919014,
+        "maxLat": 53.1757975,
+        "minLng": 50.0088041,
+        "maxLng": 50.2574146
+      },
+      "encodedPolyline": "ualcI_jfpHYqGYuL}@mWsK_k@oL_r@mH{i@wK}i@mNeo@mQ{c@oa@qv@kI_WqCcMcD{Y}Dqq@kEak@m@w^j@g`@tAq`@hEmX|Hc_@lFeTlCavA|FynB|AeeAtCe{@pAgw@cDmo@kCk]vDmAvLiDdDAhElAt^bThBsAtFb@fAwBh@kFyCgCeBqHvAyBzFcArE~@FmDWuAu@}Cs@_DaEw@DcFtFkZy@mF~EgOzImXxPiYfT|Mli@tNtXvIpSlEzBx@kCdUmGpBeClAqDvAI`[bRtNn@w^~B_FZ{JbBqJz@eIz@iRV}OK{Ja@{EiAcKk@cC}JaXW`@qIgS_B|CoIwNi@|@iKiSqPkt@dPeJlBs@dBJvA^Hw@FaIL{FN_E`B}Il@fARBxUtb@hMbV`@xArFzKH`HzAQ^bMda@tJ|QvEfP`HZsCgAyCx@k^MiDqDKUN_D@w@}}BnKFBxWbBA@tCzED?fKtDlEvNe@bAzb@TvNKjKgA`Dq@tEqBfSW`SFjC~BlIFT_DrG_m@hqAwBtEcBtEyAtFmAfFmBjMqAhLe@tHAnFfBnEj@`OZd\\mExy@}Edj@_Elb@NzDNvAF`AUdBu@lAs@zAo@hDsBhU{Exh@oMfrAuEfv@Pt@bB^~Ah@rBb@eL|}BkBdA?hEQfADvGfD~@t@vOtB`AdDgAdIcI~KmMdb@mf@_ByErKqMjBfFrhBkuBjDRdAt@F\\f@z@HzAEnAsBlBy@vBkApDa@dDNrCIzBk@hAUhA?tBFxA~@hCf@zBf@tD|AlDbBtBbCn@zEWvFw@z@fJ}AbUwCvPy@tq@dBvMf@|GlAtLxCfRvCzXOlJhBzTNzMRzB^fCr@jPe@nG~AfFpB`TzA`G~AnTl@fKJvIWxGi@~G}@`H@bA~@fBbCp@hBYvAp@{Aps@[pJ_@zD}A|COvCVdCtAbEnAdDJhCKrAkAnAa@fA?xADtAc@vBa@`EHbE`@nDd@fGf@hCVdEBhDYbECvEX~Cr@~CXfFSbEG`EJrCJjGyGF{@}@eBa@uBVcAdAw@~BMhDNtDkBrLgBvFwOi[gKrT{ImFaTv@cCvCeGbE_AmFy@sPz@wAgA}CzAcDeIgOmJyCmP}a@uz@obA\\cAkAcBo@SSTsBkCo@vCmDpIeGdMaJbKgLxBeEUaHoCaD{B{BgCsK|EYh@MzBk@bCm@jBStBKnCi@lGkAtKAbF^vEr@~Dr@rB_JjMo@~CaBjBuCdKkAbE{BjA_@dGyGldAE`W{Cf@IBaB`@gDl@cAf@{Dx@_@P_Dl@e@RU`@Kn@eBvIQbAQj@wAxBUjAK`@?f@Pl@Hj@DbB{E^"
+    },
+    {
+      "id": 4,
+      "name": "Leninsky District (Ленинский район)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 53.187346,
+        "maxLat": 53.2381605,
+        "minLng": 50.0582492,
+        "maxLng": 50.159761
+      },
+      "encodedPolyline": "gfxcIa_ppHyXkNar@_u@iZuF_O{D}IoGwCwHkReH|kD}`Gj@y@xB}C`C}CtF_HrPuTbRcV`NkRqLm]iF{Ny@kC@wBFwISeP_@gUgAqz@IeICgAZsCp@dDfA|FNvBh@zBd@vApIlWdKaMlQxh@WZrRfm@}PpTlCdIjA~CnDdUjClRpAjLdBdAkIxh@dLzGnZzPgEjXua@xkCcLbPcv@dm@_LfZeFfhA}Wo@_GrS"
+    },
+    {
+      "id": 5,
+      "name": "Oktyabrsky District (Октябрьский район)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 53.1994862,
+        "maxLat": 53.2738414,
+        "minLng": 50.0759125,
+        "maxLng": 50.2031962
+      },
+      "encodedPolyline": "oa}cImmspHua@kG_HaD{DwCiHmJmQiZwCcCsCw@iKSiKwCqCgB_EEeDa@aCmBoAsD_AaEc@oHS{H\\oCjAkCrH}HnAyCYyRcIwd@yGaWmNmf@ud@edA{Bm@mGqGeJmJuCwC|X_t@r|AyaFnGcWnByH`Bwc@xQpFdDbAhHyAxCo@|IsGnK}HpD|Bt@\\fBfAf@Z|FrDG`@O~@xGoAfGwArA_C|AkBaC}E|IaMfDqEx@eDv@kEtBiL~[pRl@cAXc@LUrDkEfKeO`JoMxF}HdC{CxEvMnA`E\\hAbD`CrOnd@b@tArIdULTv@q@ZUf@EV?jCIdCsApAAnBfA`WcAlHWFKzACnBKjVe@TjP~@~_Al@bm@`@v^OjAoUvY[rCBfAHdIfApz@^fURdPGvIAvBx@jChFzNpLl]aNjRcRbVsPtTuF~GaC|CyB|Ck@x@}kD|`G"
+    },
+    {
+      "id": 6,
+      "name": "Promyshlenny District (Промышленный район)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 53.16012,
+        "maxLat": 53.2935454,
+        "minLng": 50.1267457,
+        "maxLng": 50.3226339
+      },
+      "encodedPolyline": "_aedIek}pHeH{X}G]_H_JFw@jFus@`A{[pEe_@mGeGuCcFU{Dv@kD{@y@{AdCmA[k@yEpA_FgEkAuAoFp@gF~HsAmDKkBwFyDkEaE{@}CbCgCnDeDn@i\\eH~~AkgC^wT~AIlNaU~BfGnCaF~PcW~NuRvAcE|BkLnGo\\lDcR`AgFEuA_GiEYyAc@a@iIqGaGsEoGuGIGCEnF}YHe@Nu@N{@@Cf@sD`B{J?E\\sBJg@|@gER}@h@yBLg@b@eB`CuGjBaErBeEfEqItCaG|HyRlDuIlAwCLZ|EhLnIbRBF\\r@P\\NZfKlTpL`V`BdDfIhPFHVh@~@jBxG}IfZia@fF{GxC}ElH}JjJkMfNgRbCrFfB`EhHiLhWg\\tXo_@`RuWiEiMPIRYr@}@~MiSfOkR~AgEpEgGIS_]s_AyIoWy@mCaAeEOq@y@yI`J}WxBwFfAwBjBuAxBy@~Du@`JaB~C]tCk@fCm@bBy@|AiBh_@mf@BwBZgB|NaQdBwA`B|@rCoCpBxGjCuCtHeDjFq@dNfFjWtKnJlJ~DxM~BlHdt@w|@zRiRxEsM`YoTfm@_{@fFhAfWrFbAn`@bDrEn@rCaL|CqWmFm@?`AzIiF|U{@iDzBiBZkO{AlAqBsJeHXkLtIz@pEPrUdEZvIbLjVf\\fMnYvCxXfG`]jHbSgaCjs@sg@qGkYpZcS{RaC`JnAhKqN~Oi[~_@t\\bgAtJt[k_@nb@iCzCkC}HwA_EeAoDcBoFeG_QpF_Xa@wR?yEg@_VWiMfHcE{Ya~@_VbZaE}MeKhM`Wp}@_NbQlLl]Nd@mInLY\\k@aB_HpJmGqQsNpSdRnh@rC`IyQrVnTvm@bAvFm@x@gDpEwOzSgCbDs@bAqAhAsHdKq@bEaCrDyXp^yD|Fe@m@_IjLcAxAeIzKdIpTrMf]Ph@gKdOsDjEMTYb@m@bA_\\qRuBhLw@jEy@dDgDpE}I`M`C|E}AjBsA~BgGvAyGnAN_AFa@}FsDg@[gBgAu@]qD}BoK|H}IrGyCn@iHxAeDcAyQqFaBvc@oBxHoGbWs|AxaF}X~s@gFsDuDkGqRnj@"
+    },
+    {
+      "id": 7,
+      "name": "Samarsky District (Самарский район)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 53.1514117,
+        "maxLat": 53.2080503,
+        "minLng": 49.9530563,
+        "maxLng": 50.1100471
+      },
+      "encodedPolyline": "ydpcIsm{oHya@cBi]Ow[cI{Ri{@qAkKiHam@QeQ}FecAoJ_`AsEofAiAaPfAuNcIeh@eJgo@qWyq@wFu[wHci@iA_PyAog@uB{RdFghA~KgZbv@em@bLcPta@ykCvl@l_@|AyH|MnIdO|Ek@f`@l@v^jE`k@|Dpq@bDzYpCbMjI~Vna@pv@lQzc@lNdo@vK|i@lHzi@nL~q@rK~j@|@lWemAvTzTbqBpA|y@uGfeAmWroAmSlVeUn@"
+    },
+    {
+      "id": 8,
+      "name": "Sovetsky District (Советский район)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 53.1444412,
+        "maxLat": 53.2288262,
+        "minLng": 50.1887606,
+        "maxLng": 50.2845075
+      },
+      "encodedPolyline": "qjxcIwniqHMUsIeUc@uAsOod@cDaC]iAoAaEyEwMeCzCyF|HaJnMQi@sMg]eIqTdI{KbAyA~HkLd@l@xD}FxXq^`CsDp@cErHeKpAiAr@cAfCcDvO{SfDqEl@y@cAwFoTwm@xQsVsCaIeRoh@rNqSlGpQ~GqJj@`BX]lIoLOe@mLm]~McQaWq}@dKiM`E|M~UcZzY`~@gHbEVhMf@~U?xE`@vRqF~WdG~PbBnFdAnDvA~DjC|HhC{Cj_@ob@uJu[u\\cgAh[_`@pN_PoAiK`CaJbSzRjYqZrg@pGfaCks@lRvc@bEa[dJdMvJIlCdFfCrCjAdEFpJIpL]nLRjJ`Pvj@|J}MnB}HnB_HxAnBeEpM_BhGaA|Iy@hK}@tGIrILhIvApNbA|Kw@rBw@tEQnI_@lKeBpO{CtMY~HcAzF{@rCoB|BiEzAsEOcFcAgEg@iAd@UbC\\pA@hBVxArEfDjGxJtB~FvBEdA^vA`ENvCSbBa@^]]]q@e@HUx@MjA@f@p@b@hDrEz@Ot@n@TtBN~AbAzBn@K`AgA|@i@f@\\JrAO|AWtBYzBe@z@e@b@q@k@{@EqAxA[lM}DfBoBz@yPhY{IlX_FfOx@lFuFjZEbF`Ev@r@~Ct@|CVtAGlDsE_A{FbAwAxBdBpHxCfCi@jFgAvBuFc@iBrAu^cTiEmAeD@wLhDwDlAmDbAwEm_@wZ_EaA`@t@zBjBrHDhEoF|BvBlNzAvI_G|@sDdAeClAmE~C_AOiBFm^`Bkt@fB{k@dCkVd@oBJ{ABGJmHVaWbAoBgAqA@eCrAkCHW?g@D[Tw@p@"
+    },
+    {
+      "id": 9,
+      "name": "Zheleznodorozhny District (Железнодорожный район)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 53.1677525,
+        "maxLat": 53.2036213,
+        "minLng": 50.1036425,
+        "maxLng": 50.2017148
+      },
+      "encodedPolyline": "kzpcIwzxpHeO}E}MoI}AxHwl@m_@fEkXoZ{PeL{GjIyh@eBeAqAkLkCmRoDeUkA_DmCeI|PqTsRgm@V[mQyh@eK`MqImWe@wAi@{BOwBgA}Fq@eDnUwYNkAa@w^m@cm@_A_`AUkPzk@eCjt@gBl^aBhBG~@NlE_DdCmArDeA~F}@{AwIwBmNnF}BEiEkBsHu@{B`Aa@vZ~DvEl_@lDcAjCj]bDlo@qAfw@uCd{@}AdeA}FxnBmC`vAmFdT}Hb_@iElXuAp`@"
+    }
+  ],
+  "source": {
+    "method": "geojson",
+    "url": "https://download.geofabrik.de/russia/volga-fed-district.html (OSM via Geofabrik Volga Federal District extract, 2026-12-09: the 9 city districts (raions, admin_level=9) of Samara urban okrug, relation 575015, one region each)",
+    "license": "ODbL-1.0",
+    "attribution": "© OpenStreetMap contributors"
+  }
+}
