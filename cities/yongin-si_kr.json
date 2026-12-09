@@ -1,0 +1,371 @@
+{
+  "id": "yongin-si_kr",
+  "name": "Yongin-si",
+  "countryCode": "KR",
+  "aliases": [
+    "Yongin",
+    "용인시",
+    "용인"
+  ],
+  "centerLat": 37.228318,
+  "centerLng": 127.222957,
+  "radiusKm": 23.53,
+  "regions": [
+    {
+      "id": 1,
+      "name": "Baegam-myeon (백암면)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.09309235381268,
+        "maxLat": 37.204355912754615,
+        "minLng": 127.32672014092037,
+        "maxLng": 127.42982266646477
+      },
+      "encodedPolyline": "okabF{_lhWfDaBd@YHGfByBT[r@mBFUBKB[la@}]`DyBl[~LxClGb@lAZz@NrELdDhVg@xDaRkN_d@nAqAz@s@XIfJmAvAMxAb@n@RN@J?ZARC|Bm@HC`CeKfCuWtBse@[o[zCwP[iIAKU_@[_@IISSuDeEcMiXWq@CGGUGWEUEm@Ao@Be@JY~B}BNQnEwBlYgDnHaAtOaDjBeAp@NnRpE|@d@XNtAbBdBrB`FnEpRzDxSsBnB_@pBy@rQ_HtJ_@pKaIHGxDmDhC_LDgEy@sJ{@wNVoFfFkK|HqOjGqIpCv@f@bApD|J~P|GjMn@hLcDrLx@jNjBvP|GpThP`IbBdMnT`EjN~B`CzB|BjLfFpFH|@YDAlIgGl@kBv@iCFyGBiFAiFMoEAa@?S~FsRjGaMnAlBnHvKHOb@s@jB}CbEmAlGbIzHzJnCE`HsD|GyC`SyGjDrAbFrFrAbDGPi@pB^rFbErN`CrEpO^_ArBoBnhAVzE@d@?F?NAVEv@kHrQQXKL}CtCUPQFmOjFu_@dQg@RI?QAk@WGEu@_@OGU?sEhDQ^kGjOQh@WxAG^Kx@CJCNG`@?N@n@LhE@JDTBJ~LxSB|L?^?FZnD@FjBpHDJDHJJPFJ@H?t@E^E~@E`@A^@N?L@^Dx@N\\HZNPLPPDBbInI@Li@nBs@pB{AnDg@p@mA`A]PMHO@I@{BCcD@oAV]FEBWHMHKJgA|AQXYt@}DjVEt@mCpo@KhL?H@FBFj@`CDFFH`T|QNLLHZHb@DfDVtCVbDf@nAXxB`EBR?j@Ab@E\\UhAEHEJeT~[p@`Pu@rBuAzDoU~NiAp@iGxDqGbYqElL{S`JaH~By@`@r@nCaM|A}B|Pq@kAs@]yLkCqDc@cD`@WJCCSGyHgFeLqLkHmOiIwWiB}Ug@}CoDqMw@{AcMuGuBn@]FKBa@EkNyHwRqKqYiPgZyTqJEYFQBgBlA_@^YfA@J@xA@r@\\j@Vb@b@h@hBrI?z@yCfQaAxC{GpK[M{F{DoBwAw@q@i@_AIm@Hk@Ta@TYBEPSD[Ae@Wi@u@u@q@q@QIGCiHsB{OHs@BoCr@mOaJiBcFU[USiLcByKoAUAYrG?~CCrC]xF_K|x@GV[`Ba@bAGAuEc@cMgAsLlMgG_BgQ}E}FzC_AYyAoA[W}PeYkFaPeKuLa^sGgIFaT~Io@Ze@h@IXMZwAlAqBPO?w@?qHyEbE_SI}DCoCB[hAqG^}Ad@}APg@RWFKHIHGRA`AJd@FH@pAATGFGPM~@gATm@H]DSH]@_@?U@g@HcTAICUCUOa@_@a@}@g@O]eFcWoEsR{BiG"
+    },
+    {
+      "id": 2,
+      "name": "Bojeong-dong (보정동)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.29158631519204,
+        "maxLat": 37.32423028079846,
+        "minLng": 127.08831098648984,
+        "maxLng": 127.12708159515269
+      },
+      "encodedPolyline": "ecwbFqg|fW~FzFh@^j@^pPeA~DkCr@e@rIiCxIbOr@jI|K`X|BjCDBXRp@`@XRXn@@j@IlGiBpd@gClNmAnC?|L?dAvJ?rCyIjRIvQ?@tB[fAE~@vGGhBC`BCS|KJ`ARp@HVZz@h@n@n@Xn@n@fAbCb@rA@f@@n@aAhFeDlOGT]l@KNc@\\k@^l@jc@yWeM}FjC_PuOw@_BaRk@aPGyC`AM^oD`Fi@b@M@E?K@e@M}AuC}HuBiDoHwC|A_@oMz@eO[eEcBSg`@sAwFdRuCeAiBqBg@u@c@u@]{AG_@IuAEiBEwASaDEq@UkAU{@_@}@aE_JuB}e@BmBP_@\\g@nIiGj@KrD?X?Z?AwVAuCcAo[[uE?E?KVgF@EbKwKXQzCmAnLbDlEpA"
+    },
+    {
+      "id": 3,
+      "name": "Bora-dong (보라동)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.221693126372,
+        "maxLat": 37.26603242059482,
+        "minLng": 127.09982225171957,
+        "maxLng": 127.1562138827903
+      },
+      "encodedPolyline": "{blbF{dwfWgHoI_C}A{@mGPgDtFg@{AiFoAa@c@cF?gUUoI`BcFeC{DxAaE_EiIeDiEeDFaDeGPeOdBiJaE_KuGsGp@wEhAqEpCiIvCiBtGmDxIm@rHv@pQkEnGkUHSBG~AmDlFeEvDeAfDy@h@SXKPINKjBoFxAgEzD_LhE{KlAqCVa@~SsWRKVGd@G\\?~@D^DTL^j@n@f@fChBt@^~Cj@ZD~@M|UcDJCv@U`@]`QkOj@w@DK~Q{LbL}BnH`GxNtH|AbAhAzGdGbJoEpz@RbFC^]jAKRCHWh@eBbD_ChBmExCwP~KoAPoBJ_BGuAAeDDkEL}[~KsJzEwElCoBvA{YfU{MvM{FrXMbA~@hPbArJDRFNVz@BJ`A`EFv@NdBVxCt@nQJ|GMxCaBpDyBhDKXCHADQdA]dK{G[cE}@q@sAyC{D{JsGeBNmIr@mVx^"
+    },
+    {
+      "id": 4,
+      "name": "Dongbaek-dong (동백동)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.25342098535392,
+        "maxLat": 37.3016928272869,
+        "minLng": 127.13817774992258,
+        "maxLng": 127.17711045392065
+      },
+      "encodedPolyline": "slnbFmjegWxCl@\\@p@E~XmCj_@{FhJaEpD~J~KjPl@f@TZHZtChWqAvOAj@?\\Bt@D`@@RvAvOBRBZDHLNl@Xr@VD@JB@^KlBMrA]xDc@RKFuEbAiB?cBQq@?cC~@{LrMiG~G_ElEqGzFi@d@mAfAuFxEaHrCu@NoAXqFR_HUoBe@KCaF_@G`HLdLs@E{@UqFKsL@kd@jKqBp@iTbLKHWn@Mj@Cv@B~EKx@kEyJkK_l@uHsEoA_GyAoCGs@DyBBo@@UCk@c@_BUy@GQKe@CKKsA?[@c@?OLyAHu@?w@g@_Bc@qAy@uASc@Ma@COCSCk@i@iNG}FKw@Og@]m@IOm@k@uLyJqb@eUaAYaCa@lKeQhRkGp@S^GrGu@`@AfCVNDZN`@Zd@p@h@|@PVXb@TPXHxANh@BF@JCBANOfE}ERWNYt@aDf@qBh@}AZm@Vg@b@o@dAu@bAg@hWyL`@An@?t@BbL^p@Dd\\~JtR~FtTdG"
+    },
+    {
+      "id": 5,
+      "name": "Dongbu-dong (동부동)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.164221593420706,
+        "maxLat": 37.24071435362828,
+        "minLng": 127.20975536933865,
+        "maxLng": 127.28634183122733
+      },
+      "encodedPolyline": "odhbFqzsgWNSdAwD@S?UOyO`AaMLM`KwETBLF^T`\\fTjYfTLDFBbI\\\\@F?d@A^Al@EzJi@zE{@F?J?d@L|@\\hHvDnEhElU}DVKTMLITQZWjCkCvDkFXa@DGBGBGXw@Nm@BMBQ@YGQ{@eAe@c@@uClFkNHQ^OBAjAYn@Kf@Ir@MPINGb@]NMTSZc@b@m@T_@bAkE?i@IYSk@uA_DOWu@{@GGoDkGaGcLK_@Q{BiAyYBwND_@HM`@e@FI\\]d@_@l\\_NhH_CJCFAfIa@jEOv@StAq@FIVYjRmYqEud@Cg@?O^oLTNb@LJDd@FPBvCHnW{B~PPrLRtY`GxFrAdEtBVLf@Tx@TtK~BF?TA`AQTKJe@XaAj@wAb@{@Zm@LUHOVSJELEf@MfCAjWhCjNrExHlCn\\xMzB~B@HAFgB|Fa@pAYh@Yb@O\\CJ]bH?L?H|@hMeHxBw[~S_EfZXzDqInI_@R}G`CoA`@G@{Bl@a@HI@mCf@cFdAo@Xk@`@KPqCzOwPt[o@nBeFdREbAUx@e@t@a@Z}KlCuSvDwGfLoDdEGHMJMF{C`Au@Rw@Nk@FM@E?i@BWAMCSEKEOCECI?KAuCJW@eALI?q@HKDKJEFCHEJG\\EXCh@QjHAT?H?LTlE@~EC\\CZKdACLADEFGBIB_DRi@Bw@DQBG@OBGBIBEDEFADCFaBzEANQfE?L?J@TBTRrAOrJQZOXQ`@ENENEXAL?NBRDLH\\BHN`@Nf@J^@N?J?L?PCRO^OZGHc@rCA^YrBCNENETAFG`@?LCr@?J?n@ADANALEFGHGDMDOFWJUFUHYF}FdIEDKBg[tCeKVg@_@a@GgBBkCJk@F{IpEiMhOoB~Bu@`Ad@gBHULmC_@e@[a@aAUUFcAx@QPe@b@[xAwPnDik@CO??PA\\ErBCtCb@~BTzA^hCAtBs@fGMd@k@~BuAfDMVEHCH_@Na@PWHq@TyADg@UEAyCkCq@q@i@OC?m@CaHpA_Bb@g@T{@^{@l@]^g@h@gApAaA`AkA~@EBu@j@QLsAZoCHW@uCDsDD}BYsOeKn@qB~IoR`@[JIn@O^IN?|AG\\AdAIJAXKn@Wv@u@bKo]\\wAPyA@cAMqCs@uMe@gDAIeFcWEEqKiJsDaDkGqCaDkFS]|KmgA"
+    },
+    {
+      "id": 6,
+      "name": "Dongcheon-dong (동천동)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.32952807504292,
+        "maxLat": 37.37214238803066,
+        "minLng": 127.01609156596106,
+        "maxLng": 127.10277595201102
+      },
+      "encodedPolyline": "ip~bF{frfWdAIRGhBg@`Bm@t@]jA}@|CcCbAaAfB{Bn@eAN[DWCs@ESo@oBeBqFOa@{A_DcAmAOM]g@c@q@{AiC[m@CKGSm@qCEW?I?I?aCD_@@Il@iDLm@d@_BJYHMzAuBDCn@Qp@GlAAZGTEXKJEj@e@n@s@FGV]`@k@Xg@x@cBzBaI`CkKhVaZRUNQBKd@gDBq@W{QjCyEhNyAhi@O?tD@dE?fI@NCvWmBpHhYzD}CdRyAEuC|@cHfXCN_@|Dg@nJ?LJ`@zAlCNVhEpF}BbMoHf]mGzXm@DODUHc@\\GDi@b@y@r@WVyD~EU`@]j@iMx_@_FpQK`@iE~`@?P@l@Fh@z@lFcB|h@HbAXbAP\\z@fCPr@b@bEBd@?t@Ez@MxA[bASj@IT{DnKKJcDlAiE`GCvNkChHiKjQg@l@GTyDrLMb@?f@NlE{Qdf@uLbKaQrCy@Fc@CYCeBo@qEeCgCeBcD_CIKeJcOmAaCISYq@U}@Ic@EUI}AkA}AoAaAYQeAi@aGsBiEmAoF{BCCUQgBkCSc@O[IQGOCEGGCCEEEEiAk@WIc@Mu@SgB_@}IaA_@Db@wGMe@AECGBoBLwAtGw^rHck@p@eLJkADUb@}A@GFQJ]R_@NQJEbBk@fBg@HCFCNGDC\\SZ]`@s@zFaMdBiGx@_CXo@Ti@v@wAZe@`@c@^YNGRKl@Gl@C^FXFt@`@XPP@J?x@ClAK\\IRIPMpC_EJUBS^kEA]?KKu@Mi@Ki@a@iAIYIY{@mDAIGw@C}@AyAAgAF_H@Q@UHqA`A}J~@cFhC_Np@gDtAsFf@eBNe@z@eCFQHSZy@h@gAj@y@`B_CpBiCvB{BROz@w@JEh@[`CmA`C}@jAWv@M"
+    },
+    {
+      "id": 7,
+      "name": "Giheung-dong (기흥동)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.21564072428447,
+        "maxLat": 37.247880011375074,
+        "minLng": 127.08878178576394,
+        "maxLng": 127.15160402018091
+      },
+      "encodedPolyline": "qzdbFm}`gWlAeAXW|LwDnAkAc@dAo@pIUxEBnBhAjTFd@r@hEnDlS`@fAfDnHvAtCZp@DHf@`AFrBmAhK}Gl[IjQyJtn@oBtIlCpJNv@BLGnKWfRY|FO|@Ir@E\\E~@OzBGdBIzCKtFF~@pHtu@vC`RnBdHLb@ZfAnAvHOb@iKYw@KIAoAUwA]_@KQKQMmAaA{@iAi@cAmAqCO[eAwB[e@{@kAyAoBmBeBmGgFqGFYBQNMREPYvB?R?t@DLHLyBrM_Ip@a@@W@U?YEoJeCiH_DIIkC}BIGOKwA[}Cc@s@GK?y@DY@iBJQBMDODmDxAIDEBW\\SZGDc@LOBgNp@qP_GmCeAaAa@QeFeBgI}B}HaAkCkKoRi@Eo@G\\eKPeA@EBIJYxBiD`BqDLyCK}Gu@oQWyCOeBGw@aAaECKW{@GOEScAsJ_AiPLcAzFsXzMwMzYgUnBwAvEmCrJ{E|[_LjEMdDEtA@~AFnBKnAQvP_LlEyC~BiBdBcDVi@BIJS\\kAB_@ScFnEqz@"
+    },
+    {
+      "id": 8,
+      "name": "Guseong·Mabuk-dong (구성·마북동)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.280962834435776,
+        "maxLat": 37.324698463860166,
+        "minLng": 127.10326639001305,
+        "maxLng": 127.16723530480509
+      },
+      "encodedPolyline": "ojtbFeidgW`AXpb@dUtLxJl@j@HN\\l@Nf@Jv@F|Fh@hNBj@BRBNL`@Rb@x@tAb@pAf@~A?v@It@MxA?NAb@?ZJrABJJd@FPTx@b@~ABj@ATCn@ExBFr@xAnCnA~FtHrEjK~k@jExJ`FvGbKBvEdCr@jK{@rKka@x@UCiAp@[d@eHrNKPCHSt@OnCZbDb@rDdBp[c@jHEb@Q^y@z@Q@[EgADwBt@EBMFCBORqAvDCLc@tLQ~MALE^Bn@tA`Mz@tED`@Dd@?zBc@j@aAZkADcB?}@^eBx@e@l@q@pAq@xRaBBiBBwGFD_AZgAAuBwQ?kRHsCxIwJ??eA?}LlAoCfCmNhBqd@HmGAk@Yo@YSq@a@YSEC}BkC}KaXs@kIyIcOsIhCs@d@_EjCqPdAk@_@i@_@_G{F_@wFyNuS_KmYyIfC_@j@_CbFGKEIGOAGG[EUKYGOIK]]{@m@o@i@ECEKISGYSi@Q_@]e@MOGMS_@i@y@SWGIEGEIEO_@_D?KBODSHSh@iA`Ed@jPc@pEeJfDaHlGaMLSLGzBu@f@OP?XDr@XTNHBHBt@TPBH?f@Bd@AvHkAREj@OPIFCHERMPORUb@u@FMF[F_@@_@Ds@HWPYJKlCwBVSbJaGtHuDfGgC~A]NqKbB_HtDiXNiM`A{Y@]FY|EoMj@@bADj@]d@oARs@v@mE`C`@"
+    },
+    {
+      "id": 9,
+      "name": "Idong-eup (이동읍)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.08636494526573,
+        "maxLat": 37.22794842888958,
+        "minLng": 127.14983127526253,
+        "maxLng": 127.27329438999574
+      },
+      "encodedPolyline": "ulebFawegW`NgE`Aw@`l@{k@hBkBZi@La@rA_GZiFh@ab@AyBEWiAwDKUYYOS[u@I[GYi@kGdCo\\L}@B{@ViH?U?gJAQAO_@aDuBuNkBcVBcb@o@wKt@aAnB_ChMiOzIqEj@GjCKfBC`@Ff@^dKWf[uCJCDE|FeIXGTITGVKNGLEFEFIDG@M@O@E?o@?KBs@?MFa@@GDUDOBOXsB@_@b@sCFIN[N_@BS?Q?M?KAOK_@Og@Oa@CII]EMCS?O@MDYDODOPa@NYP[NsJSsACUAU?K?MPgE@O`B{EBG@EDGDEHCFCNCFAPCv@Eh@C~CSHCFCDG@EBMJeAB[B]A_FUmE?M?I@UPkHBi@DYF]DKBIDGJKJEp@IH?dAMVAtCKJ@H?DBNBJDRDLBV@h@CD?LAj@Gv@Ot@SzCaALGLKFInDeEvGgLtSwD|KmC`@[d@u@Ty@DcAdFeRn@oBvPu[pC{OJQj@a@n@YbFeAlCg@HA`@IzBm@FAnAa@|GaC^SpIoIY{D~DgZv[_TdHyBtNnMxM`Nt]bICrEUlAuAdIBJdJhLLF\\LzBb@`EjCZVJPp@|BDTJnEDbF@b@p@xHFb@JZDHFHHFJJNFTB|HrB~KlDvAt@fBpCN`@TtAVpALf@FVFRL`@pBtD\\CbLiD~@]ZSROh@]LMTQ~@wAvAkBNKlRsD|EjAbTpLbCaB`E_ChEsBNGhC{@lFa@J@hDp@`UfFdGlCFBPLVX`@p@T`@BP~B`\\@JGb@CNCNWrAK^e@tJdA~ODXlDfVrJhHPDD@~DxARHLJzAbBFLj@xFB`@?pB?N?PEv@BjBTjD`@nB`AbBdHdJPNTFN@PB`@DXPPL|BtBjAzBHTxBzL@R?XYzFO|BUpBk@hAvHtX~@pB\\r@|AfBj@rEDl@HfBJfDAJEVOPIHaCbB_EvFSv@?Rb@x@VHxKbCjAAhBMdA]`AaAjBkB~@WtAEdFd@^N`A^xD~Br@f@jC`Dt@hAn@dAnCtH@PDX?t@rKzObUhTbWdGpWpMRVhFjIR\\|@|Az@`BJ\\?LANCb@Gh@RbD^pELbALfAPj@JPd@TwFxEmRjKOKGEyBo@}B_@SA{MdH_WnRak@|WiKpISB{BZUcAOs@T_CFu@H_Kw@eIcDkFqKgK{G{J{KkQyPmBoOq@kYtB_A|BaB~D_C\\k@HsEqAmC_BiGkFUY?QLu@?YM_@Q_@a@_@e@]oHmDK?QLcFnDa@`@QZGXEHGVIXGh@W~AQ^GLS\\i@f@UNIFoHpFE@cCc@ICcCkA{HaDmNoFuMg@gP{BIEiFcIyAcCIOEICGw@}Ca@mBGW?QBWFe@PkAH}@NsCCQEIKKsCcBc@Ge@CSAgGEyDJ[BUDc@Ho@Dq@CKCWIwCcAyFwB}JgEGA_@QqB_AsA_AMO]K[GMAeGCS@mIrC}Aj@QHGJGHA\\AVAp@@LFj@CPI`@m@jC_CxGqAlDmBpEYn@_@x@a@j@g@j@wAzAE@GAaAkBISiO_I_@Os@QUE]GWAg@DiBPcCViJ|AIFqGjL{LtPwHpFk@\\OJWLGAIWIWMc@KY[{@MYWc@GEEAOAo@A[@K?_@HQDa@VKFYXaKjJqV~[aBfKg@xBEVG^?P?T@R@F?FTdBvEzVbKh]zFrPFLzBdGN\\HPT\\\\f@BDLNFFVPXR^TJHNVDLBL@L?FBjADjBAJc@`GEZCXIb@CDCDIJGDE@GBKDyB^iIxC_KbDUWUYQMGGc@_@uF}BSEiCa@}UoDKAU?[?I@yDdAEBID{]l_@wEr@x@pCa@~DlAvDsDd@g@hA{C`AmDcAs@iAyBSiAg@iCsAi@wDkGsEqNgBqEeJa@QSBg@NqElC{CbEu@pBgYlTiAr@kIv@_G?cH_@oAjA}LvDYVmAdAeGcJiA{G}AcAyNuHoHaGK}ChCiKzFaIbCwAj@a@jLcW?ISaMEy@wAsFQ[qDwFs@m@m@SUBO?MAKAy@_HFi@vD}KNW"
+    },
+    {
+      "id": 10,
+      "name": "Jukjeon-dong (죽전동)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.31522540906975,
+        "maxLat": 37.33996058258117,
+        "minLng": 127.10270015460546,
+        "maxLng": 127.14246435710068
+      },
+      "encodedPolyline": "kxybFkh_gWhC[xAY|Bi@nAk@VQDCPQTUFChBQFDBDFFHPPd@j@~AFVBLFn@Xl@RPTP`@J\\Pb@XPPJ\\D`@BTAZCXUZQL]^u@pAQZCV?N@F?FR`@BFDFPTRRPRPXFJDRBNAHALKd@i@hAIRERCN?J^~CDNDHDFFHRVh@x@R^FLLN\\d@P^Rh@FXHRDJDBn@h@z@l@\\\\HJFNJXDTFZ@FFNDHFJ~BcF^k@xIgC~JlYxNtS^vFmEqAoLcD{ClAYPcKvKADWfF?J?DZtEbAn[@tC@vV[?Y?sD?k@JoIhG]f@Q^ClBtB|e@uB|HcBDkBDwWTiIF_B?eD@K?W?cDCii@NlAiA~DsDfBeDRg@J]BENs@Hc@jA{Cp@kBbFsKpGmGqEgN?UAI?K?UDk@@S\\sBl@iCl@}@\\UXKVQhAqAxCwEDGBEHO?U@E?IE[aCqNi@mCW}@gAoBIKGCQGE?uKyJkAeSQgR[mDCKaE{PmEmQp@qCEsBAu@D}A@IBGL]x@uBDMLWLYZa@z@w@`LuJvBT|Q`AvCLvPDj@C"
+    },
+    {
+      "id": 11,
+      "name": "Jungang·Yeokbuk·Samga-dong (중앙·역북·삼가동)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.21313385465759,
+        "maxLat": 37.258338488684764,
+        "minLng": 127.14922559568247,
+        "maxLng": 127.22111328771611
+      },
+      "encodedPolyline": "__hbFytlgW|BXrDEtCEVAnCIrA[PMt@k@DCjA_A`AaAfAqAf@i@\\_@z@m@z@_@f@U~Ac@`HqAl@BB?h@Np@p@xCjCD@f@TxAEp@UVI`@Q^OBIDILWtAgDj@_CLe@r@gG@uB_@iCU{Ac@_CBuCDsB@]?QN?hk@BvPoDZyAd@c@PQbAy@TG`ATZ`@^d@MlCITe@fBn@vKCbb@jBbVtBtN^`D@N@P?fJ?TWhHCz@M|@eCn\\h@jGFXHZZt@NRXXJThAvDDV@xBi@`b@[hFsA~FM`@[h@iBjBal@zk@aAv@aNfEOVwD|KGh@x@~GJ@L@N?TCl@Rr@l@pDvFPZvArFDx@R`M?HkLbWk@`@cCvA{F`IiChKJ|CcL|B_RzLEJk@v@aQjOa@\\w@TKB}UbD_AL[E_Dk@u@_@gCiBo@g@_@k@@K@SJkHG_@IS]u@o@cAqBcCuVqYQQsIgBiJs@iG]{COKCEAs@Wm@YMOEIC[CSwAwOASEa@Cu@?]@k@pAwOuCiWI[U[m@g@_LkPqD_KzNwFbFmBWsHUyBoBwQoBsQ[gDYoEC_@AUfBsc@fFqXbAxAVP^ZfAZfANhLsATCvAi@VSf@a@~OaO|IuNxFuq@rAaCLSRIfB[`ALhIZb@MFAfDgCrOdK"
+    },
+    {
+      "id": 12,
+      "name": "Mohyeon-eup (모현읍)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.291976588088765,
+        "maxLat": 37.36042396165252,
+        "minLng": 127.13706271574861,
+        "maxLng": 127.28367385647293
+      },
+      "encodedPolyline": "e_}bF{_{gW|Fb@vN}@nQg@P?vJtAH@HD`Az@r@n@fD~CFFDJDJBDDLBJDNBXDNBDDNBDNJLJFBD?H@H@LAPCHEJEDCDADCLCR?J?VHl@RJDf@TFBJDFDpDtBzKfAtHq@DAJALEHGVQ`@]FIFKBK@IDW?E?EBa@Hy@ToBFWRe@HMBGHIPKR?H?P?bAFp@HzYb@tGcCJCNCfHeAHALAN@NBtGnBhFzCTZXZlG~EtEjDvJxEtMpEf@NX@F?FAVCd@KDARGPGVSROXUNOLMp@m@xCcCPKRM\\KXCL?J?F@f@Jb@LzBn@FlA?J@PB`@BR@JvAdLBJ@LFPRj@tHlRZ@v@GFAFADAPETCV@XDVHRL~JtLfPnTnI~MjHjONZjJfi@Db@f@fE@`@?\\Al@A^E\\GRINMPOP_@R}CpAcBr@iFnCwAfAcE~CYVQTcTdZyBfDuAtDmFxPwJj[Sx@mCdLCP@PFFoFxQm[n@oWl@O@I@oAPyTzEyL~Zi@hBQt@GRCXTlIaElk@@hBBh@@^PvA`@lBd@|ABJl@`CTtA@XERGNmA`BMNmFfGwAx@UPOXuIrPiKzTGV?RpDpKFNbD`FRVvZ|Z`@VVVdIpRxBvIFPBJz@hBJLBDTLdU|EdFLh@Bf@FVHTLbAv@bAf@VJbAd@DB\\VNNFLhArEF^hDhOfCjJbGnTDJFDL@L@X@VAXAVAj@KPEVIf@URE^C`CB\\BR@h@L`@JHFHHvApBJP|GzI|MfPj@p@x@|@PPJHFFFBmKdQw@lESr@e@nAk@\\cAEk@A}EnMGXA\\aAzYOhMuDhXcB~GOpK_B\\gGfCuHtDcJ`GWRmCvBKJQXIVEr@A^G^GZGLc@t@STQNSLIDGBQHk@NSDwHjAe@@g@CI?QCu@UICICUOs@YYEQ?g@N{Bt@MFMRmG`MgD`HqEdJkPb@aEe@Je@@M@ICOESGKQYQSSSQUEGCGSa@?GAG?OBWP[t@qA\\_@PMT[BY@[CUEa@K]QQc@Y]Qa@KUQSQYm@Go@CMGWk@_BQe@IQGGCEGEiBPGBUTQPEBWPoAj@}Bh@yAXiCZk@BwPEwCM}QaAwBUk@mBMo@gAyH@mEB[Aq@s@uDEU}AsHSi@KQmLaYw@qL{C}OeIwVOa@S[[Qc@[QQAGCGaGsbAKoDp@qQlD_HLQBC`@g@Lw@iB}NQy@ESGSW{@W[sA}Ca@qAsBsJyIya@e@uCDKBEhBuChLeR`@g@~@eAfFyE|GkD`A]dIO`KnBnIrCfFF^KjE{Af[qQ`@[VWHOHe@Fi@@[AICYeMwi@W]kBcBKGQ@QDgb@aVKgAuB{EkHqI{EiEcLaGyEeAyDZk@?G?{Ai@{@o@}@m@MIKI_AiAeAgBQ{B?EHgBRsAj@gAnA_BjBoANKEa@Os@CIIUKMMIOEWCo@NUHYLKDiNpIc@Xa@d@yIxLgEzFi@Z_CjA_IjCG@O@QGeA{@c@}@M{@a@sD?SBGBKJQ\\e@j@c@j@_@h@OVIHEPIFG@GBEBM?I@kOAi@WsAI[EOeCsIEIOGGCmGmGmLuLWe@Oe@Qq@EcA`@_BLYbCgF`AsMsAwIkAoAeIaMBKfAmAbAq@v@g@JGDALCb@?d@?p@@ZF`BT^Dt@B|AF`C?RA`@AbCSh@Ih@Ob@WhAs@NMXUd@m@^s@Xo@FK^}@`@aATcAD[Fe@@c@Km@GQMYGEa@ISKc@_@]a@U]Ui@e@qAeAyC_@kAu@eCMm@EQQy@_@}C?M@Kp]}m@@Q~DgVBO@GvAuFRo@z@}Br@gB^s@R]TURQXQlK{FfFsA|A[XKNEHETORMHGFGFG|EwEDGBE`AgV?K?UAUAUQ{Eu@{Rg@gEm@mEkC}Dm@gA_AqBO]kHsPGQSo@Ea@CY?YB]@K@ODY|BgH`@kA"
+    },
+    {
+      "id": 13,
+      "name": "Namsa-eup (남사읍)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.084492615124,
+        "maxLat": 37.18564929013344,
+        "minLng": 127.10866960737441,
+        "maxLng": 127.19981553098265
+      },
+      "encodedPolyline": "wljaFkphgWtJlN{HrKa@bAeD|IOj@wAxOC`@Ab@IfOn@fCHVlD`INFb@F`@@NH@DBFBLN`BEnBQdFGrACh@mBj[CPAHmE`OMd@KVIRCDONEFQJWRi@^YTORW`@Od@Sn@Mf@ENaFtVoDdXoAll@?\\pAbGJ\\PVz@bAf@j@NBPBR@PBTJDB|J`IFDBHFR@RGZe@dDqEjVEJINMJuHtF_@L}A@[DULMPe@tAg@`BUt@SjACZEZAVD`@JZnA~Bl@v@`@d@LZfCp^\\jFy@vI?FCPI`@gAjDQh@eKpD{UnIe\\fLyBv@KBoW|Icn@zTqI|EkAdAiHnGgm@~EOA}EiAo@_UmJGwEeHuBmDbAmIdAcCh@iB?uDYyGAGAGgBqA]S]IOCia@cDkUT}@xCEJGJCBK@O?kG}@sCc@QGGGMM}DsEsBwCe@o@KGIAWJWJ[NgBtA[e@w@cBaAuEG[Kc@k@aIMiCsP{Lc@[SIoNyDoBa@K?mh@~I_GxDKBM?uCIOAWKECMGKKKKqDmDOSEMaDmKsJmN[]KGGEGAqERKBMFMHKLKP]j@KREHKLGBkGfBW@e@CEAeCsACAEIGUGQ?Is@_e@mC_ZAW?e@B_@Be@@I@IFML[HSNYHMLe@Ja@BQBQ@O@K?IT_L?I?IKs@Qs@Wi@gJyNyI}G}FqDyKuKUYEK?GDWJ[Jq@@_@AwAEi@Cq@S_Aa@u@KOyD{FEEqMuGICIC]BxB_@JEFCDAFEHKBEBEHc@BYD[b@aG@KEkBCkA?GAMCMEMOWKI_@UYSWQGGMOCE]g@U]IQO]{BeGGM{FsPcKi]wE{VUeB?GAGAS?U?QF_@DWf@yB`BgKpV_\\`KkJXYJG`@WPE^IJ?ZAn@@N@D@FDVb@LXZz@JXLb@HVHVF@VMNKj@]vHqFzLuPpGkLHGhJ}AbCWhBQf@EV@\\FTDr@P^NhO~HHR`AjBF@DAvA{Af@k@`@k@^y@Xo@lBqEpAmD~ByGl@kCHa@BQGk@AM@q@@W@]FIFKPI|Ak@lIsCRAdGBL@ZF\\JLNrA~@pB~@^PF@|JfExFvBvCbAVHJBp@Bn@Eb@ITEZCxDKfGDR@d@Bb@FrCbBJJDHBPOrCI|@QjAGd@CV?PFV`@lBv@|CBFDHHNxAbChFbIHDfPzBtMf@lNnFzH`DbCjAHBbCb@DAnHqFHGTOh@g@R]FMP_@V_BFi@HYFWDIFYP[`@a@bFoDPMJ?nHlDd@\\`@^P^L^?XMt@?PTXhGjFlC~ArEpAj@I~B]`B_E~@}BjYuBnOp@xPlBzKjQzGzJpKfKbDjFv@dII~JGt@U~BNr@TbAzB[RChKqI`k@}W~VoRzMeHR@|B^xBn@FDNJlRkKvFyE"
+    },
+    {
+      "id": 14,
+      "name": "Pogok-eup (포곡읍)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.25966399596514,
+        "maxLat": 37.32712901669885,
+        "minLng": 127.1701465709023,
+        "maxLng": 127.2816952157052
+      },
+      "encodedPolyline": "_fubFgbzgWzWkJhTwFREHAR@L?b@DnAPd@H`c@pRp@b@jBpAlBhCFDDB~RfOfQpW`DhFfDtFf@bBhBvFJP`KpNbHhJhK`LRRPPxEpDvIbNpDvK|JxMzO~Lj@Tl@Z`@XTPNLJNLThWbc@nGxQ|@vHf@nJzB`EjAbWEj@EPIXuAtFEJIR_@j@qVpUkFaCS_@qBiCQOCPU`AcAnIt@bYDz@FbBr@fKx@pLN|Af@rKBh@Or@]p@U^u@t@}@r@yAdAg@\\mFdCs@XeAb@iAb@gAX{Dz@OPEHMREPW~CAR@XFP`BrDFNrC|BlClOYhM?NFJFHRD\\@hLbBbKpEO|@eCnJgDrI{DbG{CxB[^{BlDoGzT@P@XHNDHJNtLzQzDlULr@Cx@oA~VMh@iJtTuCvGmEbJuTeGuR_Ge\\_Kq@EcL_@u@Co@?a@@iWxLcAf@eAt@c@n@Wf@[l@i@|Ag@pBu@`DOXSVgE|EONC@KBGAi@CyAOYIUQYc@QWi@}@e@q@a@[[OOEgCWa@@sGt@_@Fq@RiRjGGCGGKIQQy@}@k@q@}MgP}G{IKQwAqBIIIGa@Ki@MSA]CaCC_@BSDg@TWHQDk@JW@Y@W@YAMAMAGEEKcGoTgCkJiDiOG_@iAsEGMOO]WECcAe@WKcAg@cAw@UMWIg@Gi@CeFMeU}EUMCEKM{@iBCKGQyBwIeIqRWWa@WwZ}ZSWcDaFGOqDqK?SFWhK{TtIsPNYTQvAy@lFgGLOlAaBFODSAYUuAm@aCCKe@}Aa@mBQwAA_@Ci@AiB`Emk@UmIBYFSPu@h@iBxL_[xT{EnAQHANAnWm@l[o@nFyQGGAQBQlCeLRy@vJk[lFyPtAuDxBgDbTeZPUXWbE_DvAgAhFoCbBs@|CqA^SNQLQHOFSD]@_@@m@?]Aa@g@gEEc@kJgi@O[kHkOoI_NgPoT_KuLSMWIYEWAUBQDE@G@G@w@F[AuHmRSk@GQAMCKwAeLAKCSCa@AQ?KGmA"
+    },
+    {
+      "id": 15,
+      "name": "Pungdeokcheon-dong (풍덕천동)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.31300395891435,
+        "maxLat": 37.33373883548065,
+        "minLng": 127.08018833505835,
+        "maxLng": 127.10456507845076
+      },
+      "encodedPolyline": "gbxbF_uvfWvFeRf`@rAbBRZdE{@dO^nMiFnDiBjEdAzJYnOzCnBKHEDGp@SzJHd@d@fCR|A@N@VBd@@`@?^Cd@Ih@WjA[nAWbAi@Ac@AYCm@GUCs@]WMmFqC}CaBsBiAgEkBkKiFyAkAMIm@g@cJpDyMnFIREn@MpAKXGL{@`BcClDo@^_@RmCPsUtAiEqFOW{AmCKa@?Mf@oJ^}DBObHgXtC}@xAD|CeRiY{DlBqHBwWAO?gIAeE?uDbDBV?J?dDA~A?hIGvWUjBEbBEtB}H`E~I^|@Tz@TjADp@R`DDvADhBHtAF^\\zAb@t@f@t@hBpBtCdA"
+    },
+    {
+      "id": 16,
+      "name": "Sangha-dong (상하동)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.242876482439414,
+        "maxLat": 37.285370123997,
+        "minLng": 127.13053992214216,
+        "maxLng": 127.15913412153554
+      },
+      "encodedPolyline": "}`kbFqwbgWzCNhG\\hJr@rIfBPPtVpYpBbCn@bA\\t@HRF^KjHARAJUM_@E_AE]?e@FWFSJ_TrWW`@mApCiEzK{D~KyAfEkBnFOJQHYJi@RgDx@wDdAmFdE_BlDCFIRoGjUqQjEsHw@yIl@uGlDwChBG?OEqCcBmHuEo@kE[gCIOGMKSkI}FeAb@a@x@k@z@e@h@UDc@BY@K?oABaU\\O?sKkAu[fNz@sKs@kKwEeCcKCaFwGJy@C_FBw@Lk@Vo@JIhTcLpBq@jd@kKrLApFJz@Tr@DMeLFaH`F^JBnBd@~GTpFSnAYt@O`HsCtFyElAgAh@e@pG{F~DmEhG_HzLsMbC_Ap@?bBPhB?tEcAJGb@S\\yDLsAJmBA_@"
+    },
+    {
+      "id": 17,
+      "name": "Sanghyeon-dong (상현동)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.29327478564497,
+        "maxLat": 37.314836034717565,
+        "minLng": 127.05817834925789,
+        "maxLng": 127.09439574895787
+      },
+      "encodedPolyline": "e_sbF}esfWfD`@gB`PmCjXCXOzAo@xGiB|QeEjb@k@|F_QbBkG}AuBaAkJ]c@@UBq@He@L_@NKJKNGJEJAFCZCtAAf@E~@Ch@Cf@ETSl@EL_@z@MPGBI@G?QGYOUKeDeBg]}IMKOUCa@AUjAyo@HiCFyBRsBT_BHc@RiAGkAAi@Es@_@oGCWEoCiA{CcAs@_As@g@kCl@}AjGeEGwFmBwFbDeE]iACG{AgE_SmV{CoBXoOeA{JhBkEhFoDvC}AhDnH|HtB|AtCd@LJAD?LAh@c@nDaFL_@xCaA`PF`Rj@v@~A~OtOxCxBW|DU`Cs@~KdFfRtDpEl@zAjAzATrCvFx@"
+    },
+    {
+      "id": 18,
+      "name": "Seongbok-dong (성복동)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.31001039374286,
+        "maxLat": 37.32914276955996,
+        "minLng": 127.03717054639831,
+        "maxLng": 127.08692654801038
+      },
+      "encodedPolyline": "atwbF}{sfWrBhA|C`BlFpCVLr@\\TBl@FXBb@@h@@VcAZoAVkAHi@Be@?_@Aa@Ce@AWAOS}Ae@gCIe@R{JFq@DEJI~RlVzAfEBF\\hAcDdElBvFFvFkGdEm@|Af@jC~@r@bAr@hAzCDnCBV^nGDr@@h@FjAShAIb@U~ASrBGxBIhCkAxo@@TB`@NTLJGNWh@KTa@j@g@l@oJjIWLaDbAUH_ADa@A_@KWGk@CG?M@GFAHgBfUAZ?F?NFpEt@lCDfLGpAAPWrAoC|I{BlG{JtVmDdHSTuBdAyAh@a@NuAhA{RdI{GbCG@wCNUAIGiFqE}AcFUgAIaAAK@yAJkBDaAb@kEn@eC\\mC@sBVqi@@{TToJV_IHYPs@dAFdETtLk[FQzBgO?Q?uF?Q?MBOlBqJBMfHwXHI|C{DvBeJf@eD@Yr@_KnDaLbEoK"
+    },
+    {
+      "id": 19,
+      "name": "Seonong-dong (서농동)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.21644118895723,
+        "maxLat": 37.24940352490584,
+        "minLng": 127.06597970585186,
+        "maxLng": 127.09474301966874
+      },
+      "encodedPolyline": "scibFe_vfW`A`@lCdApP~FfNq@NCb@MFER[V]DCHElDyANELEPChBKXAx@EJ?r@F|Cb@vAZNJHFjC|BHHhH~CnJdCXDT?VA`@A~Hq@xBsMIMEM?u@?SXwBDQLSPOXCpGGlGfFlBdBxAnBz@jAZd@dAvBNZlApCh@bAz@hAlA`APLPJ^JvA\\nATH@v@JhKXCFaBnEkB|EuKnVq@nAKT_AnA{OrRaR~RgDvC}Fn@WBiC|F_AtBCRL~CDp@H|@RhBkAvE_ClCQNEDGBCBG@i[vCqKCE?kAg@AMCM?KCOG?Y@aAJkDp@q@XOLi@f@{EzEk@qAyAEa@b@m@JCp@l@~@G`AaEUuDo@}DVw@cCcAmCmAkCaCoCcAaAWWEEMKQO{@}ECIIg@{@mGKw@s@_Im@sFAKUkEB_G@IAqB?e@CgC?_AAwA_EuFsDgDbJJ~O}DxAiBNkLv@ib@|AmN"
+    },
+    {
+      "id": 20,
+      "name": "Sinbong-dong (신봉동)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.317926060762886,
+        "maxLat": 37.34470695410112,
+        "minLng": 127.03149695701025,
+        "maxLng": 127.08536853512172
+      },
+      "encodedPolyline": "mjzbFejsfWrUuAlCQ^Sn@_@bCmDz@aBFMJYLqADo@HSxMoFbJqDl@f@LHxAjAjKhFfEjBcEnKoD`Ls@~JAXg@dDwBdJ}CzDIHgHvXCLmBpJCN?L?P?tF?P{BfOGPuLj[eEUeAGQr@IXW~HUnJAzTWpi@ArB]lCo@dCc@jEE`AKjBAxA@JH`ATfA|AbFS|AI`@W\\eCzBwHtDu@Hy@@q@I{@Ww@FqHnDa@Xg@\\EDKJ]d@oFpIqEzFIDa@L}JD}@CyPaB}@K{I_EICu@e@u@g@BwNhEaGbDmAJKzDoKHURk@ZcALyAD{@?u@Ce@c@cEQs@{@gCQ]YcAIcAbB}h@{@mFGi@Am@?QhE_a@Ja@~EqQhMy_@\\k@Ta@xD_FVWx@s@h@c@FEb@]TINEl@ElG{XnHg]|BcM"
+    },
+    {
+      "id": 21,
+      "name": "Singal·Gugal·Sanggal-dong (신갈·구갈·상갈동)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.258864552221574,
+        "maxLat": 37.293396174570056,
+        "minLng": 127.0877796557,
+        "maxLng": 127.13536308591351
+      },
+      "encodedPolyline": "_gmbFsd|fW`E~JeBhJQdO`DdGdDGdDhE~DhIyA`EdCzDaBbFTnI?fUb@bFnA`@zAhFuFf@QfDz@lG~B|AfHnIiF|HoCcAmFeC}PgFiNeD{E{@uIvIeNhCmCnHeBxEkA|CGFgFxC_FrCmBhAuDrM{A`CwBlBMJYRkWnMuGsTASAE~@aLpB}FLIj@a@FCFALDFFJJLJBAFAFO@QEYeAcDKI]Ga@AwAN}GzGaEbEuAv]Sg@a@UaE`@aGxB_Bd@{@JSBsAEmNmAm@kc@j@_@b@]JO\\m@FUdDmO`AiFAo@Ag@c@sAgAcCo@o@o@Yi@o@[{@IWSq@KaAR}Kp@yRp@qAd@m@dBy@|@_@bB?jAE`A[b@k@?{BEe@Ea@{@uEuAaMCo@D_@@MP_Nb@uLBMpAwDNSBCLGDCvBu@fAEZDPAx@{@P_@Dc@b@kHeBq[c@sD[cDNoCRu@BIJQdHsNZe@hAq@TBja@y@t[gNrKjAN?`U]nACJ?XAb@CTEd@i@j@{@`@y@dAc@jI|FJRFLHNZfCn@jElHtEpCbBNDF?qChIiApEq@vEtGrG"
+    },
+    {
+      "id": 22,
+      "name": "Wonsam-myeon (원삼면)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.10538338207272,
+        "maxLat": 37.21745301446044,
+        "minLng": 127.2669436996165,
+        "maxLng": 127.35611738003222
+      },
+      "encodedPolyline": "gnabFovghWpHxEv@?N?pBQvAmAL[HYd@i@n@[`T_JfIG`^rGdKtLjF`P|PdYZVxAnA~@X|F{CfQ|EfG~ArLmMbMfAtEb@F@`@cAZaBFW~J}x@\\yFBsC?_DXsGT@xKnAhLbBTRTZhBbFlO`JnCs@r@CzOIhHrBFBPHp@p@t@t@Vh@@d@EZQRCDUXU`@Ij@Hl@h@~@v@p@nBvAzFzDZLzGqK`AyCxCgQ?{@iBsIc@i@Wc@]k@As@AyAAKXgA^_@fBmAPCXGpJDfZxTpYhPvRpKjNxH`@DJC\\GtBo@bMtGv@zAnDpMf@|ChB|UhIvWjHlOdLpLxHfFRFBBVKbDa@pDb@xLjCr@\\p@jA~RjTjRlQ`JbLxC|DvCzDhAfRvMbFxIlHyIx]kK~Hw@YYB}ElAcEfAUJKJETaAfJKnC?t@AZCNELIRO^GDEBCBEBgJ|@mCDiBHeG`AyTbK_@Xe@p@S\\E\\CRD`@BVCREPm@dC[v@eA~AWX{FvEy@n@e@VQFU@eBIeAK{@Bi@F{@NE@sEhAw@Ta@b@Yr@Q^oOjRiItBMLMLQZm@lAQZSn@I|@Ad@Bf@Lp@b@nAVd@HNRZdAhA`ArAFN?PGVi@Zc@ViH|DqElBWLEHKRCFCHKn@C^IzM@`@Bn@ZpE~@rTqG`G_EbAaKjAkHp@eI`@k@Sc@OkHaDKE_Aa@kHlDqAjBSp@g@lBcI~IuL~E}D_CgFmDsEx@{I~AyElJu]cIyMaNuNoM}@iM?I?M\\cHBKN]Xc@Xi@`@qAfB}F@GAI{B_Co\\yMyHmCkNsEkWiCgC@g@LMDKDWRINMT[l@c@z@k@vAY`AKd@UJaAPU@G?uK_Cy@Ug@UWMeEuByFsAuYaGsLS_QQoWzBwCIQCe@GKEc@MUOmEeB[UO]C_@AG?GG}@Ba@JYNo@?u@O}@WwAeCuNkA{FOUoWm[q^ac@i@{AeAkMP_ADGFKLUlAeCDWx@oR@S?S}CyNeC{KeBqCw@}@oBmCa@u@{BaGE[E_BDgAz@yVrAuJPiUIOgMwXyHkUCe@IyAjEmCA{@\\_B^IjB_@zAW\\Ep@@b@?xGeAtEeA|PoHb@[zCuCJMRWDMFSHg@J{A@]@WhA}JrEaI`@m@Xa@DG|@w@pBeBTM\\KzBo@"
+    },
+    {
+      "id": 23,
+      "name": "Yangji-eup (양지읍)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.198679003046905,
+        "maxLat": 37.29039846086429,
+        "minLng": 127.23199571754186,
+        "maxLng": 127.34095696399939
+      },
+      "encodedPolyline": "{knbFozehW|KcEpOgFHCP@fCLnJjC~DdF@XDTp@nDHZLZ|A~CNVLHbCj@`Pr@jNwCFCx@e@~@g@dI{D`Bo@REJANLDFJLLf@Jx@BzA@pAJr@hAjClMlOLFTLh@TpErAn@RF@|QpE`H`BR?PATCNAp@WHExNeIb@Yj@_@tA_Br@sAhEy@dLIrA?dWz@pY`DbMfGrJnF~QgEvD_LdIiRHxABd@xHjUfMvXHNQhUsAtJ{@xVEfAD~ADZzB`G`@t@nBlCv@|@dBpCdCzK|CxN?RARy@nREVmAdCMTGJEFQ~@dAjMh@zAp^`c@nWl[NTjAzFdCtNVvAN|@?t@On@KXC`@F|@?F@FB^N\\ZTlEdB_@nL?NBf@pEtd@kRlYWXGHuAp@w@RkENgI`@G@KBiH~Bm\\~Me@^]\\GHa@d@ILE^CvNhAxYPzBJ^`GbLnDjGFFt@z@NVtA~CRj@HX?h@cAjEU^c@l@[b@UROLc@\\OFQHs@Lg@Ho@JkAXC@_@NIPmFjNAtCd@b@z@dAFPAXCPCLOl@Yv@CFCFEFY`@wDjFkCjC[VUPMHULWJmU|DoEiEiHwD}@]e@MK?G?{Ez@{Jh@m@D_@@e@@G?]AcI]GCMEkYgTa\\gT_@UMGUCaKvEMLaA`MNxO?TAReAvDOR}LhGkEjFaEdDGD[RWHODc@HI@wAHeJVuAKo@BI@K@SBuE|Bu@pAg@~@g@xA}FlUWhAMl@Fx@DRBTVd@Nj@Rz@vAzGBV?L?ZKnBc@dFGPQPMBQ?WOeLiI[YGIOYSi@I]CI_@wBCIOiA[qAQWQYsG}IU?q\\t@Q@WFSDsE|AiAj@g@oJ}@wHoGyQiWcc@MUKOOMUQa@Ym@[k@U{O_M}JyMqDwKwIcNyEqDQQSSiKaLcHiJaKqNKQiBwFg@cBgDuFaDiFgQqW_SgOECGEmBiCnVuCpEmGNIlm@gJFAD@H@RBD@RRtA`Cr@vAjBzEN`@h@jCb@pCHd@J\\Xn@xBbEfAzALLjEi@XCrCwCvOcPlBwBhB_FZ}ECqL?O?EEUISSY_@WUKIEYQk@_@QWe@u@IQKUYu@aBmFG[kBgOm@gG?SAU@o@Hk@xEwZBQnCeIdBkCrAs@jFqBbB]pCs@\\ORKn@w@NQXc@HQ?SAWyAkDEIqFiCYCUDIBWN[T[HOBUBi@@qCUkAYKE_@SIIOKyC_DY_@Sa@Kw@C_A?YHu@Nw@@[uFsQmAoD}CeGqA}LYmUgFsOAOrDaVHIDCrAcA|S{m@aD_ZEc@AWUeEA]@SbCyK"
+    },
+    {
+      "id": 24,
+      "name": "Yeongdeok-dong (영덕동)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.24361535967814,
+        "maxLat": 37.28687478477174,
+        "minLng": 127.06465737194159,
+        "maxLng": 127.10525147490834
+      },
+      "encodedPolyline": "g~mbFqowfWzEz@hNdD|PfFlFdCnCbAhF}HlVy^lIs@dBOzJrGxCzDp@rAbE|@zGZn@Fh@DjKnR`AjC|B|HdBfIPdF}AlNw@hb@OjLyAhB_P|DcJKiCkAyCnBuCaCuEvCaJ{By@wD}H}Fw@MsJvDE`PuC@oCA{Ba@wHcI_@gC[}BiAgAeKqI{F\\yGdAeR`@~Rng@`ArH~FSEbIfDiCnG}Dl@CdAEN?P?bAPpEhCItAMpBgDhCqCx@sAHiEC_I`GwA|OMrCUf@IJKJoJlGyHnTe@r@ODMDsAHS@kKuHiDoCiBgEaAKaDMqIsF_Hs@oBoDkQe^uCiJcB{HcF_QqIiN?kBf@cCNu@GwDGi@OgAc@{Ao@{Bq@{AtAw]`EcE|G{GvAO`@@\\FJHdAbDDXAPGNG@C@MKKKGGMEG@GBk@`@MHqB|F_A`L@D@RtGrTjWoMXSLKvBmBzAaCtDsMlBiA~EsCfFyCFGjA}CdByElCoHdNiCtIwI"
+    },
+    {
+      "id": 25,
+      "name": "Yurim-dong (유림동)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 37.23383947906466,
+        "maxLat": 37.27080628266155,
+        "minLng": 127.17214692590538,
+        "maxLng": 127.24665238431884
+      },
+      "encodedPolyline": "almbF}omgWg@sKO}Ay@qLs@gKGcBE{@u@cYbAoITaABQPNpBhCR^jF`CpVqU^k@HSDKtAuFHYDQDk@kAcW{BaEhAk@rE}AREVGPAp\\u@T?rG|IPXPVZpANhABH^vBBHH\\Rh@NXFHZXdLhIVNP?LCPQFQb@eFJoB?[?MCWwA{GS{@Ok@We@CUESGy@Lm@ViA|FmUf@yAf@_At@qAtE}BRCJAHAn@CtAJdJWvAIHAb@INEVIZSFE`EeDjEkF|LiG}KlgAR\\`DjFjGpCrD`DpKhJDDdFbW@Hd@fDr@tMLpCAbAQxA]vAcKn]w@t@o@VYJK@eAH]@}AFO?_@Ho@NKHa@Z_JnRo@pBgDfCG@c@LiI[aAMgBZSHMRsA`CyFtq@}ItN_P`Og@`@WRwAh@UBiLrAgAOgA[_@[WQcAyAgFpXgBrc@@TB^XnEZfDnBrQnBvQTxBVrHcFlB{NvFiJ`Ek_@zF_YlCq@D]AyCm@lEcJtCwGhJuTLi@nA_WBy@Ms@{DmUuL{QKOEIIOAYAQnG{TzBmDZ_@zCyBzDcGfDsIdCoJN}@cKqEiLcB]ASEGIGK?OXiMmCmOsC}BGOaBsDGQAY@SV_DDQLSDINQzD{@fAYhAc@dAc@r@YlFeCf@]xAeA|@s@t@u@T_@\\q@Ns@Ci@"
+    }
+  ],
+  "source": {
+    "method": "geojson",
+    "url": "https://raw.githubusercontent.com/vuski/admdongkor/master/ver20260701/HangJeongDong_ver20260701.geojson (filtered to 용인시: its 39 administrative dongs/eup/myeon in Cheoin-gu, Giheung-gu and Suji-gu; numbered dongs and some neighbours merged, 25 regions)",
+    "license": "CC-BY-4.0",
+    "attribution": "Statistics Korea SGIS (https://sgis.kostat.go.kr) administrative-dong boundaries under KOGL Type 1, modified by vuski/admdongkor (https://github.com/vuski/admdongkor), CC BY 4.0"
+  }
+}
