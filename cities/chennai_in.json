@@ -1,0 +1,230 @@
+{
+  "id": "chennai_in",
+  "name": "Chennai",
+  "countryCode": "IN",
+  "aliases": [
+    "Madras",
+    "சென்னை"
+  ],
+  "centerLat": 13.043568,
+  "centerLng": 80.233411,
+  "radiusKm": 23.84,
+  "regions": [
+    {
+      "id": 1,
+      "name": "Adyar (Zone 13)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 12.967259,
+        "maxLat": 13.0318794,
+        "minLng": 80.1982322,
+        "maxLng": 80.278296
+      },
+      "encodedPolyline": "edmnA}unhNwFg@q_AeJkDo@kAGSa@j@qEnF_^dA{EdDuGfBkDtAiA~HkAvD_A`HcBdEq@\\SQaAcBgFTqEtDcS\\gGJaBVe@bADbAh@vFl@xCh@p@KPoAzBsUe@yB}@mCoAgAgCi@kH`B_AToAJiBaAkLaIcIsG}@s@oB}C]o@_@n@i@jDKnCU~ELbEEtBc@\\cA@aIX_DXq@WK]D{AYe@cAW}F}@cAWKi@DYDa@De@l@mLDeCEuA_AoDAIIg@|@WtL{@|Jm@d@e@SuA}@cD}@iAq@W}@sBoB]}@u@eF_GwF_G_AaAq@aBoAqCWwBWeA|C}AnAQxCNxOdAtABtGuYnCeDNS|I}J|FkGhW_JcGqEyDaDmPeHUcB{AaGc@gCqGaOUQcAuCu@wBjE}RlA}J?OaL_HdAeBhB|@Ta@cBwA~BuEF_A?CYoEBiDlA{JvA_BRsAFc@B{@`@kBjFmMhAqCd@}Bj@sCbHp@`CRH@n@F^DD?d@DJ@zANH@`E^~^hDzSbEjj@vKvDdAnJhA|HhBzBp@hFn@zh@zIvFdAp_@hH`r@fJdGv@sAzOm@dQUzCi@`Ay@p@y@G_@`@?v@jAx@x@VFxA?hCw@zBqAhAq@bBXhB?rCMhCq@h@sB@iIgAwF@iJb@sDt@^nBh@fA|EAbBNNh@yBfHo@~IUlGgA`PUrD?xA`@xAxANnFQhAGx@f@FxAkCjl@@tHh@rBzA^pITbBTpAx@~RjVt@p@~HjHfJtInEbEdClIj@fHPvIg@dGw@~BaCjH_@d@}C~DiM`QuFdD_GzDkCv@w@fAi@x@aANsEHeC@aA?Wx@WjCW`CWx@sAXiEi@}@MaA?GhAOx@sC@i@VOx@SzCIpAy@`AyA`@mDOiAp@_@hBOzAa@VyAHoC_@{Ao@}EHeEPsA?g@_@NkBI_A_@q@{@MgAQsP_DuMeCqNmBaMcBkHaAmDoA{QiH_QeK{HcJqFmIAlBxItZtBhLhCnU?xAq@`AmVTwE_AiAG_@x@_@jBq@pAiAp@o@pAqC|Pw@rCy@h@mD@"
+    },
+    {
+      "id": 2,
+      "name": "Alandur (Zone 12)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 12.9680062,
+        "maxLat": 13.0277571,
+        "minLng": 80.144856,
+        "maxLng": 80.2152047
+      },
+      "encodedPolyline": "ognnAkhdhNcAAoF_@kCg@cAI}A?u@aCQsBTc@dAgATeCIiB}CuDu@mAMy@f@aBPuAMeAoAu@Ww@L_AbCkKNeCIwBB{Bx@wCv@cELoACu@JsABcAM}@Uk@E_@^Y|@B~AAv@o@b@}BJeC?{AIgAkAw@sB]kA?Wq@LoAIyDf@oBJ}ATa@p@ErBPjAF`Bm@fA[^^t@?XgAJgAk@]kCa@kBy@yAsAoAo@gB?iCAq@CYg@f@sBBu@FsBhAsFD{@RwEN{H_AqDAeBLy@rAcAxAkAn@}Bb@wAy@u@qAe@_@c@Ly@\\yAUqDA_B[wBMaBXiDrAgFJo@g@w@m@_@gAqAOm@P}@rAgAlA_ADk@e@c@g@UE_@\\Y~AOlBu@f@oAP_BxAqBb@w@YwAq@qBeBqB_DwA_Aq@eBmAyF{FgJsLbAoAX_@n@_@LOvPfAvc@pBrLr@`Fc@dF}BbIBdH~@`I`AbAXP`@mAtHwA`MIbBZ~AtFhJ?r@[^EhAr@lAnAp@f@hB`BtFzGbFlA|@\\\\dEdEl@lAxPvRhGvF~YsFrKvI`K`HbLaRv@uBEsATa@n@S|Bq@jBcANmAR_IqDyLoAmD}@q@{AoBg@k@mAJaCf@mC@aIaBgCUsA}@IYi@aCmGkNgByIsBiOsAiV@yGkGEc@qCCgBTsBC_@k@O]RcFV_@MCcACYQoBiBIGiAaKBOqC]c@s@KU\\?fAcFNCl@qCPa@c@eCgHc@s@aC??yAiCoUuBiLyIuZ@mBpFlIzHbJ~PdKzQhHlDnAjH`A`MbBpNlBtMdCrP~CfAPz@L^p@H~@OjBf@^rA?dEQ|EIzAn@nC^xAI`@WN{A^iBhAq@lDNxAa@x@aAHqAR{CNy@h@WrCANy@FiA`A?|@LxExCL^K^a@x@@RWbChCPhDjH\\Xe@hF]^YA}@Is@\\Bx@a@`Ae@Rk@I}@Lc@|@WrB[z@_AnAAhARjAEl@IrBIvAc@`ASfAQ`Bg@~@sB`B_EpIo@bCSdDGdBGjAPvAd@t@VbAZhC|@d@zBTb@I^I`AK~LI~@Mh@s@`@eAb@Ux@R`DNtAHlAMn@GpAe@`@VnAtBd@nALPtAT|NbB~C`CAt@KpFfA|A\\z@`AdAd@zFfClGt@`F[t@iQv_@sGmAaRzA_MNiDzCoDJg@~@q@pDKpBf@~DsGvl@wPiDiZrI}m@fQ}P~EkW}L_GuDgLPs@Z}AfZiCTuRaB?oDyDGGsEeGp@eGoAyArAHtEsAlASfATpBdCdB~BhArBjGEdCCVSbCGf@m@h@g@n@_@f@u@r@o@`BeBt@C?c@h@eATaARu@TgB`EkAd@oAfGYrDP|@`Bl@?~CY`Ao@R_FJcNR{AbEOvFYz@"
+    },
+    {
+      "id": 3,
+      "name": "Ambattur (Zone 7)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 13.0720055,
+        "maxLat": 13.1423768,
+        "minLng": 80.1401875,
+        "maxLng": 80.2028209
+      },
+      "encodedPolyline": "uu~nAekchNyQmEmf@qBkBeCcF_@aHi@kFkAsOaAqIb@E?eA?gAmAgJaOwGyGm`@jBmUfJsKIdCmXeJeCgF}J{C{JdAeLjAmGt@wE|@wI`@_EpCcCnZyIj@mANwBJgBwFyF_XaFaH{DyC{Ao@uB@wDvF}HfTa^dNk`@F_A]g@uOqO_FaMFo@Nu@`@UzA_@rBsBnAs@bAMjALfBv@nAb@t@Db@CNcA@_ALa@?i@Qu@EgEDu@|BsA|EoErCKvMoCnAuAMyA?[h@QhD@rA^b@GZq@Cu@U_ALoAXyAP}@Am@q@c@]e@Fg@VkAGyCQmAaAm@Uu@IaBOcAHm@P}@Hm@X_Bl@G|BDnUHpFEnBWnAQz@M\\ElAQ|AUdA?rBEnCgAPcApANl@V~XpLrIpExAfAXzBWbDp@^~ELdEn@vJtEvBbAxGpBlO`ChARzDZtD]jEkAz@yEj@cAhEo@`JtF~FbDlJvEhA{Gd@_GjAChED~@YdAaMf@_Ab@?xRHf@j@PRy@|C@pB^hAjAA^aA^o@jCQdLR|AGx@a@FsD^y@`AOtAAt@?nNtAL@dPdAn@DhA^`@xArAtG`A`CGpAaBFiAh@GbCPjDx@xAzBLpAx@r@bEpApBiBtB~BnH~BjH`@zCUxEt@nSJ|@D`@|@~HbAzM_CBS@uAJ{@`Bs@v@w@VwB`AoDbF_BrAcBNU@sD`@uCRkC|@_JJ}An@wB|EyAhK@nD~@pAJnDM|Em@zCu@jAMb@^rAG~@_A`@iAzBaB`CDnCj@nAt@bB`FfCpLNaDxHwCrRuDxNqErEsFrJiBy@qGbFe@jCv@xL}ArAeApDcATaAE]m@k@K}@f@gFrBmApDu@BqM{@qQlGwKxR[Jyp@`@"
+    },
+    {
+      "id": 4,
+      "name": "Anna Nagar (Zone 8)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 13.058277,
+        "maxLat": 13.1187996,
+        "minLng": 80.1933307,
+        "maxLng": 80.2565861
+      },
+      "encodedPolyline": "gj|nAiwmhNmJwE_GcDaJuFiEn@k@bA{@xEkEjAuD\\{D[iASmOaCyGqBwBcAwJuEeEo@_FMq@_@VcDY{ByAgAsIqE_YqLm@WTsC@Q?kB@mE_@iCIkCzA?lBRzFNrDqAdIIj@?zAC`D@`B?jDV~ERVsFz@cOa@_As@{G_@yELkALs@h@kJ^oHHiANyHtAqN\\sFAcCYcDEiBDcCnAiCJkClAmSl@yVVwIDwDViAdAy@bB_@`NZhD\\zHCdBJvAVd@p@@pA?p@pAj@vEVhBb@x@EVy@dBkNHo@PuEZyIPwBx@YvBj@bE~@dLrBlKZ|EVnEmAzEwC~@_@^eAVcCd@wAfE}DAcACyAsBgEkCaCiFoBeAeAmAmAsF}CPeLkA@GeK_@aDReAt@Gl_@eGYgAjMgCh@xAtALf@Dh@Fd@DhFf@QnBGp@JRhK`AvBK^bIlKkAh@xFzMk@t@nKlK{@hAhItAk@\\nB`@zBn@|Az@rBhFzLnBxEjAzDaFfAGrHItPAdC@r@@THpC@bB?tB}@nDgAdDmA~D`AX~@SpBLh@`@Z`AlBTHbBjAbNPpBRv@R|@?T{@bCq@p@Ln@zCrCl@JJj@SnA_BjHQv@|@V^HdAH~Cj@bT|BnJrBhAb@rCdCh@|CPn@x@f@j@hAH|@HpBD`@C^LrBZvFAJDbJChAf@|BDl@QtAcAnEiC|@}A|@Uv@SpDc@hAgD|Ko@WqHmG_BMeCUwIg@uBQiDjA}CPsIi@aBs@iEeAuAC}@YUe@CaAg@Se@HSp@yDjWy@`Me@fB{Bj@uDDqDFK?eHlAo@d@YrDe@`BqCjBsCPOZDh@ZjBpAdAj@j@I~CMAoNuAu@?uA@aAN_@x@GrDy@`@}AFeLSkCP_@n@_@`AkA@_@iAAqBx@}CQSg@k@yRIc@?g@~@eA`M_AXiEEkABe@~FiAzG"
+    },
+    {
+      "id": 5,
+      "name": "Kodambakkam (Zone 10)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 13.0157084,
+        "maxLat": 13.079999,
+        "minLng": 80.1857862,
+        "maxLng": 80.2446288
+      },
+      "encodedPolyline": "gatnAehlhNo@GoEe@gFgB}C_@iAg@cAkDe@yD_@q@yAsAo@UiAWsHKm@AsBEaAaA{Aw@cCGkCw@{Aw@cBg@y@g@qA_@iAf@sCdEyBrAuC@iBWi@aAIcDaA_AeEg@gOd@cLdBiEx@}CEqAqBs@cEqAy@{BMy@yAQkDFcChAi@`BGFqAaAaCsAuGa@yAiA_@o@EePeAH_Dk@k@qAeA[kBEi@N[rCQpCkBd@aBXsDn@e@dHmAJ?pDGtDEzBk@d@gBx@aMxDkWRq@d@If@RB`ATd@|@XtABhEdA`Br@rIh@|CQhDkAtBPvIf@dCT~ALpHlGn@VfD}Kb@iARqDTw@|A}@hC}@bAoEPuAEm@g@}BBiAEcJ@K[wFMsBB_@lAFtCh@tBBz@Br@MXY?{@Vk@zAFpFN`@BDl@l@TdDJ\\`@XnDTVzHA_B{DwAeGeHwg@mA{QOkL`MpAHCbLv@rHC~@y@\\u@~@gNn@sKXkCd@cFz@oGXiCNa@RyAhFmCrDoBh@YVmCTiCfA_MhM|ApBTnBTaBzWt]~BPXxBdEt@vAPZlNoHRMVdAVvBnApCp@`B~@`AvF~FdF~F|@t@nB\\|@rBp@V|@hA|@bDRtAe@d@}Jl@uLz@}@VHf@@H~@nDDtAEdCm@lLEd@E`@EXJh@bAV|F|@bAVXd@EzAJ\\p@V~CY`IYbAAb@]DuBMcET_FJoCh@kD^o@\\n@nB|C|@r@bIrGjL`IhB`AnAK~@UjHaBfCh@nAfA|@lCd@xB{BrUQnAq@JyCi@wFm@cAi@cAEWd@K`B]fGuDbSUpEbBfFP`A]ReEp@aHbBwD~@_IjAuAhAgBjDeDtGeAzEoF~]k@pER`@KrAS~CEnGAtA\\|FlAvFrBjEfJrLxFzFdBlAlEbD|ApAd@xCmI_Ai@rBoBOe@hCuHmAm@tCgDBcUsCmRy@aFoA}EYkG@eFJiKW_IzA}Dn@h@`HwFb@mCuD_@LaF\\yBbBkCp@}Kr@iFH"
+    },
+    {
+      "id": 6,
+      "name": "Madhavaram (Zone 3)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 13.1222996,
+        "maxLat": 13.1794066,
+        "minLng": 80.1768105,
+        "maxLng": 80.2684691
+      },
+      "encodedPolyline": "ozfoAapjhNqGEy@kB~DeHeBuCrKaViEuKga@cd@qDyCiCqE_CkC}DoE}L|AcBpN_^_@uDkHaJzOiFfBin@yGkAuOfIgQf@{CgCiF{DdA_AOeCmDyAO}@e@sJe@o@mAfBeDzBu@xGt@~BiEzBsI`AuD|C}FHyAy@eKtAoBx@wFpEcP|BuGFiACWZmDVmAOk@a@CIk@Hq@Re@r@g@rCa@xF_@r@g@pC{Et@{A?g@Ys@Sa@o@?y@?{@y@k@gCGyGSWe@M{@a@]e@Ws@k@{AyA}Bu@eBBcA~@uBZu@?e@Sa@DWj@S~CUvCd@f@f@~BxCj@LvR?t@Px@Dl@BhBT~@BVa@PiGHgEOu@H[j@eAk@s@q@_A{@mDYqCuBuAeFw@q@o@k@o@o@A]k@BcAtG_`@ZiFEkBk@oCcBqC]cAc@iGiAyGu@qCDuILoQP}Dx@iD~LgYhAwDhA_LbDeNhGkm@v[vBdFb@|IF~Db@tRrFx@P\\SAeKLQx@SfBPV`@b@`@t@FpC\\`CxAd@\\@zA?`@ZR~@Et@WXPBhDcBt_@Eb@kBjDoBxFmAlPsBrXVjL\\~BbBh@nAT`Cn@j@~@?fAi@zAMtAv@h@vAdALtAa@`Cc@hD@jBp@dALfCo@`IEbBb@rAvEv@rB`@~@c@tCeD~@MfAZ|AdAvCZxVlC`EOv@mAFyI^}DhAy@`IDlNl@lH~AvCp@`LIlA@hPuBpF}@d@zAObEcBr\\EhLWbDaAxAiBXeLgCaAPi@pA@~@XdFPhLl@lP?pCaArByAx@wGHmD@yA`AgAtFKvOAfAM|Gq@zC_CpJ?jDp@zCxA|BBt@y@hAu@vB?rA\\jAVj@r@V~B`@Cx@`@zCdCdIXfHbAbGKbJgA~KATE`AY~AIl@Q|@Il@NbAH`BTt@`Al@PlAFxCWjAGf@\\d@p@b@@l@Q|@YxAMnAT~@Bt@[p@c@FsA_@iDAi@P?ZLxAoAtAwMnCsCJ}EnE}BrAEt@DfEPt@?h@M`@A~@ObAc@Bu@EoAc@gBw@kAMcALoAr@sBrB{A^a@TOt@Gn@~E`MtOpO\\f@G~@eNj`@oI{GwSpFmUl@^}B_GvC"
+    },
+    {
+      "id": 7,
+      "name": "Manali (Zone 2)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 13.1599622,
+        "maxLat": 13.2274435,
+        "minLng": 80.2088188,
+        "maxLng": 80.3130385
+      },
+      "encodedPolyline": "_eloAcxphN}AeIw\\}A{@}BYiK~NNbBoEmGmRzH}a@{Ru@wBhToE\\gOyIoHaAtD_YdBmJkByCpDyFcCoHeLMiQSuLrFgUfDkIrFlFk_AmQcBxAs_Agm@eAf@{WVsNjL{}@Q}JX{Hwc@{Dof@oH}[fKeNhSwDv@cE{IDgHqKsTn@eP_Eyn@dEmHpHaEzPkJ|DyChCuTLoFtRgXbTmB~EiJdIoCDwUsAqJ}JuHki@o_@fXpL~_@jPxUiCtXpKrS~IfJdDn@oBdClDbIpBpLjDdGFhLpLjLrCe@nDxKnGbNpIdQjIsEvQwAr\\`j@sBfBEx@S`DJ|A`@h[dKx\\`L|QjRdA|BCxFnALsGhn@DbDIhCiGjm@cDdNiA~KiAvD_MfYy@hDQ|DMnQEtIt@pChAxGb@hG\\bAbBpCj@nCDjB[hFuG~_@CbA\\j@n@@j@n@p@n@dFv@tBtAXpCz@lDp@~@j@r@k@dAIZNt@IfEQhGW`@_ACiBUm@Cy@Eu@QwR?k@M_CyCg@g@wCe@_DTk@REVR`@?d@[t@_AtBCbAt@dBxA|Bj@zAVr@\\d@z@`@d@LRVFxGj@fCz@x@x@?n@?R`@Xr@?f@u@zAqCzEs@f@yF^sC`@s@f@Sd@Ip@Hj@`@BNj@WlA[lDBVGhA}BtGqEbPy@vFuAnB"
+    },
+    {
+      "id": 8,
+      "name": "Perungudi (Zone 14)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 12.9093135,
+        "maxLat": 12.9823579,
+        "minLng": 80.1854199,
+        "maxLng": 80.2663066
+      },
+      "encodedPolyline": "e~}mA{elhNcLqAgEg@a@eBK_Je@{LKkFgD{G_EqCyGuAeFwBsMwBuCe@Y~J}CEEbAuC@{BHh@hD?dCeBk@gCa@mBLcDFo@Pa@rGq@^iJm@e@cFsCw@s@QBbKaDjOiAYp@}DcCa@kAyAqd@iFk@TU`A[j@yEu@mAuBsFwAPgCP}Av@uFsFi@k@nHuB~JmBvG}NcBuAUMQe@oAoAuBa@WqAd@o@FmALuAIaDOy@Sc@Ta@dAi@r@_AL_MHaAJ_@Hc@H{BU}@e@[iCWcAe@u@QwAFkAFeBReDn@cC~DqIrBaBf@_APaBRgAb@aAHwAHsBDm@SkA@iA~@oAZ{@VsBb@}@|@Mj@Hd@S`@aACy@r@]|@HX@\\_@d@iF]YiDkHiCQVcCAS`@y@J_@M_@yEyChEh@rAYVy@VaCVkCVy@`A?dCArEI`AOh@y@v@gAjCw@~F{DtFeDhMaQ|C_E^e@`CkHv@_Cf@eGQwIk@gHeCmIoEcEgJuI_IkHu@q@_SkVqAy@cBUqIU{A_@i@sBAuHjCkl@GyAy@g@iAFoFPyAOa@yA?yATsDfAaPTmGn@_JxBgHOi@cBO}E@i@gA_@oBrDu@hJc@vFAhIfArBAp@i@LiC?sCYiBp@cBpAiAv@{B?iCGyAy@WkAy@?w@^a@x@Fx@q@h@aAT{Cl@eQrA{O|r@vHjWlDx^rG]jTkBv\\s@nGy@fAu@t@HnLrA|AyGpVnSJnNYv@CnMeCxAE\\\\Ex@mElNuArHi@n@i@Jo@J[\\}AvF_DrIq@~OCrH|@xGn@WpAc@zXr@lQd@bHh@bCJbEdBfG|BhCvAt@r@bB~@~GjCnHd@bUrAb@Bv\\dFjI~@dN|Ar@QP}A`MdAlUpBnYfCcJ|i@~IfHxPnOpHrFi@r_@n@|WKlHeDzm@dAhGwQoAuHqDkGiDcIaBkHtC[L}JuBe@SiCiAQIiJ[i@zCo@bDk@lAg@|@eFdA_GYsFYmFy@_@CuESKWOrGU?Bv@uCIF{HmDE_@?m@?cBB_C?a@tDi@|C}ElJgBrCeCg@gAfGcB|KwBnP"
+    },
+    {
+      "id": 9,
+      "name": "Royapuram (Zone 5)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 13.0582413,
+        "maxLat": 13.12337,
+        "minLng": 80.2489686,
+        "maxLng": 80.3036964
+      },
+      "encodedPolyline": "c`xnAasxhNiAiImKz@u@oK{Mj@i@yFmKjA_@cIwBJiKaAKSFq@PoBiFg@e@Ei@Gg@EuAMi@yAkMfCwAcFqJ`Bu@iEgJjB{@BMqIxABQmK~@uTB}B?sBq@wDCi@{@oQsH]]mEvH{R_Nk@w@?}D@WRSVcANqC?_I?\\~LDn@OZyCTkIe@}MJcCIiASeFMu@Vu@G_R~CoJfBkCJ[oBOkH`@eFTaBQ]y@YkLcD{B{@gFw@eCiAKSTUlDuEBi@]e@Be@h@Yp@@IaBx@AzBTfCVVwEMCt@uIFgDEwEnA_FVoALe@Da@LmAaJwAkJiBwGcBsGkB_@rAcAdEWl@a@J_B]iJ_EcGoBiC}@kA_AOi@\\{@bAaEH_DA_Fd@qDv@}B|@aA|@cFdANHm@LkAp@uE?kC_@iDDuD@OVyC@uBEaCOEzSkHtEaBfPnB`|@`R`IvA~AzApBR|AMxC{BxJq^~AoAbGWbUnGhOrFhcAdg@fhAt]vBp@sIna@~@dMQ|EjY|EcAjFiD~KsChIqAtDnMy@M~FKpEbBHnAP\\VAx@q@vBNNjADhBR`GBb@RTfAPNdCEf@SJg@uA_FAYh@WdBBRr@D`Av@~@H`A`@?XSLcBXMXxA`BpLZfCCtLyH[aFjAmIrGnBfCyExDo@h@{AjGtDp@`DjCzCjD`AbCF`De@bBqAtAaCnAGByBn@gEJ{DE}@RkAC_A^}@^sCdBUPqBhByGxFsB~BiCfEkBtDi@rBUrBuAj@"
+    },
+    {
+      "id": 10,
+      "name": "Sholinganallur (Zone 15)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 12.8519771,
+        "maxLat": 12.9587218,
+        "minLng": 80.2076642,
+        "maxLng": 80.2628393
+      },
+      "encodedPolyline": "{uqmA{pphN]SwW{MaiAoPclAeBc[}AoFYqHsFyPoO_JgHbJ}i@oYgCmUqBaMeAQ|As@PeN}AkI_Aw\\eFc@CcUsAoHe@_HkCcB_Au@s@iCwAgG}BcEeBcCKcHi@mQe@{Xs@qAb@o@V}@yGBsHp@_P~CsI|AwFZ]n@Kh@Kh@o@tAsHlEmNDy@]]yADoMdCw@BoNXoSKxGqVsA}AIoLt@u@x@gAr@oGjBw\\\\kT|EcAxgArKj`@xD~mBlKzcBrKh~C`S~NhFl|ApInOz@vJp@CZyFbk@@dCFvGe@@cDzWb\\lPrM~E{@dU[d[c@pc@aB`CeDxBgNeAiCvC{CjDwLhKkRbJeXpGgi@fM{GtB"
+    },
+    {
+      "id": 11,
+      "name": "Teynampet (Zone 9)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 13.0177024,
+        "maxLat": 13.0711108,
+        "minLng": 80.216767,
+        "maxLng": 80.2895334
+      },
+      "encodedPolyline": "gktnAyirhNUWYoD]a@eDKm@UEm@a@CqFO{AGWj@?z@YXs@L{@CuBCuCi@mAGEa@IqBI}@k@iAy@g@Qo@i@}CsCeCiAc@oJsBcT}B_Dk@eAI_@I}@WPw@~AkHRoAKk@m@K{CsCMo@p@q@z@cC?US}@Sw@QqBkAcNIcBmBU[aAi@a@qBM_ARaAYlA_EfAeD|@oD?uBAcBIqCAUAs@@eCHuPFsH`FgAkA{DoByEiF{L{@sBo@}Aa@{B]oBTsBh@sBjBuDhCgErB_CxGyFpBiBTQrCeB|@_@~@_@jAB|@SzDDfEKxBo@FC`CoApAuAd@cBGaDaAcC{CkDaDkCuDq@zAkGn@i@xEyDoBgClIsG`FkAxHZBuL[gCaBqLYyAYLMbBYRa@?IaAw@_AEaASs@eBCi@V@XtA~EKf@g@ReCDQOUgAc@SaGCiBSkAEOOp@wB@y@]WoAQcBIJqEL_GoMx@pAuDrCiIhD_LbAkFkY}EP}E_AeMrIoa@r]lLl]lGl@XeAjThl@|EbTnBbCKbAYvCDdKj@tq@fCrl@bE~b@|Ck@rCe@|BiApCkFlMa@jBCz@Gb@SrAwA~AmAzJChDXnE?BG~@_CtEbBvAU`@iB}@eAdB`L~G?NmA|JkE|Rt@vBbAtCTPpG`Ob@fCzA`GTbBlPdHxD`DbGpEiW~I}FjG}I|JORoCdDuGtYuACyOeAyCOoAP}C|ASLmNnHQ[u@wAyBeEQYu]_C`B{WoBUqBUiM}AgA~LUhCWlCi@XsDnBiFlCSxAO`@YhC{@nGe@bFYjCo@rK_AfN]t@_Ax@sHBcLw@IBaMqANjLlAzQdHvg@vAdG~AzD{H@"
+    },
+    {
+      "id": 12,
+      "name": "Thiru. Vi. Ka. Nagar (Zone 6)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 13.0859917,
+        "maxLat": 13.1309744,
+        "minLng": 80.2015468,
+        "maxLng": 80.2740246
+      },
+      "encodedPolyline": "ejboAujohNoUI}BEm@FDaA@UfA_LJcJcAcGYgHeCeIa@{CBy@_Ca@s@WWk@]kA?sAt@wBx@iACu@yA}Bq@{C?kD~BqJp@{CL}G@gAJwOfAuFxAaAlDAvGIxAy@`AsB?qCm@mPQiLYeFA_Ah@qA`AQdLfChBY`AyAVcDDiLbBs\\NcEe@{AqF|@iPtBmAA]oD]YMc@sBK?U~BEGYMo@?c@`AQvU{Gn@_CdAIt@CPk@f@BjI~BrATf@c@X{Bj@a@f@N^f@\\|@CXCPK`@E^b@`@pKtAjENbIjBzDRj@_@ToAGgOX}CXyAFk@e@QOGw@Pc@nAaAL}AOcECSwHCaAI}E`@}AfCsEx@c@dFGlR`@|FRJUQyCw@uOi@wEk@}@WmBQwDMiCFa@n@Ml@?\\g@B}@[cCw@}QWqCUeAq@YeA?_@]]}@fCaClJuI`ByA`FaFhBeCjH_Et@WdFLhARbCH|MKjId@xCUN[Eo@]_M~H?pC?bAORWVS|DAv@?~Mj@wHzR\\lErH\\z@nQBh@p@vD?rBC|B_AtTPlKyACLpIz@CfJkBt@hEpJaBvAbFXfAm_@dGu@FSdA^`DFdKjAAQdLrF|ClAlAdAdAhFnBjC`CrBfEBxA@bAgE|De@vAWbC_@dA_A^{EvCoElA}EWmK[eLsBcE_AwBk@y@XQvB[xIQtEIn@eBjNWx@y@DiBc@wEWqAk@?q@AqAe@q@wAWeBK{HBiD]aN[cB^eAx@WhAEvDWvIm@xVmAlSKjCoAhCEbCDhBXbD@bC]rFuApNOxHIhA_@nHi@jJMr@MjA^xEr@zG`@~@{@bOWrF_FSkDWaB?aDA{ABk@?eIHsDpA{FOmBS{A?HjC^hCAlE?jBAPUrCqAOQbAoCfAsBDeA?}ATmAP]D{@LoAPoBVqFD"
+    },
+    {
+      "id": 13,
+      "name": "Tiruvottiyur (Zone 1)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 13.1414935,
+        "maxLat": 13.235158,
+        "minLng": 80.2650404,
+        "maxLng": 80.3328982
+      },
+      "encodedPolyline": "sueoAow{hNeW{BCiDYQu@V_AD[S?a@A{Ae@]aCyAqC]u@Gc@a@Wa@gBQy@RMP@dK]Ry@QuRsF_Ec@}IGeFc@w[wBHiCEcDrGin@oAMByFeA}B}QkRy\\aLi[eK}Aa@aDKy@RgBDaj@rBvAs\\rEwQeQkIcNqIyKoGd@oDkLsCiLqLeGGqLkDcIqBeCmDo@nBgJeDsS_JuXqKyUhC_`@kPgXqLeg@_RqR{GgHKoGid@iOcUrDaTi@qE[uD[cBvgBxd@hrAvXnbBdXpyAxQ~i@rQbYfEhVrEz_AbS~i@|PmDdZOtA_D|QkA_@MfFI~B_@nKzAZQ~BKxDc@nDm@nCsFbM_AzCFbDr@nEfAhDxE`HjLvTb@tBhCf]I`u@"
+    },
+    {
+      "id": 14,
+      "name": "Tondiarpet (Zone 4)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 13.1045387,
+        "maxLat": 13.1480077,
+        "minLng": 80.2390356,
+        "maxLng": 80.3002128
+      },
+      "encodedPolyline": "_zdoA_uvhNyVmCwC[}AeAgA[_ALuCdD_Ab@sBa@wEw@c@sADcBn@aIMgCq@eAAkBb@iD`@aCMuAwAeAw@i@LuAh@{A?gAk@_AaCo@oAUcBi@]_CWkLrBsXlAmPnByFjBkDDc@bBu_@dWzBHau@iCg]c@uBkLwTyEaHgAiDs@oEGcD~@{CrFcMl@oCb@oDJyDP_C{A[^oKH_CLgFjA^~C}QNuAdLjB`U`Djc@hGlHSrCoDlOxCnMrD`DeC|B_JnJ}CNDD`CAtBWxCANEtD^hD?jCq@tEMjAIl@eAO}@bF}@`Aw@|Be@pD@~EI~CcA`E]z@Nh@jA~@hC|@bGnBhJ~D~A\\`@KVm@bAeE^sArGjBvGbBjJhB`JvAMlAE`@Md@WnAoA~EDvEGfDu@tILBWvEgCW{BUy@@H`Bq@Ai@XCd@\\d@Ch@mDtEUTJRdChAfFv@zBz@jLbDx@XP\\U`Ba@dFNjHZnBjCKnJgB~Q_Dt@FkH~DiBdCaF`FaBxAmJtIgC`C\\|@^\\dA?p@XTdAVpCv@|QZbCC|@]f@m@?o@LG`@LhCPvDVlBj@|@h@vEv@tOPxCKT}FSmRa@eFFy@b@gCrEa@|AH|EB`ARvHbEB|AN`AMb@oAv@QNFd@PGj@YxAY|CFfOUnAk@^{DScIkBkEOqKuAc@a@D_@Ja@BQBY]}@_@g@g@Ok@`@YzBg@b@sAUkI_Cg@CQj@u@BeAHo@~BwUzGaAP?b@Ln@FX_CD?TrBJLb@\\X\\nDaLHwCq@mH_BmNm@aIEiAx@_@|DGxIw@lAaEN"
+    },
+    {
+      "id": 15,
+      "name": "Valasaravakkam (Zone 11)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 13.0215353,
+        "maxLat": 13.0835283,
+        "minLng": 80.1339233,
+        "maxLng": 80.1916296
+      },
+      "encodedPolyline": "ezrnA_dbhNiDc@aRmEhCk[Ew@i[PkCwOMaf@cw@oCwFlAlIm[NwDnk@QvOk@wAzRvA~IzHv@HyYhJV~@l[bMDR`Sd]iCIyJxAmE`EFZeC_G_AOmp@D{L?e@sIqAsPF_By@k@qB_Au@qDa@mFd@mHfAaBnBa_@Cu[a@cDMyIBqB]}@wDsAkAmONuAl@R`DeEMq@o@i@eAwC_AwDAoGhAsAzB_A]s@v@q@zFcB|@{`@Lm@[YqD}ACqLOaFgCu@cBk@oAEoC`BaChA{B~@a@F_A_@sALc@t@kAl@{CL}EKoD_AqAAoDxAiKvB}E|Ao@~IKjC}@tCSrDa@TAbBO~AsAnDcFvBaAv@Wr@w@z@aBtAKRA~BCcA{M}@_IEa@K}@u@oSTyEa@{C_CkH_CoHhBuB|CDhEy@bLeBfOe@dEf@`A~@HbDh@`AhBVtCAxBsArCeEhAg@pA^x@f@bBf@zAv@jCv@bCFzAv@`A`ArBDl@@rHJhAVn@TxArA^p@d@xDbAjDhAf@|C^fFfBnEd@n@FhFI|Ks@jCq@xBcB`F]^MlCtDvFc@i@aH|Do@~H{AhKVdFKjGA|EX`FnAlRx@bUrCfDCl@uCtHlAd@iCnBNh@sBlI~@e@yC}AqAmEcD~@p@~CvAdBpBp@pBXvAc@v@yApBQ~Ag@nAmBt@_BN]XD^f@Td@b@Ej@mA~@sAfAQ|@Nl@fApAl@^f@v@Kn@sAfFYhDL`BZvB@~ATpD]xAMx@^b@pAd@x@t@c@vAo@|ByAjAsAbAMx@@dB~@pDOzHSvEEz@iArFGrBCt@g@rBXf@p@BhC@fB?nAn@xArAjBx@jC`@j@\\KfAYfAu@?_@_@gAZaBl@kAGsBQq@DU`@K|Ag@nBHxDMnAVp@jA?rB\\jAv@HfA?zAKdCc@|Bw@n@_B@}@C_@XD^Tj@L|@CbAKrABt@MnAw@bEy@vCCzBHvBOdCcCjKM~@Vv@nAt@LdAQtAg@`BLx@t@lA|CtDHhBUdCeAfAUb@PrBt@`CqQXiVa@O_CoA_By@o@wF_AiAIGn@}@vBgFrBqHjCk@fD_@xC_BzCiDfGgD~DqCh@eCtC_BpE{AuAeFwBoJGe@xCWbHVtH@zDo@fC"
+    }
+  ],
+  "source": {
+    "method": "geojson",
+    "url": "https://download.geofabrik.de/asia/india/southern-zone.html (OSM via Geofabrik India Southern Zone extract, 2026-12-09: the 15 zones (admin_level=9) of Greater Chennai Corporation, relation 3532717, one region each)",
+    "license": "ODbL-1.0",
+    "attribution": "© OpenStreetMap contributors"
+  }
+}
