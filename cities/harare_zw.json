@@ -1,0 +1,338 @@
+{
+  "id": "harare_zw",
+  "name": "Harare",
+  "countryCode": "ZW",
+  "centerLat": -17.798865,
+  "centerLng": 31.049547,
+  "radiusKm": 20.12,
+  "regions": [
+    {
+      "id": 1,
+      "name": "Avondale",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": -17.817006240000012,
+        "maxLat": -17.774259773999972,
+        "minLng": 31.01383425199998,
+        "maxLng": 31.078183061
+      },
+      "encodedPolyline": "zrokBqrk|DxKaTdEwSeAgL`EeI~FkEfReA`P_JaEgMkJqs@bG}U@aF@oE{C_OaHb@ed@mIwEcF{KgFeIi@yJyCt`@eYdYeOzFqB~h@eR|v@vJJLJJJXVJ?LJ?JJJJJ@JJVJl@XVXVLV?VJJ?bCTb@LV?V?b@LVJb@?VLV?VLV?TJX?VLb@?b@Lb@J`@@b@JVLV?JJV@JJtNvDb@LJ?J??JJ??LJJn@QJ?JKV?J?J?J@b@??JZFvVt]`FnKj@jArBpLBZfG|[c[rEnA`JlK~q@o{@xNfLlaA|Axl@oC~DyDbAk]gCgFv\\_D~d@yEdEm@fFeEsCqF_GqOyF}SLiPjCVeKlEiHi@{CgH{B{w@[iCAE?K?sCq@`Ise@nMcO"
+    },
+    {
+      "id": 2,
+      "name": "Belvedere & Milton Park",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": -17.852839125,
+        "maxLat": -17.79802474600001,
+        "minLng": 30.986139654999988,
+        "maxLng": 31.040330558999983
+      },
+      "encodedPolyline": "x_ukB{{f|DgMwEuERgEqC}KsBqGwFqEcIyBiNCAl@gFxEeE~C_e@fFw\\j]fCxDcAnC_E}Ayl@~~Bwa@~KJxb@rOr@Hlb@zEh\\b~BdEb]~a@b_BMFaJ`EcC|\\yAhIBxK}[n@w@CCJ}BaJz@Ou@sG}AoCqK_D}@{C}KqA?yAeXsHv@_G{GsDkHvCgQyE}CsDb@}F_FeA{DwGofA{Iy_@}VgR]"
+    },
+    {
+      "id": 3,
+      "name": "Borrowdale",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": -17.774092051000025,
+        "maxLat": -17.686229087000015,
+        "minLng": 31.08381708899998,
+        "maxLng": 31.209812656999986
+      },
+      "encodedPolyline": "`|lkBs_x|Das@bFL~KqCxGiF{@eWwOaCvJ|BnReKt@b@~E{eAnKoBmWkGaLkU_XYEmJoAkAd@uL{IyQeHmH_@iTsKUKWMWKWYmmByiA?KKM@c@KM?W?M?KK??KKKKA?KWKK?IYWYKKKMW?KKK?KMK?K?K??KW?WMim@oOg@o@r@?wNgd@lFmgBrU_ArH|F|Q}_Ai_@VwGpMeOmAcMlMeRgR`KgTj_@qFxR}m@hR`GrJlTdMyPhA{OaOgIia@yL`U{u@aTcu@BElEoE~MyG|a@oa@n^aT\\p@|q@_^cOCmFiJePaG]sMdAeAiDyEpG@_@sDiCgAdtAqXtDw@zR~r@`gAgB`GM`j@le@nPiBr@rA~C{@x@tq@mZna@`NdSw@zGp@xJrEzQ|BRtKzd@~ClcAzBhGbApL|TvEjG~KrD`BpX`Y|Dh@\\fDqCfD}BNmV`[nRn^`IhJ`FlXfF~KhFlDyLjYyElBwWtBpQl}@pD`IvJjJoEj\\dTh]fBbPzInZoi@bCoG_b@"
+    },
+    {
+      "id": 4,
+      "name": "Braeside & Cranborne",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": -17.870770506999975,
+        "maxLat": -17.809943761,
+        "minLng": 31.049684029,
+        "maxLng": 31.104909943
+      },
+      "encodedPolyline": "boukBe~s|D``@`@|DgDkEkGpCeGdZgyA~D}HD?b@KVKRE`Ho@bLeRxHiMfUwPnYyLzBaI~\\|MgGvOlEvDz@SpJkAbHsFrGhDxQnEdAo@QuC~P`MdBhAtv@fc@lz@hwBo@`FzFlh@yiAlc@qRlL{j@xUe[lGaRdImDyGy@wFqQyTyPw[w@{J_NkHY}HmMeOVtG_@|a@gb@aAcPmFsb@cVaFoKwVu]"
+    },
+    {
+      "id": 5,
+      "name": "City Centre",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": -17.85652565800001,
+        "maxLat": -17.80522380000002,
+        "minLng": 31.03437176,
+        "maxLng": 31.06799696799999
+      },
+      "encodedPolyline": "zv{kBqao|DrBlIfDpDlD`AHCzC?bKqF~DTrBxFr@WnEXbDgEhJFkDvIwBzBvExBxOr@QfKbGrBfAdDu@lI`BvFG@oK~EeBlEk`@ej@wIbJ{OfHcHlFoFhAmb@{Es@Iyb@sO_LK__Cva@gLmaAn{@yNmK_r@oAaJb[sEgG}[C[sBqLk@kArb@bVbPlFfb@`A^}a@WuGlMdOX|H~MjHv@zJxPv[pQxTx@vFlDxG`D|H"
+    },
+    {
+      "id": 6,
+      "name": "Dzivarasekwa",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": -17.820830177,
+        "maxLat": -17.777220064,
+        "minLng": 30.883234535999975,
+        "maxLng": 30.949734137
+      },
+      "encodedPolyline": "~awkBcxs{D?hAtCr~@?BnKrz@m]fMk]~Ou}@mnAu^dh@y_BsDaDs_@oN{{@zFm^rD{o@JwA~G}eAnGce@zH{PBEdA_B~LcRp@yFnk@zIvRcS`FeArOfDhCwA@yA@eE`b@iIjaA{HnMx@BjBqEnk@WvAwInQq@vC{CvTlFxS|Gtc@o@nPA~@Ar@J|CeCpGj@bdA"
+    },
+    {
+      "id": 7,
+      "name": "Glen Norah",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": -17.927227936,
+        "maxLat": -17.88394297299999,
+        "minLng": 30.94085114500001,
+        "maxLng": 30.994090073
+      },
+      "encodedPolyline": "dehlBet~{DsBmKQig@D{B{AsAoT_FkQeM~@{BtN_TeAqCpe@ghAr@wClE~C|D~BtInK`BxJbPtLpG|AlNhR|Ev@vCpLjEpCdBxEgBlCmDdAw@nLnBlY_E~C`BpJ`I~Go@Ze@hEAlAxCjFrHzEzSdHxCtDAnC}DvA{V|c@}LtTcKb\\i@vWwPwCoGoGyJiE}]o[cHkAeAxAw@LrA~f@cs@jJyH~@aMul@oBgWaGcD{DCsJaUy[}Qn@QfGZnGoBvUv@J?JKJ?J?JKV??KJ?J?J@J?JMb@@bAx@vDo@_A}JiEuM`Ne[n@i@lo@fZzL`AhG~B~AeAYc@"
+    },
+    {
+      "id": 8,
+      "name": "Glen View & Budiriro",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": -17.918065459,
+        "maxLat": -17.867339695,
+        "minLng": 30.877434951,
+        "maxLng": 30.959443513
+      },
+      "encodedPolyline": "joflBiez{Dbs@kJsA_g@v@MdAyAbHjA|]n[xJhEnGnGvPvCo@hf@yAtIFrV}AfYoIsOcTiq@md@z}@o@lA{Tx^kN`[m@pAi@jAkjBvmDgh@v_Ao@mKmFeI_OmJiRyHeCmGmAkXrC}Y~@oHnC_FtPyZlBaVZs[McI|BmP_BqQdBcr@CuCU}QlA{XdGiGtFmLhEqd@G}Jj@_@}Lyp@u@}CoC_LdHyAV?rGiCfMuAd\\_KBkBx[|QrJ`UzDB`GbDnBfW`Mtl@xH_A"
+    },
+    {
+      "id": 9,
+      "name": "Greendale & Mandara",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": -17.86252835800002,
+        "maxLat": -17.74912308,
+        "minLng": 31.095963327,
+        "maxLng": 31.211834419000013
+      },
+      "encodedPolyline": "bo_lBqg_}DuDoV_P{HgOsAw[rTeA~CaFj}@kGlZdEh\\c@rDdCzOwAxArAdEl@bRgBt@pAjKmDfFs@rLPtCeAn@yQoEsGiDcHrFqJjA{@RmEwDfGwO_]}M{B`IoYxLgUvPyHhM_FeDkNqVwYmNea@m_@oHwRyHpI}FsH}Rk@iD}FaNL}EkFcJaUqQo`@wJaOkRkd@mc@y_@kK{C{NpC}b@wUeSgS}BA}BAkBwCcGw@}Di@qXaYsDaBkG_L}TwEcAqL{BiG_DmcAuK{d@}BSsE{Qq@yJv@{GaNeSlZoa@y@uq@xrAqOhIoBbDi@jc@cHjk@_Uxo@sc@hPuFpZln@|p@zjAnCeSp\\ey@fLk^bAd@f@l@bJ`NlNfFpHhGrEzEfBtk@cHzR|LnNfEfEbWnUJJVLHJVLVXb@JPRdCaAxbAh^|jAvu@jM`GfKbAfl@`nFfBfPsAh@aEkK"
+    },
+    {
+      "id": 10,
+      "name": "Hatcliffe",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": -17.73337466999999,
+        "maxLat": -17.66555886200001,
+        "minLng": 31.07374619799998,
+        "maxLng": 31.118855925
+      },
+      "encodedPolyline": "np}jB}at|Dw@g@uh@q]c@ya@ySFmUmEun@iTG?DgnAzLyuAhIiEP^zm@_Cb@?R?bUuJBW~V~CV?|V|DV?vB@~JzCn@@AVV?n@@V?VXV?n@@`EUV?f@n@hm@nOVLV??JJ?J?J?JLJ?JJV?JLJJVXHXJ?VJ?JJ@JJ?JJ??J?L?VJLAb@JL?JlmBxiAVXVJVLTJhTrKlH^xQdHtLzIjAe@lJnAh@dI}Lrf@uG~FcDv@_WqEyMbN_@`KmFn@atE|j@"
+    },
+    {
+      "id": 11,
+      "name": "Hatfield",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": -17.900409341,
+        "maxLat": -17.847494704999974,
+        "minLng": 31.060363123,
+        "maxLng": 31.13673490000002
+      },
+      "encodedPolyline": "rxdlBcg}|D~UzUcT`y@n_AdaGdDc@jC~NuDRaFf@KByE\\qgBfFeN|HwHvAoF}Ak@s@{AmBeFKcOZWaP{Fmh@n@aFmz@iwBuv@gc@eBiA_QaMr@sLlDgFqAkKfBu@m@cRsAeEvAyAeC{Ob@sDeEi\\jGmZ`Fk}@dA_Dv[sTfOrA~OzHtDnV`EjKrAi@vExb@lIah@Ly@`g@xc@zHhMz@pKhs@rNld@ul@FKhCxG}AjQ"
+    },
+    {
+      "id": 12,
+      "name": "Highfield",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": -17.90705610499998,
+        "maxLat": -17.84989077199998,
+        "minLng": 30.952266493000025,
+        "maxLng": 31.019332928999972
+      },
+      "encodedPolyline": "~ehlBas~{D_BdAiG_C{LaAmo@gZo@h@aNd[hEtM~@|JwDn@cAy@c@AKLK?KAK?K??JW?KJK?K?KJK?wUw@oGnBgG[o@PCjBe\\~JgMtAsGhCW?eHxAmFhA{g@hPWq@wJoc@mG_g@iJwLiOaO{Nmm@sJs`@eTeP_DiGCyKxAiIbC}\\`JaELGx\\gOrDeB{]{tAjL}I|CaJz[mP|gA~eAF?JWJ?JKb@?J?JKH@XAJ?J?F?pBUnBGiAaDaK{Xs@yc@lAkATJdj@|XbXbTtJhNtQfMpGnBfCtIpVfLStEvCfEnEd@`BjOzRtCjCoHnEOzEzEbAdEnMbCrJ|Is@vCqe@fhAdApCuN~S_AzBjQdMnT~EzArAEzBPhg@rBlKXb@"
+    },
+    {
+      "id": 13,
+      "name": "Highlands & Eastlea",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": -17.825179859,
+        "maxLat": -17.762810258,
+        "minLng": 31.072984174999988,
+        "maxLng": 31.144513174999986
+      },
+      "encodedPolyline": "fnukBy~s|Dc@?KAK?K?W?KJK?o@PKK?MK??KK?K?c@MuNwDKKWAKKW?WMc@Ka@Ac@Kc@Mc@?WMY?UKW?WMW?WMc@?WKc@MW?W?c@McCUK?WKW?WMWYm@YWKKKKAKKKKK??MWKKYKKKM}v@wJ_i@dRmTk_@aOa_@oH{JwIcDkEoCqC?CK{IoZgBcPeTi]nEk\\wJkJqDaIqQm}@vWuBxEmBxLkYiFmDgF_LaFmXaIiJoRo^lVa[|BOpCgD]gDbGv@jBvC|B@|B@dSfS|b@vUzNqCjKzClc@x_@jRjd@vJ`OpQn`@bJ`U|EjF`NMhD|F|Rj@|FrHxHqInHvRda@l_@vYlNjNpV~EdDcLdRaHn@SDWJc@JE?_E|HeZfyAqCdGjEjG}DfDa`@a@[G?K"
+    },
+    {
+      "id": 14,
+      "name": "Kambuzuma",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": -17.866799362999984,
+        "maxLat": -17.842132155,
+        "minLng": 30.923042923000025,
+        "maxLng": 30.986417941000013
+      },
+      "encodedPolyline": "nr`lBkr{{De@xJyHhG_AtBmQlTa@hDMbG|GvRnAhSo@jg@aI}A|AhN`AdBsGtBcFoA{MoUu@oNcGwRsNaSw@qE}BFiD}Bl@iDaKaS^aCqCoHV{CwAmAl@sB_B}DsBqDkAD_CqC{@kH`MgI}CqClHkJ|B}WeAeKvBkH]{D{HmG{DeIsDyb@{L}JoBqK{IeI}A_Gn@wPvByC]gE|CyHzDuDtAuGBKv@B|[o@~ChGdTdPrJr`@zNlm@hO`OhJvLlG~f@vJnc@Ht@vBdW"
+    },
+    {
+      "id": 15,
+      "name": "Kuwadzana",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": -17.845519463000016,
+        "maxLat": -17.817859707000025,
+        "minLng": 30.888225428999988,
+        "maxLng": 30.92595759300002
+      },
+      "encodedPolyline": "hb{kBstr{DjDRe@lGzCs@fBt@A`DrGkCrBE~Nd@IlIFj]vAQmeBxW_PnA{a@xJoKsz@?CuCs~@?iAk@cdAdCqGK}C@s@dSkDxJx@r@fAnLgRd]iDiArMnABb^k@gA~kAfGrD_B~c@dMrK"
+    },
+    {
+      "id": 16,
+      "name": "Mabelreign",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": -17.821533890000012,
+        "maxLat": -17.763948239,
+        "minLng": 30.939318743,
+        "maxLng": 31.021566413000016
+      },
+      "encodedPolyline": "nlpkBanz{D~DgFwBgE]uIzC_D_@iFxB{B_AkK}Dw@d@iFa@c@kD{AjCmC@aDdBt@@kBoFyEzBoHsBaMpEaIo@qHxAkKo@cIxB{BwFy`@hHeOuB}F~CcNcCaMrEuNhAmLvMwT{K{Eyj@q_@cH{Amg@v@c^oE{KiEmB_@dVaXfc@_a@zAoHhKmnArCp@J?D?hC@zw@ZfHzBh@zCmEhHWdKhPkC|SMpOxFpF~FdErCB@xBhNpEbIpGvF|KrBfEpCtESfMvEfR\\x_@|VkA|Rm\\jvAu@xJqDnMtQrK\\vNtBdEQdExLhN^jFpQ~\\rQrPoHhtAoMy@kaAzHab@hIAdEAxAiCvAsOgDaFdAwRbSok@{Iq@xF_MbR{@aIDgI"
+    },
+    {
+      "id": 17,
+      "name": "Mabvuku & Tafara",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": -17.88702985499998,
+        "maxLat": -17.819010381,
+        "minLng": 31.123466016,
+        "maxLng": 31.221659105000015
+      },
+      "encodedPolyline": "ro_lBq|k}D~BfCbJoOv_@ae@tFgA|HwE`o@w{@z@kAhCfH}Cx_@pe@_T~C`@|ArEe@lRsDzSjAxFeO~TqE|K{D~Ukq@pgE{DdUoDrSug@fxCMx@mI`h@wEyb@gBgPgl@anFgKcAkMaG}jAwu@ybAi^eC`AQSc@KWYWMIKWMKKcWoUgEgE}LoNbH{RgBuk@{C}aAbG{Epz@}MnClAvC?vPkEla@kKfx@aIV?V@N?FAhFjGjAxAz@bArq@dpCpE`AdDZFJ"
+    },
+    {
+      "id": 18,
+      "name": "Marlborough & Westgate",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": -17.788537368999982,
+        "maxLat": -17.709400222,
+        "minLng": 30.90858642500001,
+        "maxLng": 31.039136050000025
+      },
+      "encodedPolyline": "vzakBsa|{Dd[ihAv]yoA|IiMzIcGhfA_nArLoIrF_MD}KBsJnKkeDjcAgPtyAiZxsAoa@|Y}@dAfLeEvSyK`ToMbOaIre@iKlnA{AnHgc@~`@eV`XlB^zKhEb^nElg@w@bHzAxj@p_@zKzEwMvTiAlLsEtNbC`M_DbNtB|FiHdOvFx`@yBzBn@bIyAjKn@pHqE`IrB`M{BnHnFxEAjBeBu@A`DkClCjDzA`@b@e@hF|Dv@~@jKyBzB^hF{C~C\\tIvBfE_EfFEfIz@`IeA~ACD{HzPoGbe@_H|eAkEqAiwAn_Aak@ktF[{CeJJy`@JoAHqDK_oD}IadAmB"
+    },
+    {
+      "id": 19,
+      "name": "Mbare & Sunningdale",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": -17.877368349,
+        "maxLat": -17.841093962,
+        "minLng": 30.995921117000023,
+        "maxLng": 31.064294243
+      },
+      "encodedPolyline": "xxalBmcl|Dg@h_@Att@UKmAjAr@xc@`KzXhA`DoBFqBTG?K?K?Y@IAKJK?c@?KJK?KVG?}gA_fA{[lP}C`JkL|Iz]ztAsDdBy\\fO_b@c_BeEc]i\\c~BnFiAbHmFzOgHvIcJj`@dj@dBmEnK_FFAaBwFt@mIgAeDcGsBPgKyOs@wEyBvB{BjDwIiJGcDfEoEYs@VsByF_EUcKpF{C?IBmDaAgDqDsBmIaD}H`ReId[mGzj@yUpRmLxiAmc@V`PbO[dFJzAlBbBtF~ApBl@lPvClK~@`McDr[zA|a@sX~@Bru@"
+    },
+    {
+      "id": 20,
+      "name": "Mount Pleasant",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": -17.790567466000027,
+        "maxLat": -17.722556397,
+        "minLng": 31.02581957199999,
+        "maxLng": 31.093856085000027
+      },
+      "encodedPolyline": "|slkBeel|DuyAhZkcAfPgDfAgeAQf_AugA}]aXvo@y\\k|@}{EiH[[cB{e@`G^aKxMcN~VpEbDw@tG_G|Lsf@i@eIXDjU~WjG`LnBlWzeAoKc@_FdKu@}BoR`CwJdWvOhFz@pCyGM_L`s@cFnG~a@ni@cCBJpC?jEnCvIbDnHzJ`O`_@lTj_@{FpBeYdOu`@dYxJxCdIh@zKfFvEbFdd@lI`Hc@zC~NAnEA`FcG|UjJps@`EfMaP~IgRdA_GjEaEdI}Y|@ysAna@"
+    },
+    {
+      "id": 21,
+      "name": "Mufakose",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": -17.877222128000028,
+        "maxLat": -17.816107493,
+        "minLng": 30.89439855,
+        "maxLng": 30.955408694000027
+      },
+      "encodedPolyline": "~|_lBsox{DoAiS}GwRLcG`@iDlQmT~@uBxHiGd@yJwBeWIu@Vp@zg@iPlFiAnC~Kt@|C|Lxp@k@^F|JiEpd@uFlLeGhGmAzXT|QBtCeBbr@~ApQ}BlPLbI[r[mB`VuPxZ{EsCsM}H_}B`\\wAPGk]HmI_Oe@sBDsGjC@aDgBu@{Cr@d@mGkDSeMsK~A_d@gGsDfA_lAc^j@oAChAsMe]hDoLfRs@gAyJy@eSjD@_An@oP}Guc@mFySzCwTp@wCvIoQxLg@n_@kIb@Kn@K~A@z@@b@?V@V?nOz@n@Xz@XpDrBn@d@x@Xn@Xn@LV?b@LV?VJJ?JLn@?n@Ln@?b@@z@Ln@?n@LfA?rA@V?V?b@@b@Kn@?b@@b@?p@?fA@`@?d@IfA?V?b@@n@?b@LbC@rR}AvDe@nWgUtAqD`A_@~A|Dm@rBvAlAWzCpCnH_@`C`K`Sm@hDhD|B|BGv@pErN`SbGvRt@nNzMnUbFnArGuBaAeB}AiN`I|An@kg@"
+    },
+    {
+      "id": 22,
+      "name": "Warren Park & Westlea",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": -17.850688328,
+        "maxLat": -17.809569469,
+        "minLng": 30.941190015000018,
+        "maxLng": 31.002241274000028
+      },
+      "encodedPolyline": "|dwkB}__|DqQ_]_@kFyLiNPeEuBeE]wNuQsKpDoMt@yJl\\kvAjA}RnfAzIzDvG~EdAc@|F|CrDfQxEjHwCzGrDw@~FdXrH?xA|KpA|@zCpK~C|AnCt@rG{@N|B`JuAtG{DtD}CxH\\fEwBxCo@vP|A~FzIdInBpKzL|JrDxb@zDdIzHlG\\zDwBjHdAdK}B|WmHjJ|CpCaMfIz@jH~BpCjAErBpDaA^uApDoWfUwDd@sR|AcCAc@Mo@?c@AW?gA?e@Ha@?gAAq@?c@?c@Ao@?c@Jc@AW?W?sAAgA?o@Mo@?{@Mc@Ao@?o@Mo@?KMK?WKW?c@MW?o@Mo@Yy@Yo@e@qDsB{@Yo@YoO{@W?WAc@?{@A_BAo@Jc@Jo_@jIyLf@VwApEok@CkBnHitAsQsP"
+    },
+    {
+      "id": 23,
+      "name": "Waterfalls",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": -17.93217212899998,
+        "maxLat": -17.872716274000027,
+        "minLng": 30.967202320000013,
+        "maxLng": 31.063918462
+      },
+      "encodedPolyline": "bthlBadk|DdrA}WvbAlcDyc@|Sk^~SqGjF_@za@xE`BfIzCwRvb@nq@l^r@hBcHhp@qThVgHhDaI_HaBqJ~D_DoBmYv@oLlDeAfBmCeByEkEqCwCqL}Ew@mNiRqG}AcPuLaByJuIoK}D_CmE_DsJ}IoMcCcAeE{E{EoENkCnH{RuCaBkOoEe@wCgERuEqVgLgCuIqGoBuQgMuJiNcXcTej@}X@ut@f@i_@Csu@rX_A{A}a@bDs[_AaMwCmKm@mP_BqBcBuFj@r@nF|AvHwAdN}HpgBgFxE]JC`Fg@zn@~{EjDlB"
+    }
+  ],
+  "source": {
+    "method": "geojson",
+    "url": "https://data.humdata.org/dataset/cod-ab-zwe (Zimbabwe COD-AB admin 3: the 45 wards of Harare district (City of Harare), grouped into 23 regions named after the OpenStreetMap suburbs inside them; Chitungwiza, Epworth and Harare Rural left out)",
+    "license": "CC-BY-IGO-3.0",
+    "attribution": "Zimbabwe National Statistics Agency (ZIMSTAT) ward boundaries, via OCHA ROSEA / HDX COD-AB (CC BY-IGO); ward groups named after OpenStreetMap suburbs (© OpenStreetMap contributors)"
+  }
+}
