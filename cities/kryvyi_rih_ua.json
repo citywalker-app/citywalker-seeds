@@ -1,0 +1,119 @@
+{
+  "id": "kryvyi_rih_ua",
+  "name": "Kryvyi Rih",
+  "countryCode": "UA",
+  "aliases": [
+    "Кривий Ріг",
+    "Krivoy Rog",
+    "Kryvyy Rih"
+  ],
+  "centerLat": 47.922887,
+  "centerLng": 33.369735,
+  "radiusKm": 33.94,
+  "regions": [
+    {
+      "id": 1,
+      "name": "Dovhyntsivskyi district (Довгинцівський район)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 47.8451155,
+        "maxLat": 47.9602581,
+        "minLng": 33.4105769,
+        "maxLng": 33.5682761
+      },
+      "encodedPolyline": "wqjcHco|jEbAsQ{p@eICr@yp@wJmBkFcByE}DuF_]aa@kDeDyCoB{KwDoKyFaEkQiFgBk@gFUaAM_@kAYu@Rg@j@eAf@kAZ}@Ck@Qse@qQkBkA{AwA_BiBmdAcqAvCyI}H_KY^oQuVzGiPlAp@v}@QtCbPr@tF`@tD\\dBbAzEt@cEj@mD^oA^CdCjAr@YvBaO_CwATyBrCp@pAmGs@kDxAG`@mBFoECoBXgBEqADqAHk@AkDEuAehB|GD|BJdCkAJoBxCqCxCPbBmDGMgBwBgJKsB_GwBTmAb@_DjAoGrBkHvAyGR}GzCcTGrJs@hA`@rMlItEm@nT?nFdUwAvG_@vb@gADsEj@aGe`@O~BgPnL{p@`@a@bb@|SeCnObc@zTbDmSd@}@rBiLrAqLT_HUeH[mCU{AcAgGfPiL~BbVEb@RhDpR`\\dC@`Aa@rBaAdAoBjAoC|AmFDu@~@kDhAuE`CoFlB}CfFcF|GcDpFkA~OAzR@pOZpPTnH@zHJbRLqUwvEQug@AeAlMEUyo@g@mK_B{o@tRaD`KaC~A{BnEaGnE_GpE}FpEyFpE{FnE_GnEyFlDwEjD}EpDmEjDyEjDyEnDqEnDwEpDwE|EqDvXoO\\nAjE|SjE|SjEvShEvSdEvSdBvI|ArH~AdIbBjIlBpIdCdN|@dBzAnGvUz_AAhcA~b@oFpGbiAlCqDdKaMdGoB~FBn`@xA~ZjFu@|HgBtJyNha@~Bbr@vHrM{ArFaCnKwHxLcHbDoHl@uGaFyo@|TajBln@fHdZjp@fbBaBfC}JjNwJtG~g@fsAg[lLcK|McZqj@}@wA][_@mAYgCi@oKCsAD{AeGgMeEzBk_@sr@g@qAk@yAkIq]}BmCyAu@cGVyKlOkWb_@sTj[_@|@U|A?`BDdADpAK~@Ul@uAlBu@fAi@hASdBAz@L|CXlFHvBBzAEvAg@`E_BnKWtBMfAElABt@@n@L`AVrApAvHp@jDTn@Tp@Zt@l@`AfCrDd@v@l@xAvAdGv@tCn@jBhBrCb@v@VjA|AtTuEp@yC~o@JdAsJrAM@"
+    },
+    {
+      "id": 2,
+      "name": "Inhuletskyi district (Інгулецький район)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 47.6503431,
+        "maxLat": 47.8758825,
+        "minLng": 33.139351,
+        "maxLng": 33.4107325
+      },
+      "encodedPolyline": "cs`bH}ogiEqNeCcn@y{@gMeTaAyFfB{Ah_@y[xV{`@lHgWeMmLiIiQi\\gKh@iFcSyC}ByJuMC^jGsIhCaCpCzC{iA}Kk\\eVwe@sKeK}ByGyC{NoRkCe[mHEPKROLQ@MASGa@UWKcBg@gHsAu@I_@F_@R]^OfAG~@DjAN~@L\\XlBl@jCKfEsB`BaDd@}AFsB_Ay@oCMwGE{CqIkg@LiBJcAV{@xAcE\\kAb@yBNsBFkBCs@Qe@YUa@KeC_@SKKQAe@B_BE{@Mw@c@o@}FgFeCgCKQA]N}EAm@Ks@UWcAKcCAsFAaCEm@Hu@Bq@kCyIqCmGaE_C{A|@gDkJwGdAaEuJ{Gx@wJhD[c@aK~@cIt@mGjAx@hAnCdAtB`Bx@pBb@|Ax@z@fBz@vCbAnChC`DjCxAlC~@`Cb@bDJvBQtBo@`DsFv]nH`OHxDdT|EnDrFtAfQgrBjMws@~Ce`Biq@wKqdAqm@c]eR{EgBaC[yCl@mCnBgB|Ak[`XoCnBoCnAeCFgC]_CqA_B_Ban@ed@kBsAyaAw`Bw_@{m@uEwGkIkDSIsBy@_Aa@og@aPsn@iTuhBmn@}]BoXbMoArWfJhGf@ba@a@nUtEfSbQnPpYt]nXd^~_@g@r]nAtDdPfAbRh@b]~A|W|AzVW`NiDrNwMzL_NbJyNtFa]lC{[v@eRl@uAw@sD~KqNsQiAgC_EzIeb@qh@gByNmD}C_m@jC_DyEqBcEuIqQm@y@y@SqS}A{XzAUXGb@?pAHxBOj@_@f@YDgv@dc@sK{JwOo[wDmCgBaGwEeTq@{JwFuAqGyCmYgViN}NkEqI}D_NqCwSs@uPh@cO@[x@{GlEoVrRaRzTeH~c@vAaBkiAsD?cUdCaMmAqXyNaTyMgOUe@?oEE{@qK`C}LzHyTxEcObSeo@dBsE`AcEPeC^qFKuG[sF{@uHe@uBy@yBo@uAuC_EsBsBkD{BmGaC`BiBdb@hOxANv@ErAe@nSmLt@]\\OjDTrR~ACmF?iBFaBJgA^_CrMmj@rAiChAqAbB_A`EaA`Eg@kXyj@iC{Fk@cAw@_AeA_A{A_Bc@w@YmBkBmKaBmJlUwJzJaDvIcGtCu@`HOlY`CtEv@`CaBzAcAlt@b^x[}`@pFeMhDe`@cOyoApK~c@tKl]fPnaAbPjIl^yKpMwItTyF~J~CxJdHfOzB~sA~ExXthEeUdy@f@hGfFvBs@rp@sFjlAsCrn@hc@rP`~@r\\dC|@`BzAfPjVxkA~oBjFnIn@p@|CvCnr@di@`Cj@lC@lCaAvCqBl\\{YnC{AnCeBbCu@vCb@dEhCz]pRldAnk@~r@vLeCl_AaAdd@cMju@uOrsBnGnEjDdCDBdB~AlB`A|AZt@pBp@`DjBlAlMbDp@n@rEpE|HpMtG~LP\\hDbD`G|DjE?vDgAdBsDfDiD|SmHrMsDtDoDNaGgA{EWoFZgJdAcGrCwDdI{ErCw@`BcDtBeO`Ewm@F_FToS~D{CjJdAzJbEjC?nCsDrB{HbAoc@}@gQhEyUpFeIdJdAvLpKr@dIy@hJlDpGhAbHm@rSdAtWc@bOl@`DlJ?dUbTd]`Y`k@q@`O~M~D`VjDhcBrGntBxHdqA~Ad\\eDvBwMrfBwAfKmEdI_RdHiyC|fAgJ~AyFpB"
+    },
+    {
+      "id": 3,
+      "name": "Metalurhiinyi district (Металургійний район)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 47.8285867,
+        "maxLat": 47.9103081,
+        "minLng": 33.3493811,
+        "maxLng": 33.4582123
+      },
+      "encodedPolyline": "qhdcHsppjEuFaC{UaJeC@qB~@g@kCa@{AO}@BcCGcA[Ki@FkAxAKXeAm@_DcBScA]eCSm@qAvDYDqBWQEo@_@oAu@iB_AqDgAe@OiAi@a@a@sAoBuAuB\\eENs@g@Ua@M[CcF^wEh@{KfBuGjAe@kAsC_@{@_@yBqAoFaFkEwDuAmAeCiCSc@Dm@NuBJiFO}C{@wBsA{CqA`BoE~D[ZCHY]wAoAo@tAuBbBeAu@Yh@s@]OhAwIzAIyAyCp@I_AU_DQkDNqCwB}@mAJ{GkCqGmCMiFw@g`@iEer@[wAwZkp@Ie@J_@^k@x@s@Ac@w@EU]MQKs@xKakCBs@zp@dIcArQLArJsAKeAxC_p@tEq@}AuTWkAc@w@iBsCo@kBw@uCwAeGm@yAe@w@gCsDm@aA[u@Uq@Uo@q@kDqAwHWsAMaAAo@Cu@DmALgAVuB~AoKf@aEDwAC{AIwBYmFM}C@{@ReBh@iAt@gAtAmBTm@J_AEqAEeA?aBT}A^}@rTk[jWc_@xKmObGWxAt@|BlCjIp]j@xAf@pAj_@rr@dE{BdGfMEzABrAh@nKXfC^lA\\Z|@vAbZpj@bK}Mf[mL_h@gsAvJuG|JkN`BgCtSpf@hCv\\vR{@tGtXU~EmGtSzUhRhArQtCtCtL~GpCCvM_FTiBUmELoAt@m@x@WfAdC^?`DvHf@j@hDbKnQyDbEaBgFaQkN_b@f@g@oAeF{C{d@sBcLeF_Ld@{AhFsErBw@~HxArHaAdl@cMpO{AfZD|DvPfAvRhC~[uCxb@qC`[u@fp@`An`AbOxoAiDd`@qFdMy[|`@mt@c^{AbAaC`BuEw@mYaCaHNuCt@wIbG{J`DmUvJ`BlJjBlKXlBb@v@zA~AdA~@v@~@j@bAhCzFjXxj@aEf@aE`AcB~@iApAsAhCsMlj@_@~BKfAG`B?hBBlFsR_BkDU]Nu@\\oSlLsAd@w@DyAOeb@iOaBhBlG`CjDzBrBrBtC~Dn@tAx@xBd@tBz@tHZrFJtG_@pF"
+    },
+    {
+      "id": 4,
+      "name": "Pokrovskyi district (Покровський район)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 47.9632069,
+        "maxLat": 48.0519386,
+        "minLng": 33.3702188,
+        "maxLng": 33.5260876
+      },
+      "encodedPolyline": "yl~cH{rtjEFwjDvOyM}SqNoD_JuEkDsD_FaPoBeIt@aH~DmG~G_AFmAwCmBbARbJ{Od@aPbF]gAsAbAyApDsAdA{@P}GdHYkRfJcGkEqPs@eGT{DjM}HCyMo@iAuJQoGnA{OnGoCsQyA_`@`R_EoKwlAePqa@aC{I}jB}kAe_@qRf[qk@|EsY~CgBjHyBtFcDhDeCrBaE`CwFt@yHMeJkCsGn^waByBge@CkADcBRiATiA\\y@f@s@|S{K~@MpAHpFv@\\eILoHaBoJUqEoBgIcBeAsBgBkB{Cw@wDw@cEo@eBuHWuBEj@uAfAiCWgIpDgLf@o@_@mCuA}ElLSnBd@t@^z@`@pFvG~AlC`ApEt@`FfEtm@pCth@Gj@XLNVJ\\N~BLrEMxL?tJv@PpEfC|HtHdJvMvHy@z@]ZoCzAkGjC{@hAa@~B_FbBuGTuACwAw@wCn@y@zDyA~BMfAwCJkBrA_BhAw@`AMzBbB`A~BXdA`B~A`EpBdAMhCb@bBw@nDi@bD_ATmD`@mBhBiGl@qAO}Ed@gBXDj@Axj@qLnD_A|L_Dd@uHf@{KbAqUfDmv@zOpBpNhBxKeP|H{Exf@nOtRhHkBvEwGnPn`@bOz[vf@|a@np@q\\rn@wLzUnFbF_AzC_CyAkWfb@xg@fq@|NfSkEtKNr@Lv@?fCIhAIpA@|@Hd@vFrHR\\J\\F`@B`@@^iKxw@jDhOhDrF`DxCVjBUlAVd@nAt@h@tA|CtBuSr]wGO{@K[MQIMm@WJSh@[dAq@P[v@yG{CE|BqEIO~l@ElRDdANV\\`@zAbAbOxImBdJtAx@`IdEeAtG_@SCPQKe@jC|@d@}BpMhCxBdDz@q@rDuCxH]P}@s@aCpKgAy@iCeCeJyIB~BuAzHp@\\{AlKgCuA_@?eCn@k@~AzUvQ{@dEuB~Bm@|@o@|@{@~CoAtEmBvHuBrHyExPWnAKpEPnCRhEAhCQnB]fCW~BFtABfB@vB?xBIdEEl@UrBmAtG{Jvf@gFdXuD`RsCxNmDjRaArEmc@_Nup@aXmG~PsRbSaBmAyK|H"
+    },
+    {
+      "id": 5,
+      "name": "Saksahanskyi district (Саксаганський район)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 47.9043744,
+        "maxLat": 47.9814036,
+        "minLng": 33.3600223,
+        "maxLng": 33.5012185
+      },
+      "encodedPolyline": "qavcHcsrjE_Ruj@ch@i~AalAtdA`AsElDkRrCyNtDaRfFeXzJwf@lAuGTsBDm@HeE?yBAwBCgBGuAV_C\\gCPoB@iCSiEQoCJqEVoAxEyPtBsHlBwHnAuEz@_Dn@}@l@}@tB_Cz@eE{UwQj@_BdCo@^?fCtAzAmKq@]tA{HC_CdJxIhCdCfAx@`CqK|@r@\\QtCyHp@sDeD{@iCyB|BqM}@e@d@kCPJBQ^RdAuGaIeEuAy@lBeJcOyI{AcA]a@OWEeADmRN_m@pEHD}BxGzCZw@p@QZeARi@VKLl@PHZLz@JvGNtSs]}CuBi@uAoAu@We@TmAWkBaDyCiDsFkDiOhKyw@A_@Ca@Ga@K]S]wFsHIe@A}@HqAHiA?gCMw@Os@jEuK}NgSrFsAbE_VvNkWo@_CeIsHgGnI{HoI_@kBGcDq@_CiHqE~@{CoFcFvL{Up\\sn@hg@fx@nTdTgSbkA{CbTS|GwAxGsBjHkAnGc@~CUlAoCdMuAdCqPgUg@~AvkA`|AldAbqA~AhBzAvAjBjAre@pQj@P|@BjA[dAg@f@k@t@SjAXL^T`Aj@fFhFfB`EjQnKxFzKvDxCnBjDdD~\\`a@|DtFbBxElBjFxp@vJyK`kCJr@LPT\\v@D@b@y@r@_@j@K^Hd@vZjp@ZvAhEdr@v@f`@{@E{@YkE}AsBw@yGiCiKhA}XmPgGoA}H|@mz@zGe[gL{QiDgQjC{VxCEv[iBpP_h@kQ}Sv@nBjFh]dZLbE_Ob@}NB}TXsNb@iE^sHpG"
+    },
+    {
+      "id": 6,
+      "name": "Ternivskyi district (Тернівський район)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 48.0306938,
+        "maxLat": 48.1954303,
+        "minLng": 33.3698988,
+        "maxLng": 33.6001181
+      },
+      "encodedPolyline": "yuldH{ptjEs[wIqABcD`Fq`@}r@_VwRkIePwHkJ}@nCgD~DyDsDkMeRlBsIg^u_@iAs@}Ba@aCHk@K}@i@g@gAUaB_@eO_OyNSs@R{Bz@qChCaE\\DhXrYbHg@d@o@h`@qdA`IfJpBk@dBxFh`BnfBhA_R_DsDrBuH~HpGdl@g{ArcA{dFhPg\\zFwMiEuBW_@{@a@uBgAmCuAwD}@{Aa@uAW_AK}@Qa@Q]e@CCYO_@UII]WWg@a@iAY_AIc@Ee@BQFMJELCg@{@g@q@kBmBsAmBiCjBseAdMaBaZqS|EgSsoBun@fU?_Je^lPoo@jUoJvVoFwKuF{Hz@qC{UiG}Cuo@aEBuMcB_Cw^v@cAnUmEtKFf@mEz@{BbE_`@SiG~DuAkFsn@{@qR_D}LyQrOqCXwAnDi[rF_Lh@s@yEiSqUgFc]{[ej@{AtA}IjQgSpP{Q`MeYxWeA?{AmCqTbSkRekACqEwC{MIcF\\gYsT}t@oBuCiC{@yI]i@a@uIQaLtCwCFaFiIo@gFe@{@oA]wEfB{XpCwp@eAObD_@|A_N|FkQjUpDxQ{EnCcNjB_DvB{@m@aE~DyAvBeCr@iLjMkNjL{UpEmLmVxYc`@j@iWf`@kb@?}x@zPen@`OmLn`AcUDeB}B}BiAoFZg`@vMwTx@{HnDaLhBcAfLcWrLaBz@zMhAzH`AnKnPaERn@}BrDBxJv@fL]pL\\rKoArHnApJmEnHfFrThBkBtBrDbD`CjQa_@tIwTaBeRYmKcCiPSsIJkLcAkBwJopAfBj@~DElEuAnDw@pn@{T@wMpZcJr@xL{@bD`BtNde@qXvDzLhArQbB`RvBzInCrDxJnDpAe@vBjAh@j@nCjDr@oB`ATzOdQ|HhExA`EzD`GlDxCbg@bk@|BrBPOdCoFr@qLs@yBOcC[_AjGyFZn@hEyCn@NfCmBTaALmEvBc@RfAbD~Hj@xE{@pJeBbFk@tNi@fCpC|DjB~IlPgDtHoOzAyEnB`BRhEjDnStBxC~C`A`G~IM~@bBjAbHpJ_@fAlAjIzYpf@qEnF`CfJ`G|JxC|Lu@hCFxLqAfHpApIxB|BrCzF`H_AlGn@dAX~AiCh@qE?}D~Ae@RGt@rDlGhCnGw@hAvUol@fO`c@nXhO~_@hCpRzBx@TdAnAt@`AApAo@t@sB`@sCEoCl@O?aB`@?~A`AjA?nDjBf@?bCiBx@~@pAlAVpDlB|BbD]hAiCzBAb@O\\kB@w@g@sCHk@xBwCrH~OrClHxBc@^Wn@NpDd@dCBxASfAg@`@|@vDZSv@NRX?d@Fd@p@z@vBAh@RbAXp@h@h@X~@MnBl@j@hJrGtFkKxCaIdAeGrJbBo@tIEhA|@O^m@Hi@fAI|FuEzAW\\\\@`CtDn@n@b@Zv@Jt@Zf@r@Zn@NlCcO~B{@gPa`@hBm@hB{{@pPgE~BKzl@vh@}DnD]lABtQn@xL?|ERnFsK_AmBk@L`FB`Fv@RxH_BfAaAVSVMx@nGDZgDnBJ|B^xI_Gx@@xEJnBg@fFQf@|@Kp@g@De@zEmApIuAXsC^_ACwBNoBzHeBf@lInEvDk@tAtBDtHVn@dBv@bEv@vDjBzCrBfBbBdAnBfITpE`BnJMnH]dIqFw@qAI_AL}SzKg@r@]x@UhAShAEbBBjAxBfe@o^vaBjCrGLdJu@xHaCvFsB`EiDdCuFbDkHxB_DfB}ErYg[pk@gZdm@wmAddGwJrVfGtGzXhBf@lVMfBAdHM~Bc@dC?hAZt@hGh@pDdCb@r@@fAsDnF{j@hxAe[tb@"
+    },
+    {
+      "id": 7,
+      "name": "Tsentralno-Miskyi district (Центрально-Міський район)",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 47.7873207,
+        "maxLat": 47.9512645,
+        "minLng": 33.219138,
+        "maxLng": 33.3747871
+      },
+      "encodedPolyline": "qg{bHsbwiE_Co@yD_y@tK{KvBkIn@gO`BwIvBkGr@cBp@u@vB}@tNjHlK`GnCnGvF}EeAoGq@}IrKowAuUuK{UeG}t@a`@oPyTwNeVkJtFgErPsGhc@{FdSeFjEoMwO}WqSaMoIcgAqQ{QpLcItR{TnaAmMhf@md@lz@a\\fc@aFtKqElDkD|AwCd@uCGwB{@gFc@yBaPcCoOaBqHq@yFcAgH{BuLy@uA{CyAg@EQqD}FaIwJ{KkB_CsFiG}AqB}BgBmDmD}B{B{AyFLuGJsIJyLGoFWgIUqEi@aG_C}UaBwM[sA[eA@YDO@MIsCsAsNs@cFe@eCi@oBu@kBcA_CgAwBgAiC_@u@cAcBq@i@US]Cq@FgEw@gAu@aAq@iCyCo@{D{@sCe@w@_@UwAf@i@nAc@tAOyAc@mASmAl@{A^m@A{ARiAdAcBbAh@fAPAcBYAAuAj@?CqKg@??y@R??qAcC|AmCTwBi@{AeBkD{Da[sKsTCsD?cJaEiLo@gDOcBHqGt@kAdAiAdBo@Le@CYLoB}JyAoFp@QrG~@~Qa@oDad@I_CuJyIuFmLcGiN_C}DmCiCoFcCoHw@W_DeQnA?oG}E@@oNzE?Dcs@PuAZ_@g@wDaDyKrIcHyQuYoB}E_LyCs@iXiZuc@k@}b@GuGKaK]_Y}AfB]y@vBqE@sD_@wMw@cBH}BHmYMcEi]eZoBkF|Sw@~g@jQhBqPDw[zVyCfQkCzQhDd[fLlz@{G|H}@fGnA|XlPhKiAxGhCrBv@jE|Az@Xz@DLhFpGlCzGjClAKvB|@OpCPjDT~CH~@xCq@HxAvI{ANiAr@\\Xi@dAt@tBcBn@uAvAnAX\\BIZ[nE_EpAaBrAzCz@vBN|CKhFOtBEl@Rb@dChCtAlAjEvDnF`FxBpAz@^rC^d@jAtGkAzKgBvEi@bF_@ZB`@Lf@TOr@]dEtAtBrAnB`@`@hAh@d@NpDfAhB~@nAt@n@^PDpBVXEpAwDRl@\\dCRbA~CbBdAl@JYjAyAh@GZJFbACbCN|@`@zAf@jCpB_AdCAzU`JtF`CQdCaAbEeBrEcSdo@yEbO{HxTaC|Lz@pKnEDd@?fOT`TxMpXxN`MlAbUeCrD?`BjiA_d@wA{TdHsR`RmEnVy@zGAZi@bOr@tPpCvS|D~MjEpIhN|NlYfVpGxCvFtAp@zJvEdTfB`GvDlCvOn[rKzJfv@ec@XE^g@Nk@IyB?qAFc@TYzX{ApS|Ax@Rl@x@tIpQpBbE~CxE~l@kClD|CfBxNdb@ph@~D{IhAfCpNrQtCbFpYvV~HhEfq@lVzN~EjGAnEHz@EpAMlBf@vA`BpBFvV~EgAra@sFdFgFvSwSmAsBlCyEvGyEhEmG|DyFx@cH_BmEq@gCgFeCoCoGwAyh@]}AxBoG`F_FhEGnHu@vFgAlGgTv[g@`GqAzOqGtE{NvA"
+    }
+  ],
+  "source": {
+    "method": "geojson",
+    "url": "https://download.geofabrik.de/europe/ukraine.html (OSM via Geofabrik Ukraine extract, 2026-12-09: the 7 city districts (raions, admin_level=10) of Kryvyi Rih urban hromada, relation 25156413, one region each; four detached plots under 1 km² each (1.7 km² in all) left out)",
+    "license": "ODbL-1.0",
+    "attribution": "© OpenStreetMap contributors"
+  }
+}
