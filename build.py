@@ -16,12 +16,15 @@ rebuild may not change or drop a published id: a region that goes away moves to
 the city's "retired" list with "mergedInto" (the region that took it over, or
 null), and a region split off another names it in "splitFrom".
 
-A rebuild may not drop a city or region name the current region_seeds.json
-already has either (apps before the ids match by name): the apps match challenges (Complete a City Together) to regions
-by name, so a renamed or removed region makes every challenge on it
-uncompletable. Pass --allow-removed-regions to drop names on purpose. With
---check (CI) the names are compared with region_seeds.json at --published-ref
-(default origin/main), since the file on disk is already the new build there.
+Region names may change when the id is kept: challenges find their region by id,
+and the apps take a renamed region as a reseed of its city (every phone with the city
+rebuilds its regions and re-files its streets on the next open, so a reseed that renames
+goes through a PR). City names may change only if the old name goes into the new entry's
+"aliases": phones find their catalog city by the name they stored. Cities and regions
+published before they had ids are still matched by name, so their names stay. Pass
+--allow-removed-regions to let such a name go on purpose. With --check (CI) the catalog
+is compared with region_seeds.json at --published-ref (default origin/main), since the
+file on disk is already the new build there.
 
 Per-city files carry a "source" block (method, license, attribution) that is
 kept out of the built file: the app does not need it and the download stays
@@ -337,16 +340,6 @@ def build():
     return {"version": version, "cities": cities}
 
 
-def region_names(seeds):
-    """
-    {(city name, countryCode): Counter of region names} of a built catalog.
-    Counted, not a set: some cities have two regions of the same name (Kurobe),
-    and dropping one of them must still count as a drop.
-    """
-    return {(c["name"], c.get("countryCode")): Counter(r["name"] for r in c["regions"])
-            for c in seeds["cities"]}
-
-
 def names_list(counter):
     """'A, B (2)': each name once, with its count when it is above one."""
     return ", ".join(f"{n} ({k})" if k > 1 else n for n, k in sorted(counter.items()))
@@ -354,23 +347,65 @@ def names_list(counter):
 
 def check_published_names(old_seeds, new_seeds):
     """
-    Names in [old_seeds] (the catalog users have) that [new_seeds] drops, as
-    printable lines, plus warnings for regions added to cities that had some.
-    Challenges find their area by city name + country and region names, so a
-    dropped name leaves those challenges unable to find their streets, and a
-    region added to a city changes the target of whole-city challenges.
+    Names in [old_seeds] (the catalog users have) that [new_seeds] drops in a way the
+    apps can't follow, as printable lines, plus warnings for regions added to cities
+    that had some.
+
+    Phones find their catalog city by its stored name + country, so a city published
+    with an id is matched here by that id, and a new name is fine only if the old one is
+    in the new entry's "aliases". Challenges find their region by id, and the apps
+    rebuild a city's regions when names change, so a region published with an id may
+    change its name while the id stays a region or moves to "retired"
+    (check_published_ids guards the ids). Cities and regions published before they had
+    ids are still compared by name. A region added to a city changes the target of
+    whole-city challenges, hence the warning.
     """
-    old, new = region_names(old_seeds), region_names(new_seeds)
+    new_by_id = {c["id"]: c for c in new_seeds["cities"] if "id" in c}
+    new_by_name = {}
+    for c in new_seeds["cities"]:
+        for n in (c.get("aliases") or []):
+            new_by_name.setdefault((n, c.get("countryCode")), c)
+    for c in new_seeds["cities"]:
+        new_by_name[(c["name"], c.get("countryCode"))] = c
     removed, added = [], []
-    for city, names in sorted(old.items(), key=lambda kv: (kv[0][0], kv[0][1] or "")):
-        label = f"{city[0]} ({city[1]})"
-        if city not in new:
+    for old in sorted(old_seeds["cities"], key=lambda c: (c["name"], c.get("countryCode") or "")):
+        label = f"{old['name']} ({old.get('countryCode')})"
+        if "id" in old:
+            new = new_by_id.get(old["id"])
+        else:
+            new = new_by_name.get((old["name"], old.get("countryCode")))
+        if new is None:
             removed.append(f"{label}: city no longer in the catalog")
             continue
-        gone = names - new[city]
+        if old.get("countryCode") != new.get("countryCode"):
+            removed.append(f"{label}: city moved to country {new.get('countryCode')}")
+        elif old["name"] != new["name"] and old["name"] not in (new.get("aliases") or []):
+            removed.append(f"{label}: city renamed to '{new['name']}' without its old name "
+                           f"in 'aliases' (phones find their city by name)")
+
+        new_ids = {r["id"] for r in new["regions"] if "id" in r}
+        retired_ids = {t["id"] for t in new.get("retired", [])}
+        kept_ids = set()
+        nameless = Counter()  # regions published without an id: still matched by name
+        for r in old["regions"]:
+            if "id" not in r:
+                nameless[r["name"]] += 1
+            elif r["id"] in new_ids:
+                kept_ids.add(r["id"])
+            elif r["id"] not in retired_ids:
+                removed.append(f"{label}: region {r['id']} ({r['name']}) no longer in the catalog")
+        # Names of new regions that carry an old id are taken; the rest can stand in for
+        # id-less old regions of the same name.
+        free = Counter(r["name"] for r in new["regions"] if r.get("id") not in kept_ids)
+        gone = nameless - free
         if gone:
             removed.append(f"{label}: regions {names_list(gone)} no longer in the catalog")
-        extra = new[city] - names
+
+        if all("id" in r for r in old["regions"]):
+            old_ids = {r["id"] for r in old["regions"]} | {t["id"] for t in old.get("retired", [])}
+            extra = Counter(r["name"] for r in new["regions"] if r.get("id") not in old_ids)
+        else:
+            extra = Counter(r["name"] for r in new["regions"]) - Counter(r["name"] for r in old["regions"])
         if extra:
             added.append(f"{label}: new regions {names_list(extra)}")
     return removed, added
@@ -446,8 +481,9 @@ def main():
     parser.add_argument("--check", action="store_true",
                         help="Verify region_seeds.json matches the build output (CI)")
     parser.add_argument("--allow-removed-regions", action="store_true",
-                        help="Let the build drop city or region names the current "
-                             "region_seeds.json has (breaks challenges on them)")
+                        help="Let the build rename a city without keeping its old name in "
+                             "'aliases', or drop a region name published without an id "
+                             "(phones lose track of them)")
     parser.add_argument("--published-ref", default="origin/main",
                         help="With --check: the git ref whose region_seeds.json users have "
                              "(CI passes the PR's base, or the commit before a push)")
@@ -481,8 +517,9 @@ def main():
             for line in removed:
                 print(f"    {line}")
             if not args.allow_removed_regions:
-                sys.exit("    Challenges are matched to regions by name, so these would break.\n"
-                         "    Keep the old names, or rerun with --allow-removed-regions if it's intended.")
+                sys.exit("    Phones find their city by the name they stored, so a renamed city keeps its\n"
+                         "    old name in 'aliases'. A region may be renamed only if it keeps its id.\n"
+                         "    Ids never change. Rerun with --allow-removed-regions if it's intended.")
     # No whitespace: the apps parse it and nobody reads it, and indentation was 7% of the
     # bytes. The apps compare their stored outlines with these exactly and take any
     # difference as a reseed of the region, so the thinning above must stay deterministic:

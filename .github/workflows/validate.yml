@@ -20,10 +20,14 @@ jobs:
       - name: Install shapely (the build compares city outlines)
         run: pip install -r requirements.txt
 
+      - name: Test the published-names check
+        run: python3 -m unittest discover -s tests
+
       - name: Validate city files and check region_seeds.json is in sync
-        # Names users already have may not disappear: compare with the PR's base,
-        # or with the commit before this push. A rename on purpose (say a city's
-        # regions redrawn) goes through when a commit in the range says
+        # Names phones look up may not disappear: compare with the PR's base,
+        # or with the commit before this push. Region renames that keep their id
+        # pass; a city rename without its old name in aliases, or a name dropped on
+        # purpose, goes through when a commit in the range says
         # [allow-removed-regions] in its message.
         run: |
           if [ "${{ github.event_name }}" = "pull_request" ]; then

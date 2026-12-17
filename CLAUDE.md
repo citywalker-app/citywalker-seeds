@@ -56,20 +56,26 @@ venv/bin/python3 build.py                      # rebuild region_seeds.json
 - **Outlines of two cities never overlap.** Where they do, the apps take
   whichever city comes first in the catalog. Checked by `build.py`, which
   needs shapely for it: run it as `venv/bin/python3 build.py`.
-- **Published city and region names never change.** Challenges (Complete
-  a City Together) find their area by city name + country and region
-  names, so renaming or removing one leaves every challenge on it unable to
-  find its streets. `build.py` refuses a build that drops a name the current
-  `region_seeds.json` has (in CI, `--check` compares with the PR's base or
-  the commit before the push); rerun with `--allow-removed-regions` only
-  when that's intended. A missing or unreadable previous catalog fails the
-  check instead of skipping it. In CI, put `[allow-removed-regions]` in a
-  commit message of the push or PR to let an intended rename through. A
-  direct push to main publishes before CI runs, so a reseed that renames
-  regions goes through a PR. If the PR is squash-merged, keep the tag in the
-  squashed message, or main's run goes red afterwards (harmless: the PR
-  check already passed). Adding regions to a city is allowed but changes the
-  target of whole-city challenges, so it prints a warning.
+- **Region names may change when the id is kept. City names may change
+  only if the old name goes into `aliases`. Ids never change.** Challenges
+  (Complete a City Together) find their region by `id` and follow
+  `mergedInto`/`splitFrom`, and both apps take a renamed region as a reseed
+  (Android ≥ 3.7.2, iOS ≥ 1.4.1). But phones find their catalog city by the
+  name + country they stored, so a renamed city needs its old name in the
+  new entry's `aliases`. `build.py` matches published cities by `id` and
+  refuses a build that renames a city without that alias, or drops a name
+  of a city or region published before it had an id (in CI, `--check`
+  compares with the PR's base or the commit before the push); rerun with
+  `--allow-removed-regions` only when that's intended. A missing or
+  unreadable previous catalog fails the check instead of skipping it. In CI,
+  put `[allow-removed-regions]` in a commit message of the push or PR to let
+  it through; if the PR is squash-merged, keep the tag in the squashed
+  message, or main's run goes red afterwards (harmless: the PR check already
+  passed). **A reseed that renames regions still goes through a PR**, not a
+  direct push to main: every phone with that city rebuilds its regions and
+  re-files its streets on the next open, and until then a challenge on it
+  shows "needs download". Adding regions to a city is allowed but changes
+  the target of whole-city challenges, so it prints a warning.
 - **Only seed too_large cities.** Cities that clean-download without
   hitting the Overpass size limit do not need seeds. Adding one just
   bloats the catalog. See

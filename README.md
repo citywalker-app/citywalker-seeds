@@ -111,6 +111,15 @@ area and one made later on a part covers only that part. A carried region keeps 
 `splitFrom`, and published `splitFrom` and `retired` entries never change. Region names are
 unique within a city (phones match their downloaded rows by name).
 
+**Names:** region names may change when the id is kept; ids never change. A renamed
+region reads as a reseed on the phone, which rebuilds that city's regions and re-files
+its streets on the next open, so a reseed that renames regions goes through a PR. City
+names may change only if the old name goes into the city's `aliases`, because phones find
+their catalog city by the name they stored. `build.py` refuses a city rename without that
+alias, and any dropped name of a city or region published before it had an id;
+`--allow-removed-regions` (in CI, `[allow-removed-regions]` in a commit message) lets an
+intended one through.
+
 Known limit, by choice: a split part that is later merged into an unrelated region drops
 out of challenges on the original id (the apps don't follow that merge, since it would add
 the whole unrelated region's streets). `seed_generator.py` assigns them (a reseed carries the old ones over by name,
