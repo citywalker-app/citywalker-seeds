@@ -20,11 +20,15 @@ jobs:
       - name: Install shapely (the build compares city outlines)
         run: pip install -r requirements.txt
 
+      - name: Test the published-names check
+        run: python3 -m unittest discover -s tests
+
       - name: Validate city files and check region_seeds.json is in sync
-        # Names users already have may not disappear: compare with the PR's base,
-        # or with the commit before this push. A rename on purpose (say a city's
-        # regions redrawn) goes through when a commit in the range says
-        # [allow-removed-regions] in its message.
+        # Names phones look up may not disappear: compare with the PR's base,
+        # or with the commit before this push. A rename the apps can follow (a
+        # region keeping its id, a city keeping its old name in aliases) goes
+        # through when a commit in the range says [allow-renamed-regions]; a name
+        # dropped on purpose needs [allow-removed-regions].
         run: |
           if [ "${{ github.event_name }}" = "pull_request" ]; then
             REF="origin/${{ github.base_ref }}"
@@ -35,5 +39,9 @@ jobs:
           if git log --format=%B "$REF..HEAD" | grep -qF "[allow-removed-regions]"; then
             echo "A commit allows dropping names: [allow-removed-regions]"
             EXTRA="--allow-removed-regions"
+          fi
+          if git log --format=%B "$REF..HEAD" | grep -qF "[allow-renamed-regions]"; then
+            echo "A commit allows renames: [allow-renamed-regions]"
+            EXTRA="$EXTRA --allow-renamed-regions"
           fi
           python3 build.py --check --published-ref "$REF" $EXTRA
