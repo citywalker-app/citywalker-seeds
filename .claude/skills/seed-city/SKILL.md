@@ -275,6 +275,13 @@ decent OSM neighbourhood data where a smaller city like Uberaba doesn't.
    git push origin main
    ```
 
+   **Except a reseed that renames.** If `seed_generator.py` or `build.py`
+   stops with "This build renames what ... has", do not push to `main`:
+   every phone with the city rebuilds its regions on the next open. Put the
+   reseed on a branch, rebuild with `venv/bin/python3 build.py
+   --allow-renamed-regions`, add `[allow-renamed-regions]` to the commit
+   message, and open a PR for the user to review.
+
    This is the one repo where pushing without a separate check-in is
    expected: the commit rules above (eligibility, `build.py
    --check`, three-file stage) are the review gate, so once they pass the
