@@ -1,0 +1,114 @@
+{
+  "id": "reston_us",
+  "name": "Reston",
+  "countryCode": "US",
+  "centerLat": 38.953283,
+  "centerLng": -77.351062,
+  "radiusKm": 5.08,
+  "regions": [
+    {
+      "id": 1,
+      "name": "Hunters Woods",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 38.908241,
+        "maxLat": 38.942978,
+        "minLng": -77.373555,
+        "maxLng": -77.320844
+      },
+      "encodedPolyline": "imrlFft`wMBGBEBCBGLMDOH_@RORMHI@G?GCEAW?GDSBIHODGDCJ?DABE@EAO?IFWHITYDQ@IBKBIBI?GCOEIEM?E?MBE@IBKFYC{ABURsBRyBuBmKk@mCmDiIaCqQyJwVWw@q@yBEICICEIEGMYYKEEECIASESGOCMI_@EQCMCOCKKIMGKGIGEKESIACECEAG?O?KFYHYBCJ?DA@EEQ?IFCPARSPEJANAJ@LDJLFLFFJBJAJERUFOBGAO@IFW?GAMGKAG?OB_@DSJYCQCG@[BEBCB?HBFJHXAJAX@^@PALjH]pMg@nLc@b@CiBbE_@|@e@jB?`BLlAH^Rr@Pn@JTPZ`ApAPVPT`@p@dBzCFJn@`ANTPPNRr@`Aj@|@Xb@l@x@NRzB~CTYJUN_@V{@FMNUPQf@a@fAy@TSdAq@b@YbCaBlBsAj@]`@YnAy@HIHKHSVoA@EDEDCFAF@FFJNrAlCNVXh@N^HV`@dBJVJTPTPPRNTNZJ^HrAVRFdA^RJRLNNR\\r@rALVPZNj@f@bCH\\Tz@jAxFb@xBHb@h@rCR~@t@tDPr@XxAp@`DJh@n@hDx@xD\\bBXjBJt@Hl@B`@@\\ArA?^?`@B`@Fn@F^ZdBHj@@T@V?^APCZEl@AHEX_@zBIf@C^A`@@NBZTpAf@bCZxAt@xDFZrArE~@~CXz@Pn@nA|DL`@Tz@Xz@^bATf@LPNTZ`@\\^VR`@Vb@R`@LD@ILADANCP?F@J@`@?BBBD?HCB?BBF@DD@B@LA\\G\\EJIn@@DLLFL?BCDABK?K?KBGDCDAFCFCPAF@BBB@@F?DAH@@BCDCBUJE@UAOBG@CB?B?BFN@BDBBBBNADCHE@E?EBKLAB?B?DD@D?BB@DABADILCD?F?D@BDDJH@D@H?FAFCDEBE?CAEECAG@CBCB@F@F?DCDC@E?AEAMCGAGAAKCGBCBEDIHKBOPOJE?SAE@EDAFADETAFILIFKJQXONCFAHGLMLINMNELENCFGDIDEDCFADANEX?N@B@H@JABEBABADEDEBCBAF?`ACL?B@H@HBD@B?D?RCFEF@DFFBB?BAF?H@FB@F@B@BAD?HBTJBABCDBLTB@@?@CPFBD@BDN@H?HAL?DBFNLDDHLFBB?F@HDBBBFDRB?B@HFLHLHLRBBDDPHDDPLPNDBH@DBB@BF@FBBHHXVHJFDHFJHFBVBHBDD@B@@F@B?FAXQB?DEFKBCBADAL?B@FDw@f@{@f@gB`Ao@^{@j@kC~A_@Ta@VqAr@cCxAkFhDm@Xs@b@yA~@a@V[R_@Tg@Zi@\\{@l@c@VUTkAr@a@RoBnASJsBlA_@VsEvCwLvHy@f@cFzCkL|HIBI?GCMj@IZSb@Ud@KTERCTCdA?f@}@KYEu@Kk@Qe@Q}@c@uA}@o@a@J_@aDuBoIkF_C}AwGgE{CiBcHkEyFmD{CkB_FwCkJeGwDcC{BoAsEmC}DeCkCaBtDoLb@iAVm@r@wAXi@RY@Ep@kAZo@BELWJYDMFUFQJi@Hi@d@qEBQFo@D]DOBMLi@Ty@HQFQLWTa@NSHMZ_@b@c@b@]^Uf@UdJwEx@c@h@]f@_@b@a@TSf@m@f@o@BGNSLSVe@\\q@Vo@Xy@Pi@ZqAV{@`AsDX}@Xw@HQPFLHJJDDLN\\TVLXH^F^B`@CLAZCjCe@dASTE`@Qj@UXSTU`@c@LOjAqBIc@DE@CACCIAAAS@EFGFM@E@G?GAECEIMAEAG?a@?GAECGEEKQK_@AGAG@SBGLSJKDG@CBUCEGQCKAG@ID_@?KAGECIECGKKKCEAEE?EBIBIDEFMJSBG?KBIRg@FEBEDK?EDCBEAW?CGG?G@IFGLKFGDEFQ@GFIFEFQ@U"
+    },
+    {
+      "id": 2,
+      "name": "Lake Anne",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 38.955992,
+        "maxLat": 38.998325,
+        "minLng": -77.35396,
+        "maxLng": -77.319131
+      },
+      "encodedPolyline": "cfylFrzbwMiBrIeCOqCMmDM}@Ck@KUI_@]i@m@y@w@{@q@kAo@ECo@U_@KuAWwAUu@Gq@?o@@_@Fo@F}@Fy@D{@Gi@Mo@Uo@WkBaAqAq@oCwAoMgHi@W}AaA]WSU]_@a@c@c@e@c@_@g@]m@_@q@Us@K{AIgCBkAAo@Ci@Ec@GUCm@Qi@Ue@[]Wg@e@uAaBa@e@g@e@c@Yu@_@s@e@s@a@e@_@a@]_@g@U_@i@{@y@aBuAeCo@gASYQTi@bAKVKVMZI^I`@GXEZCVE`@A\\AZ?r@@x@?j@s@J_@Bu@@mCZe@Bc@?Q?}AMg@Eu@GQEOCaBOcFe@WCc@C_@Ce@EYC_AMu@GsKsGqP}JQKQMpCoE`CsDrCwEp@gAtBkDr@eAhAaBNWdBqCrAyBlFqIbCgDp@E`AGB?xADnADjABhADd@@lADx@B?GFgCfFLF{CbJDbIz@R@~@H`EZVBfAHn@FhDVTBRBrE\\CuA?YCeACwBH?jAEz@ED?~@ElAEHAt@`AZb@PRt@bAPRLPr@Ol@Mr@Or@OJCr@OjAU`@I\\ITE`B_@j@KXGnAY^GQqB]{EEaAAQAEEyAAe@[}RAoAEeCQsFIaCA}AKoGpEwA~@[JbD@ZBh@?JDTFTHPJNLJPHNDPBPApFiAXCT@NBLFRRLRNTL\\Ld@H\\D`@Bb@?b@?`@Ed@G^CNu@`DAJATz@Lb@LZNJDl@^JFNLRTNVLVHZDPD\\B^?^IjBAVCLGXIXKVMTjDzC`LpLl@l@xLbLxKxKh@_@ZM\\MZGJAVA`@?XB^FXJRHtBdA|@b@l@Rj@N`@JtDl@tAVWzCs@`IIdACb@A\\@X?@B\\DZFZDLLVLRbEvEzCnDTXP\\NZH\\Jb@Ff@@^@`@A^C`@G\\Ot@K\\s@vCId@?DCXCb@?l@FvE?R?N?\\Cb@Eb@AFEVCFGXGLMZuAhCEHW`@UZYXSNMHgC`B_@VURYXORGHS\\eBpDk@lAKPU^WZ[XQL[R]N]J_@F_@Ds@AYAYAgBEYA_@Ea@G]K]O]SYUkAjB}C|ECD"
+    },
+    {
+      "id": 3,
+      "name": "Lake Fairfax",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 38.944263,
+        "maxLat": 38.975596,
+        "minLng": -77.337834,
+        "maxLng": -77.308866
+      },
+      "encodedPolyline": "wlvlFlt_wMAHYM_@OQIk@UeA]g@MkAY{G_BiASw@KkAG}@Cy@@m@@G@yF`@c@Bo@?O?[Ao@Ek@IwCe@uAWuDm@a@Kk@Om@S}@c@uBeASIYK_@GYCa@?W@K@[F]L[Li@^yKyKyLcLm@m@aLqLkD{CLUJWHYFYBM@WHkB?_@C_@E]EQI[MWOWSUOMKGm@_@KE[Oc@M{@M@U@Kt@aDBOF_@De@?a@?c@Cc@Ea@I]Me@M]OUMSSSMGOCUAYBqFhAQ@QCOEQIMKKOIQGUEU?KCi@A[KcD_AZqEvAAi@Go@Ik@Kk@I[CKo@mB[}@e@qAOYd@k@LOPOHEPQ\\a@d@q@Xc@Xe@HQZk@jAgCpAsCN]vAeDrAuCXi@HKNSFGFGFEHE`@Wd@[h@Y`Ae@j@U~BaAb@KZMx@_@p@WVIREf@Qp@QzA]LCXC~AE~AGj@GjAO`@AJAj@Kd@Mh@Of@IREh@ITA`@Ep@Eb@?NCJCLEREXGv@UzA_@h@Mx@O\\EV?R?N?|AH`@@hCFj@BVDVFRFf@Pf@Vb@VTPPNXVTVr@|@PRRNTLTFNBdALjAPl@LJ@TD~A\\|@Rn@Nf@FPBPBl@F`CRfADT@r@Df@@XDTBxBHtHZt@DvFN`@?\\?|BL`@Hf@Dx@Dv@DH?d@?r@Bf@@t@Bh@BFh@RpARrA\\fBb@nB`@bB\\nAdAnFbCbLr@pD^jBZlBXnBTlBFf@P~ALbBNtAHxAJvBBv@?HD`ABzA@Z?f@BbB@rAAjBCdBC~AIhCQvDUrCYhDYhC_@jCW~Ak@|Cg@pBcFlTa@QUK[O]Q{@a@[Ma@OuAu@mAi@}CwAEEWOe@Sq@]"
+    },
+    {
+      "id": 4,
+      "name": "North Point",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 38.96614,
+        "maxLat": 38.993306,
+        "minLng": -77.367343,
+        "maxLng": -77.34253
+      },
+      "encodedPolyline": "s{ylF`ccwMTHj@J|@BFf@BLDVN|@FXVzBdAjHFb@RtAD^HbAFfADfA@rBBhE?nEAdAAbH?hBAb@EvAAhAANA^APAXCXMAEBc@PKDc@PmDAqB?O?]@E?_CCmBAi@?YtAaBhIy@AeEG{DGgEGe@ASAU?aLQ_Xw@g@??G@SCCMWAGAOFMHCJDLDBAFCBE@M@K?KEECEAIFEJCX?RFJ?FI@G?EEOCO?GHGP@DA@I?UBEFCVBL?PKHKBMBCNCHFH@FGFIFSJg@BWBMLe@DWFKJ?F@FK@E?[C_@DODIFGLPJG^s@TWLOHGDUHWDUJy@JENKB??P@N@HF@PE`@GDOFYBMu@D]BqAHc@By@BYCYEYIc@Qe@UOG]SSK_@Sk@WQIWK_Bk@ECIIqAk@qAi@MGmAm@[MmA[eDw@qDw@UEo@OgA[cAUUEuBi@sGhBw@^Na@@SBKBOL_@FKNQHm@BM@I@EBK?UDM@G?KCKIGCCAI@MDKJCJCFCFIDGCGNEDO@KEEG@EHECAG@IHS@EOKCE?G@ETCCI?K@KZc@BIAIEI@IHK?KEQAG@IDIECAC?EHMCEIAKGCCBEHG?EGG_@OKOEKEC@CBENO?CKICECIICAE@KLYAEMCEGCGOO?E?EACUC?G?KSMQOCECG@QAW@i@?IBIFEF?DCBA?MAMIMJQ@GAGBS?IC]CGAEBICQAKCSAKOkALy@@IDK@I@KBODKJo@@KAICG?GDEBKDIB]BKFSBK?K?G?EBIAMAM?KAKGG@KBIECGBCCBQGOCe@AGFMAIBKCKLUDKDSDc@J]BKuAy@SKU]WQiDeCEGYQmBwAgCkB}AkAo@e@mGwDgEeCt@F~@LXBd@D^Bb@BVBbFd@`BNNBPDt@Ff@D|ALP?b@?d@ClC[t@A^Cr@K?k@Ay@?s@@[@]Da@BWD[FYHa@H_@L[JWJWh@cAPURXn@fAtAdCx@`Bh@z@T^^f@`@\\d@^r@`@r@d@t@^b@Xf@d@`@d@tA`Bf@d@\\Vd@Zh@Tl@PTBb@Fh@Dn@BjA@fCCzAHr@Jp@Tl@^f@\\b@^b@d@`@b@\\^RT\\V|A`Ah@VnMfHnCvApAp@jB`An@Vn@Th@Lz@Fx@E|@Gn@G^Gn@Ap@?t@FvATtAV^Jn@TDBjAn@z@p@x@v@h@l@^\\"
+    },
+    {
+      "id": 5,
+      "name": "South Lakes",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 38.92841,
+        "maxLat": 38.951901,
+        "minLng": -77.361208,
+        "maxLng": -77.309937
+      },
+      "encodedPolyline": "mfslFpb{vMEBKIE?G@CF?L?V?J?JDJDFJFBF@FCDMLQFCZ?HDJ@HHHH?H?BPELAJ?X?N@FAH?LBJDJF@HGH?FH?ZELYn@IJCHETAJ?FDFF@TKF@?HEXIT?HBHBHBNANALEFI?GKG?ABABARB@C`@IVIJMLEHCPAXANGBE?GDAJ?ROREF?RBH?HAFAPE^?FBHBBHCNABB@JADMFCD?FLNRVALED?F?H@HDHHBDFBHDHBH?LAJAJ@NLDNBFBBF@JADE@G?I?ED?F@FDD@FAHCFEBKAEBCR?HBFBDDH@H?PADAZ@FBDHHL@VHJ?HCBDVEJGFF@XCL?TCHG?GDINALCJCJGX?VHHHDF@TGVCT?\\RJ@LKBFBPKXERC^?N@FFJ@L?FGVAH@NCFGNSTKDK@KCGGGMKMMEKAO@K@QDSRQ@GB?HDPADE@K?CBIXGX?J?N@FBDBDH@DRDJHFJFLFJHBJBNBLDPH^BLFNDR@RBHDDJDXXFLHDBDBHDHp@xBVv@xJvV`CpQlDhIj@lCtBlKSxBSrBCTBzAGXCJAHCD?L?DDLDHBN?FCHCHCJAHEPUXIHGV?H@NADCDE@K?EBEFINCHER?F@VBD?FAFIHSLSNI^ENMLCFCBCDCFATGPGDGHAFGPEDGFMJGFAH?FFF?B@VCDEB?DEJCDGDSf@CH?JCFKRGLEDCHCH?DDDD@JBJJBFHDDB@F?JE^AH@FBJFPBDCTABEFKJMRCFAR@F@FJ^JPDDBF@D?F?`@@F@DHLBD@D?FAFADGLGFAD@R@@BH@BABEDHb@kApBMNa@b@UTYRk@Ta@PUDeARkCd@[BM@a@B_@C_@GYIWM]UMOEEKKMIQGIPYv@Y|@aArDWz@[pAQh@Yx@Wn@]p@Wd@MRORCFg@n@g@l@URc@`@g@^i@\\y@b@eJvEg@T_@Tc@\\c@b@[^ILORU`@MVGPIPUx@Mh@CLENE\\Gn@CPe@pEIh@Kh@GPGTELKXMVCD[n@q@jAADSXYh@s@vAWl@c@hAuDnLoAw@{H{EmEmCkBeAuBsAgBcA{A{@}Aw@cAe@_A]m@Qy@QwAU_I}AUCViCx@mHHo@j@iEp@yERaAVcBd@wCd@oCdAyFbA}EnAsFBQ~C_Nr@{Cr@{C`AcERmAtBiJFYj@iCbFmTf@qBj@}CV_B^kCXiCXiDTsCPwDHiCB_BBeB@kBAsACcB?g@A[C{AEaA?ICw@KwBIyAOuAMcBQ_BGg@UmBYoB[mB_@kBs@qDcCcLeAoF]oAa@cBc@oB]gBSsASqAGi@~@BRBj@F`@Hb@Nj@R\\Jf@Jd@Ff@BdB@vADpDRf@BZBn@@f@?t@Cb@AdIkDbJ{DlBy@n@WfDwARIxBz@~B|@RFhA`@TFB@\\NNFjIfDvBz@STCBGBCBA@Q?OFCFCHCFCHCDCFKHIBGAOE"
+    },
+    {
+      "id": 6,
+      "name": "Sunrise Valley",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 38.926987,
+        "maxLat": 38.95382,
+        "minLng": -77.393259,
+        "maxLng": -77.356306
+      },
+      "encodedPolyline": "k~vlF~`gwM?WGuDI_G?iDAcG?iI?sABcC^sQPoDT{ERqDRqD^iG^cGXsCD]TB~H|AvATx@Pl@P~@\\bAd@|Av@zAz@fBbAtBrAjBdAlElCzHzEnAv@jC`B|DdCrElCzBnAvDbCjJdG~EvCzCjBxFlDbHjEzChBvGfE~B|AnIjF`DtBK^Qn@]dAITMZYl@w@tAy@fAm@v@SXUTURcBhAg@XkFnDYRwBxA{@j@cCzAgAn@cAl@a@XYPEBu@d@oA`AUP_@ZeCtBQNg@j@o@f@_@ZeCrBuAbA{AjAmAdAi@d@gEdDYPSLy@r@[XY\\WZe@dAWd@e@bAy@dBSb@aBnDOZ[j@i@bAc@v@c@z@Yr@{@dBO`@mCfFIPe@n@aAjBQb@Ud@ELIVIPUb@m@`As@vAGHoAdC_@r@EHOLgBe@uMcFg@Wi@Co@YwCuBeD}BuC}Be@a@qCcAgAY[K{Aa@g@Km@MOESESE[GFo@d@aGJuAHkANiCH{BHaCDkCBcC?{BA{BEcCk@iVYyKCkACq@IuCEi@HFNHDBRNJHJHFDFDHFFBFDFDLHDBHDJFHFHDC_AA]Ag@"
+    },
+    {
+      "id": 7,
+      "name": "Town Center",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 38.94666,
+        "maxLat": 38.967144,
+        "minLng": -77.374433,
+        "maxLng": -77.334537
+      },
+      "encodedPolyline": "cvwlF|tawMFYBGDW@GDc@Bc@?]?O?SGwE?m@Bc@BY?EHe@r@wCJ]Nu@F]Ba@@_@Aa@A_@Gg@Kc@I]O[Q]UY{CoDcEwEMSMWEMG[E[C]?AAY@]Bc@HeAr@aIV{CvCd@j@Hn@DZ@N?n@?b@CxFa@FAl@Ax@A|@BjAFv@JhARzG~AjAXf@LdA\\j@TPH^NXL@Ip@\\d@RVNDD|CvAlAh@tAt@`@NZLz@`@\\PZNTJ`@Pk@hCGXuBhJSlAaAbEs@zCs@zC_D~MCPoArFcA|EeAxFe@nCe@vCWbBS`Aq@xEk@hEIn@y@lHWhCE\\YrC_@bG_@hGSpDSpDUzEQnD_@rQCbC?rA?hI@bG?hDH~FFtD?V@f@@\\B~@IEIGKGIEECMIGEGEGCIGGEGEKIKISOECOIIGa@YaCyAg@[gBmAQOOKeAq@WOIGKGYS{DeC_@UUOiAu@kCgBECKEKK]QMIm@c@wA{@uAy@wEoC}AaAoF{CiCwAiPyJYQBY@Y@Q@_@@O@iADwA@c@?iB@cH@eA?oECiEAsBEgAGgAIcAE_@SuAGc@eAkHW{BGYO}@EWCMGg@lDLpCLdCNhBsIBE|C}EjAkBXT\\R\\N\\J`@F^DX@fBDX@X@r@@^E^G\\K\\OZSPMZYV[T_@JQj@mAdBqDR]FINSXYTS^WfCaBLIROXYT[Va@DItAiCL[FM"
+    }
+  ],
+  "source": {
+    "method": "geojson",
+    "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb (the 22 census tracts of Reston CDP, GEOID 5166672, clipped to it and grouped into 7 areas named after local places)",
+    "license": "US-PD",
+    "attribution": "U.S. Census Bureau"
+  }
+}
