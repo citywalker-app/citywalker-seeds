@@ -1,0 +1,327 @@
+{
+  "id": "arlington_va_us",
+  "name": "Arlington",
+  "aliases": [
+    "Arlington County"
+  ],
+  "countryCode": "US",
+  "centerLat": 38.880865,
+  "centerLng": -77.10221,
+  "radiusKm": 7.41,
+  "regions": [
+    {
+      "id": 1,
+      "name": "Arlington Cemetery & Pentagon",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 38.864684,
+        "maxLat": 38.901104,
+        "minLng": -77.084701,
+        "maxLng": -77.04104774138648
+      },
+      "encodedPolyline": "qvilFzpnuMy@[oA}@aA}@m@iAc@s@w@{C_@uBe@{BK}Ae@sGK{ABK?UGiBCa@Ao@EkACu@AOAo@?M?E?WAKAMEwDOgPCcCHq@OBW?WCc@My@]WKSEq@As@?}@@i@?kBBO?u@?Q@Q?q@?Q?U?aA?W?G?U?I?C?K@C?D]BYNkAJe@No@@EPo@HSNa@JYFSVk@HSTc@j@cAZg@NWHMBEHON]BGHYqAFg@BU@cAFE?Q?U?W?M@U?E?w@Q]EA?UC}Bg@OC_@ES?S?w@BQ?}@PC@cALuBPG?y@Dq@BO@c@Dy@JYFi@LYJEB_@NYPW^g@j@ABWZOTOXSf@Qh@I`@UvAMr@In@I?]AI?S?E?u@CS?kBAAAoAHWB_@AYBo@UICEASIEAKEa@MCAKEJQFK@A?A??l@iB@A@E@E@CBG@EBE@E@E@EBE@C@E?E?CF[@EBE@G@C?G@E?CBG?EBC@C@CBEBE@EBCBE@CBEBE@CBC@CBCBC@CBC@EBC@C@AVU?A??BC@C@CBC@EBERC@A@?@CBA???ADA@CBA??@A?A??DE?C@E@C@E@E@C@C@CLQFCBABABABA@ABABADABABABABA@CBAPEJ?XND?@?F?@?R?RCB?D?FA@?@?FA~@UHBFTFA?A@AACAEAACA?E@?JA??@?BCBABABADCBCDAlAKDA@?BAB?BAB?BAB?BAJE@?DBDC????jAk@@ABADABADA@CBABADCJEDCBCFCFCHCFCFCBCB?BA@ANGDCBADCBCDCBADAFEBCDCB?DCDABAVIHABABABADABAFCDABC@?FCHEBAFEVKTQRM@AJGFAR@NVFCD??C???AAIAEAG?ANUjBaALK??DADCBE@ABADE`Cu@b@ETQ@?D?F?B?DABA?AXDv@S|@CtCq@FCH]d@WNWHBPCFC??L?h@[LSBCLANHRf@v@~@TLF?@@D?B?F?jDg@~@]Vq@LEJBLSPBFJXa@MDCGG@@ETKHMHEDFNClAkA@ADCDCBA@ADC@A@ADABC@A@?DCBADCLCPQB?BCFEDCFExCoAbAy@jAs@vP_JtAo@lAu@BCPKDCDCDCBADABCBABALGHEJE|@}@HQ@ABC@EBG@GBODU@K@GBIBKBKBOBKBM?C@M?I?K?KAG?I?MAGAKASAQAMCS?AGgA?CAK?IBIEGAAAQ@E?I?I?I@GBy@?E@IFG?CAKAEBMDEBCBEAKBE@C@E?ICDC@E@?C?C@G@G@K@E@I@I@GBI@GBI@GHQBGFKBGDIBCDI@CBCDI@??ADGDEBGDGDEDEDEDEDEFEDEDEDCDE@AHGHG@?\\U??@AFC@C@?F@JJ?@BB@?BB@?B?@?DABCBCBC@C?GAA????A?C?C?G?CACACACE?EHA??@AJA@?BCBADABCDCBADCDCBADC@ABADGBKDM@@LF@ABCBCDEBCDE@ClAsABCDCBCDCBCDCBCBCDCBCDCDCBCDEDEDCBEDCDCBCBCLKDCDCDCBEDCDEDABCBCBE??BA@A@CBCBC@EBCBCBCDCBABCBABABABCDABCBCBADABC@ABABABADAD?BADABABADABAB?@Af@CTD@@D@D?B@B@B?D@B@D?D@TDD@@?F@pAJB?B@B?B?B@B?D@B?D@B?D?D@B?D?D@B?B?D@D?B?B?D@B?B?B?D?|BCZKD?LEPEFERGtEiCF@^SdA{@RUd@eAd@yAHm@Iw@BIQc@i@kDe@wEe@y@aA{@W???A?A@C@C@C@C@A@C@E@A@EBA@C@GBC@C@C@C@C@A@C@C@C@C@C@??SFA?o@CkA]_AB?@A?A@CB?BADALC@ABC@ABCBC@GDCBABCBA@CBCBA@A@UR??CBABC@ABABCBEFA@CBC@u@VWASKo@_Ai@sAKc@CeAFa@Zw@@?@CDEBEDGBE??j@w@BEFIBCFKfBqCDIHKFIFM?AFIvAuBxAuAx@kAt@c@x@uAl@_@bBuB`A~@tAhAPPB@KJ_@b@y@hAcBdC[b@`@b@JNNR^l@R\\BBRd@Tj@b@pAN^Xn@HPP\\R\\TZDDLP^^VRBBVPDBFDJFDBTNj@VnCpAb@RXNRJj@^XTj@f@b@`@RT^d@n@~@@D^n@^x@N\\n@~AHRX`APl@Nl@J`@TfAJd@Jn@X@hABV?@BRDHBB@XJFDJJFHDNBLBL?H@PAHE|@Cf@EvAAv@A|@ARG|@ARK|AQ`CQpCIzAKlAQtBOpBIlAUdD_@lFGr@MjAGpAAr@Ab@GbCQAI?m@@M@[DK?QDO@C@i@FG@I@SBG@O@IBG@OBC@UDc@JSDE@A?UFG@UFKBgA`@o@^a@\\{@bAKNYb@sBfDMRABOTB`BTnA^jAbA~FbBtJD\\TvA?BB\\BTFr@?N?TD^DTJjAD^@HBZ?HBVHjA@Xd@OJn@DTnCu@\\`CJ`Cl@bHIL_@n@INEH]l@GH?p@vAvKxDc@v@`GwDf@b@`EO@cALcBTe@FQ@cBVA?q@Fe@Ba@iQEa@[`@IHMNMLIHMLi@j@MLCDOLCDa@`@g@b@}@v@iA`Ao@d@q@b@OJeAl@UNWPm@`@UNEDSJGDCBOHEBUNcAh@WNe@VQJ_BdAe@Xo@LM?]@YBA?YFWH}@Xc@Ha@HwCt@mAXa@P_@D}AT_@De@FoBVe@F_BPoDb@qBV_BRgOnBsBEaAS{@U"
+    },
+    {
+      "id": 2,
+      "name": "Arlington Mill & Claremont",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 38.841934,
+        "maxLat": 38.862203,
+        "minLng": -77.127183,
+        "maxLng": -77.09523
+      },
+      "encodedPolyline": "}eclFparuMp@{@`@g@HMHIx@kARW`CmDNWXc@rA{BrBsDr@kAtBaEt@wAf@kADG|@uBh@qAXo@XTr@j@TTDDNRJ\\l@`Ad@|@LVl@bB^xATjAj@~B`@dBT~@FZNd@Zr@f@x@`@t@h@v@^j@Rh@DR^~ANx@VjAT`APx@R~@Np@Tr@Vd@X^R\\T`@JZRr@Fl@Fn@?~@Dn@Ft@Jv@MBUFMFs@TRzABJ@D?@FZFVJTNTm@dAWh@_A~A@VMTWr@{AzECLEXGUEQ]I}@ScDu@mAdBIHGJ_CbDSVe@p@sEjGUDoC|Dc@v@c@v@EFKR}@nAo@|@W^q@|@_@b@[d@SZU`@_@t@EHaAlAGJmA|AGHW\\}ApBgArAEDORY^sAnB_CjDSZiBjCuAjBs@|@}BtCY^eApAORq@x@EDILEFUZEFmAdBy@jAYp@QT]^WTINcChDGGE?S_@o@k@OQe@s@GQSg@CMSe@Qc@Q[QUGWCq@@i@?[A}@AQCM@KWm@k@o@?UFAB?T?N[B_ABCCU@KIk@C[GSSSUKOWIYOc@g@i@G?]Ka@AG?e@SYe@IUGy@CSCw@AuB?I?WCyAM}BGS@GSWOMQCq@?MKk@y@Og@Im@CSACGs@@oBCCDUNq@DK@EFWG?WAGAf@oE^mDZk@jBsBjAqAx@i@x@e@|@g@tBkAVIhA[VGXMhAi@VMb@Sj@c@`BkAp@aAn@gAt@oA@FDZ@FNGLKLOHQFSDS@U?k@@UBWRaA^aBRu@XcA^iAd@oAd@cAJSVg@p@iAj@y@n@y@vAwABCpEqEPSr@w@PSb@g@t@}@"
+    },
+    {
+      "id": 3,
+      "name": "Aurora Highlands",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 38.841064,
+        "maxLat": 38.867127,
+        "minLng": -77.074316,
+        "maxLng": -77.053539
+      },
+      "encodedPolyline": "yoclF|pluMuA_Ae@[ECOIECaDsBOI_FyCoCaBmBkA]UeCyAq@a@ECuAw@aAi@QG_@Q[KiAc@ECSGaAWu@OkASk@IOAiAI}AMo@EaBKs@I}@Qc@M}@[s@Yi@]QKc@Yo@g@IIIIY[IGOSIOq@aAWg@AAUe@M[Wo@Ma@Ka@CIOk@_@}A_BoHEQOaAGa@Ec@AKGa@AKRCHAFAh@GBANAPEJ?ZELAl@AH?P@j@Pj@Tf@P\\JLDH@zCr@r@LbBXhBR\\@^A`@CbAUFA`@O`@S\\UXYX[JRLNNLNFNFP@@@nACdB@vA?r@?L?P@@@D?lBGCgAI{ECgA^AzAA\\?^AxAA\\?AkAKcFAkACkAGcFAkAA{@G}CAY?IC]CSACEIACAC@KBa@@Kb@Ez@Il@Eb@A\\CxAK\\C^CzAI\\C^CxAK\\C^CrAEJ?^?^@F?v@C?cE~A??Q?_AAcAb@BhBHb@Bb@BjBDb@B`@@`BF^@hAFjADhAF^?^CD?ZEj@K`@GRC\\C|ASd@E@?`@AP?V?J@l@DH@VBLBVD`ATZHdAXXFPFTDf@L~@Rv@R|A`@d@JjA^LDJBf@JD@@?HBJDVFl@PfAZl@RF@FBTH`@HKXgGlRgCrHuCvFQ\\k@bAOZcBlDADABA@ABABAB?BABADABAB?@AD?@AB?B?BA@?BAB?D?BAB?B?BAB?@?D?B?B?B?B?D?B?B?F?B?B?B@B?D@B?B?B@B?B@B^`CBN?@BPg@PC?OF{@TGBIBJ~@b@~D@NJl@SDWJKBMFYHoAVm@LuARw@LeBTeBTi@HG?ECCEIU]Pe@P]BA?_@@UAcCYa@IQCWCWC[CMAI?]@]BUF[JSHIFWN[Vk@h@c@^MJ]VSNBNDFHBB@J?bD?t@??j@?bC?l@?h@?TAfB?h@?X?h@?J?PAJADCRELKNKHKDEBG@c@?gA?W@SBWHWLUNGDEBKFIDG@QBiA@a@@?j@?pB?P?j@?fB?TA^@N?n@@j@QMEC"
+    },
+    {
+      "id": 4,
+      "name": "Ballston & Virginia Square",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 38.872479,
+        "maxLat": 38.889532,
+        "minLng": -77.11869,
+        "maxLng": -77.099153
+      },
+      "encodedPolyline": "gdhlFlatuMaAkACCW[]c@GGQUoA{AEECEW^mClEKL{@rAuAzBi@nAABITq@|Ai@nAKLOTo@n@}@d@cBj@q@LQF?YIe@EsBCg@?k@CcCEk@Q?YBcEXaAFBf@DzB@f@Bh@@b@BzA@h@?PBv@cJdC?f@?N?LBxC@v@?F@X?HmBwA}@{@e@k@MMe@g@_AyAcBsDc@qAWkAEOEWSaAOu@Ig@Ig@]{BGi@Ga@YgBGa@Im@UuAKq@Im@]wBwAcJ[wBp@@??rCCp@A`@AbBC^Av@AvBEn@Cv@CAkBAmAAwDA_A?U?uA?_@?s@?q@?a@?W@eA?Ub@CjBCb@?n@Cf@?NClAe@h@SXMhAe@XKMa@e@aBK_@Me@m@mBOc@Me@i@mBOe@Si@Sm@Ma@CUAQAIA_@VID?FCXMh@W^WDEXSZZTVr@t@FFFHLVDJTb@DLJRJXPd@JTFPFRPb@HPFNXt@FPRd@FPl@bBPf@@BDH?Dj@WbCcAj@UXKlAg@XKH^Jh@FTH^H^`@QHCVMb@YPOFI@AFAZCBb@DfB@b@?b@BjB?b@pAEtFUpAEH`@V`BF^Hb@DTHv@BXBb@Fx@P~BDn@Dx@Db@LjBDb@H`@Fr@TVfAiBl@aATVV^T\\b@h@`@X`@NB?h@FPBlAR`@FH@LFFDFDvAdAfA|@XTXX_@`Am@|As@dBa@`A]t@KZCFMZIh@Ed@EfACpAEzASA}@GSAsAEOAgAGWCW?W@OBYHg@NmAZUYcAqAUY]c@"
+    },
+    {
+      "id": 5,
+      "name": "Barcroft & Douglas Park",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 38.846901,
+        "maxLat": 38.866455,
+        "minLng": -77.116025,
+        "maxLng": -77.088512
+      },
+      "encodedPolyline": "_belFv_puMH?^At@?t@GRCh@GXIXGl@QDAXKPGLEXM~@g@\\STObAo@@CPMFEZUHEJId@YJGROXUZURMLIj@[RMXSjAw@XQ`@YpA_APMVQHEDCNKBCF?JAJ?P@L?RAX@J@NDXJVPD@vA~@ZTTLb@VTPBDNRNTHRBFr@bCHXHRLP@@JJFFf@ZTNJHf@\\JH\\TvAdA\\Tx@j@PNzCvBx@j@ZVtAbAZVDBPJBDRLx@j@PLPLt@d@NLLHf@`@LHLJl@`@NJDBPLDBDBPNDBYn@i@pA}@tBEFg@jAu@vAuB`Es@jAsBrDsAzBYb@OVaClDSVy@jAIHILa@f@q@z@u@|@c@f@QRs@v@QRqEpECBwAvAo@x@k@x@q@hAWf@KRe@bAe@nA_@hAYbASt@_@`BS`ACVAT?j@ATERGRIPMNMJOFAGE[AGu@nAo@fAq@`AaBjAk@b@c@RWLiAh@YLWFiAZWHuBjA}@f@y@d@y@h@kApAkBrB[j@_@lDg@nEwCeBAeC?OAa@?GAE?CEICCGGKGiAe@GCYO_@O{Aq@_@Op@aCH[lA}D`AgDRq@`@kATLZNn@\\b@V~@h@NFLBL?JCEYQy@c@{Bi@_CYqAa@qBUkAw@wDWkAEUS{@E]Gk@QqBAKGi@CKG]a@{BCGGa@IYUw@[U]e@i@u@k@e@u@k@g@Oo@KYCIA?iF~@[PGt@WPG?I@K?A?IBMRmAJm@@[?WIc@CKY}@aA_DCKm@kBSeAUeAg@mCSeASaAs@uDEQKe@CIACGMBEbA}BLWLW@EZk@NUNUJOPSJKn@m@TOXSd@[v@[TGh@M~@Mp@Ct@?f@AtAAv@C~@CjBCn@AF?"
+    },
+    {
+      "id": 6,
+      "name": "Bluemont & Arlington Forest",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 38.866447,
+        "maxLat": 38.885401,
+        "minLng": -77.139401,
+        "maxLng": -77.111202
+      },
+      "encodedPolyline": "uthlFzgyuMGGYUAAMI^{ANw@@ANaAd@iDLsAH{ABo@Bo@ByA?O?wAAYAg@CcE?cBAs@?{@?]A{AA]?k@CmBCaBCyHCo@A{@GcAAWASMqACSK}@O_AYgBOm@S{@Mc@EOOe@]eAQa@[s@[q@CIKQm@qAOY]w@KUmAoC_@u@]s@EGu@kA_@k@i@o@m@u@SWWUGG}AqAoAy@{@k@UMe@[WQUMAASOcAq@UO?IAY?GAw@CyC?M?O?g@bJeCCw@?QAi@C{AAc@Ci@Ag@E{BCg@`AGbEYXCP?Dj@BbC?j@Bf@DrBHd@?XPGp@MbBk@|@e@n@o@NUJMh@oAp@}AHU@Ch@oAtA{Bz@sAJMlCmEV_@BDDDnAzAPTFF\\b@VZBB`AjA\\b@TXbApATXlA[f@OXINCVAV?VBfAFN@rADR@|@FR@D{ABqADgADe@Hi@L[BGJ[\\u@`@HHDLBhCf@b@Lv@RTFz@PnFjA@@lAVr@JjATjATND`@J^HzAX\\HDARGD?JEFAJn@Hf@z@pFLp@f@zCDl@HlALxBFnD@|DBrA@z@BnA@dA@vA?n@@NJbEB`A@TBdA?VBtA@lB?XU^GNa@|@]r@CF}A|Cc@~Ai@nBKZADArBH`AHx@QLk@Li@Jk@h@mAbDaC`GmArA_DdCWNwC~AaBz@QJgAj@wCnAa@Ny@`@gDhBw@b@aD|BoBtAYZcHfIgCxCi@hAyBzEg@hAEEEE"
+    },
+    {
+      "id": 7,
+      "name": "Buckingham & Arlington Heights",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 38.861896,
+        "maxLat": 38.877096,
+        "minLng": -77.115507,
+        "maxLng": -77.078178
+      },
+      "encodedPolyline": "ymelF~qtuMcRwIsCqA{@YKA_@EKo@G@KDE?SFE@]I{AY_@Ia@KOEkAUkAUs@KmAWAAoFkA{@QUGw@Sc@MiCg@MCIEa@I`@aAr@eBl@}A^aAYYYUgA}@wAeAGEGEMGIAa@GmASQCi@GC?a@Oa@Yc@i@U]W_@UWm@`AgAhBUWGs@Ia@Ec@MkBEc@Ey@Eo@Q_CGy@Cc@CYIw@EUIc@G_@WaBIa@^MFCrBs@d@Qh@S|B{@h@SrCiAJEj@WdAe@PKRMpAcAjCsBr@k@PQNMXSb@WRIRGJAHA\\GHCBJBLLz@DPDXDR^i@NSCSEUMs@Ms@i@iDQiAKq@e@wCACKi@_BkKSkA}@eFSkAEa@U_BE_@k@qDo@}DIi@]wBIg@_@wBA]SmAsAkIG[Ms@G_@y@cFI_@EWCSKe@Ma@K[M]g@_AMSIMUYMMAAGGKGKICC_@WKGGCEAMEICm@MOC]Ek@Ea@@YBs@F`@QlAYvCu@`@Ib@I|@YVIXG@?XC\\AL?n@Md@Y~AeAPKd@WVObAi@TODCNIBCFERKDETOl@a@VQTOdAm@NKp@c@n@e@hAaA|@w@f@c@`@a@BENMBELMh@k@LMHILMLOHIZa@D`@`@hQBt@FrB@p@@t@@d@FnB@d@@d@Bj@@bA?d@@b@DjB?b@?^@dA@T?HBTBRFRBFJT\\z@FRPd@B^@FB^D`A?R@LCVAZ@NDZZ`BJh@Hh@`@zBDZBNFd@BTT~AHf@TrA^|B^~BTrAJr@T|AFTJZ@DN^DHFL@BBHJd@DPr@tDR`ARdAf@lCTdARdAl@jBBJ`A~CX|@BJHb@?VAZKl@SlACL?H?@AJ?HQFu@VQF_AZ?hFH@XBn@Jf@Nt@j@j@d@h@t@\\d@ZTTv@HXF`@BF`@zBF\\BJFh@@JPpBFj@D\\Rz@DTVjAv@vDTjA`@pBXpAh@~Bb@zBPx@DXKBM?MCOG_Ai@c@Wo@][OUMa@jASp@aAfDmA|DIZq@`C^NzAp@^NXNFBhAd@JFFFBBDH?B@D?F@`@?N@dCe@YCC"
+    },
+    {
+      "id": 8,
+      "name": "Cherrydale & Halls Hill",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 38.880012,
+        "maxLat": 38.900324,
+        "minLng": -77.133642,
+        "maxLng": -77.098833
+      },
+      "encodedPolyline": "uuilF|_wuMESEYGo@G_AAOCq@Au@GcDAu@?U?_AAUW?M@ICKEIKEICG?CEWYFqA\\[H_@H_B^_@Hm@LYHa@Hq@P[DA?Q@_@?YNoAp@[P[PqAv@[ROHo@^QHkAl@a@TgCxAy@f@kAp@IDa@TKDUNcAl@UNNd@j@jBLd@Pd@n@rBNd@c@VQJk@Zo@`@c@Ve@VaAh@o@^g@XUL_@TURGFEBKNMVo@bAQTc@p@QPo@x@_AjAURUL[JA@SDQBc@@AyAAyD@{IMFEBMFUHE@g@FyAFs@?E@_@@SBUHQJKJMPMXA@GNI\\AHSSQU[k@Wi@KYMUCEGGQMOKQAM?OBQHQJGBUVUVS_@GKo@oAACQ_@TUf@g@\\]TUX[lAoAXYl@o@hCiCNQZ]d@c@l@m@t@w@FIb@e@PQt@u@BCLMQy@CKUcACKcAyDMe@Me@_@kAIYCKMo@Qu@_@yAOm@CMMk@CMI_@CKS_Ae@}AUeAAEQ_AMo@Ow@CUGe@AOG_@Is@Gi@E_@Ge@Gm@KgAEe@Em@CQGeACo@Ck@KqE?aB@{A?YB[HoAJoAJcADSD[Fe@Jm@Lg@DUVy@Pm@l@}Av@gBFKRg@hAgCHOBIjBgEFKHM@EBEBM@IDU@E@GLc@DUDSFUFa@BS@EBQ@EFYRoAFY?EBO@EJi@RkAJu@Hi@DWN}@@KBWBQ?IFk@@Q@G?QAIAQSwAAEG]Ig@Ok@MoAGgACcB@aA@[ZqGZgC?O?CBe@BDp@x@b@b@LJn@j@XRjAr@`@Tn@VzAh@v@Vb@N\\LND@@h@RJFf@RPJ\\Pl@`@TP`@^RRNNZ`@@@BB@@RXV^@BVd@Tf@`@bAPf@BFVz@@B?BFVBHVtABLz@vFTvAT`BdA`HV~AZvBvAbJ\\vBHl@Jp@TtAHl@F`@XfBF`@Fh@\\zBHf@Hf@Nt@R`ADVDNVjAb@pAbBrD~@xAd@f@LLd@j@|@z@lBvATNbAp@RN@@TLVPd@ZTLz@j@nAx@|ApAFFVTRVl@t@h@n@^j@t@jADF\\r@^t@lAnCJT\\v@NXl@pAJPBHZp@Zr@P`@\\dANd@DNC@IDA@EBSLEBMHi@ZOH]RwAx@_@TGBYPGDOJo@^OHOJq@b@QJYLC@SLa@Pg@N_@La@Hg@L{@Ra@Ha@HgB`@a@HG]"
+    },
+    {
+      "id": 9,
+      "name": "Clarendon & Lyon Park",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 38.870588,
+        "maxLat": 38.887432,
+        "minLng": -77.10392,
+        "maxLng": -77.083214
+      },
+      "encodedPolyline": "g}hlFfnpuMD{B@g@@g@@y@By@?e@@c@DiB@c@aABo@@mA@aA@I?ICECEGIYSL}@b@SLGD]PIDa@Te@V}@h@IFUNWR]Xe@b@A@CB?YEsEA[C_D?G?sBAaAAkCAoAAwAAkA?a@AyB?KCaACWCgA@yBUsBAa@CaA`ARrBDfOoB~ASpBWnDc@~AQd@GnBWd@G^E|AU^Er@GXC`@Aj@D\\DNBl@LHBLDD@FBJF^VBBJHJFFF@@LLTXHLLRf@~@L\\JZL`@Jd@BRDVH^x@bFF^Lr@FZrAjIRlA@\\^vBHf@\\vBHh@n@|Dj@pDD^T~AD`@RjA|@dFRjA~AjKJh@@Bd@vCJp@PhAh@hDLr@Lr@DTBROR_@h@ESEYEQM{@CMCKIB]FI@K@SFSHc@VYROLQPs@j@kCrBqAbASLQJeAd@k@VKDsChAi@R}Bz@i@Re@PsBr@GB_@LqADuFTqAD?c@CkB?c@Ac@EgBCc@[BG@A@GHQNc@XWLIBa@PI_@I_@GUKi@I_@YJmAf@YJk@TcCbAk@V?EEIACQg@m@cBGQSe@GQYu@GOIQQc@GSGQKUQe@KYKSEMUc@EKMWGIGGs@u@UW[[GIY[GGKMe@g@A?KMo@o@kCoCo@o@KKCCGIMSKSAGIS[]OS}@mAWa@S[}@oAU[IOa@q@IQNAt@GNA`@EbBK`@CPAv@GP?RCz@GRAZCrAMZCP?P?jA?XA`@A^At@Cj@?^?^A~AC^?f@AzBCf@A@g@"
+    },
+    {
+      "id": 10,
+      "name": "Country Club Hills",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 38.903065,
+        "maxLat": 38.934374,
+        "minLng": -77.145809,
+        "maxLng": -77.113423
+      },
+      "encodedPolyline": "}lolFpnzuMwAqBwAqB?AAAACAAQUu@eAQWAAEGACEEACIMCC}CkEg@u@QQcFaHSYWa@Y]cCgDeP{TKOc@m@KMGGKQEGEGYa@oAeBY_@o@}@oBmCaAsAkA_BqDaFcB_CcDqEyByCsBuCaCcDoEgGoAgBoBkCEIEGMOACGIOUs@aAOWAAEGAACCS[GIy@kAIKMOACCCCCAC]e@c@m@w@gA]e@EGCCGMECu@cAyAqBW_@cB_CmAaBMS@A@BLEHM?C@ADCDCBCDC@ADCDCBADCDCDEDABCDCBCBABA@ADCBABCDCBABCDCBABCBADCBCBABADCBCBA@ABADCBCDCBABCDCBA@ADC@AFCBABC@ADCBABCDCDCBA@ADCBCDA@CDC@ADABCDA@ABA@CBABCBADCBABA@ABCDCBA@ADC@ABADCBABCDC@ABADCBCBABCDABC@ABABABCDCDCDCBABCBADC@ABABCBA@ADCBABCBABADEDCDC@ADCBABA@CDA@ADCBCDCDCDCDA@CDABCDCDCBABC@ADCBABABCDCDCBA@ABA@ABCBADCDCBC@A@?BCDABCBABCBA@A@ABABCDABADE@A@?BCBABABCBABCBA@ABABADEBAFEBA@ADC@ABABA@ABCBABABABCDC@AVCNM\\GF`@F\\HZ\\x@HZDLJb@DJLb@DHJZLb@FNLLDBB@TDJ@zD@\\AP?t@@\\A^Ej@I\\ILAT@NBPDDB\\NPLLNNPLTFNNf@DLDZHn@Bb@?\\?Z?JAp@CVKf@WpAa@fBGTIx@ADEVCDVNDB`@VTRB@NTTK~@e@TKtAk@r@YTI~B{@v@[ZMv@]|@c@r@[`@Q`A[ZIJANAXCZ?LAb@CJ?`@INEPEVMRMv@s@FEBAd@]JENGNCHCFCF?PGZEHAB?x@CNATEPGVKNKl@]|@g@TILGVGXEb@A^@d@@\\DJ@n@B^@\\?TCNA^IRGNEDAJEp@_@|@m@LMPQNUP[~@aBl@kA`@eAv@sBBKdAyC\\aANWBGLUPU\\i@V[h@m@^]VWHIHGfAu@FATKDCJZT^d@XB@ZHT?ZHLAn@VBBB?FFD?RNTN~BpDPNLBJENOZALFFBDFB?PTBHD`@@x@@RF^Zn@l@h@d@^JJB?vApABB\\f@HJFJp@fANVFJJLV\\d@r@DDNPRR`@b@PNB?B?HHFHHLDHCTER?FEHARB|@?P?BQGMCOEIECECCCCKOSYc@i@y@eAOOIGMEMAC?K?K?IBC@}@RqA\\MBKB[JA@MFFPBRFp@JdADb@DPDHFHjClCpBxBVX?@NTNVBHT^^d@@@f@b@^^Xd@BDHLHVFVHf@?X?`@InAEr@@XBTDVFRLVLPLJNL|@r@b@\\LJjAx@PL`@\\`@Z`@Z`Ap@b@XKXY\\u@~@g@r@a@l@[h@CDABQ`@EJWf@e@jAM\\_@x@ITk@nAm@lAOXEF]d@g@l@OP[V_@VIFaCtAwAx@WPsAx@s@n@OPe@h@WZMPKNi@~@_@v@MX[~@Ol@_@hB]vBCR[pBKp@SzA_ApGUzAKl@O~@UjAEPKZGZCFIVOb@Uh@CFMVCDOXCFc@l@e@p@eAxAMNU\\W^gAtACDW^MNg@t@MPMLORSZMNYp@ELM\\Wj@Up@EPSl@CJMd@K\\k@w@"
+    },
+    {
+      "id": 11,
+      "name": "Courthouse",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 38.880873,
+        "maxLat": 38.896353,
+        "minLng": -77.095004,
+        "maxLng": -77.080273
+      },
+      "encodedPolyline": "ofjlFlqpuMIIOQCEq@cAGIUWQ[CEIMYe@Wc@GSEGK[Uy@]mA_@}ASy@Ok@s@aCCKK_@Oi@m@yBOg@Og@o@yBMi@Oi@K]a@{AOi@COACIa@AMCQCYIiACWCQE_@EQCQCKGUGQEKG@UD}ALC@[BU@_@Ba@BeAH_AFu@Fq@DuCPo@Da@BgBJa@BQDs@LE@Mk@CKMo@WkAMm@Ge@CSCYAKCe@AY?s@?e@?_@?aB?_@?q@?S?KAuB?q@l@Ez@GrAMTAREBAHGXi@b@y@JMNQJIXQVKt@[VMJEl@]t@e@`@WZ~@`ArCPh@X`Ad@pA@FPj@\\rAf@fBDNZtAHA^CHAXClAKXCp@GbBKj@En@Ev@GNAvCQt@EJCb@EJAhA@~@Ff@EZOh@_@h@a@b@r@l@hA`A|@nA|@x@Zz@TB`A@`@TrBAxBBfABVB`A?J@xB?`@@jA@vA@nA@jC@`A?rB?FB~C@ZDrE?XBC@Ad@c@\\YVSTOHG|@i@d@W`@UHE\\QFERM|@c@RMHXDFDBHBH?`AAlAAn@A`ACAb@EhBAb@?d@Cx@Ax@Af@Af@EzBAf@g@@{BBg@@_@?_BB_@@_@?k@?u@B_@@a@@Y@kA?Q?Q?[BsAL[BS@{@FSBQ?w@FQ@a@BcBJa@DO@u@FO@GIY_@"
+    },
+    {
+      "id": 12,
+      "name": "Crystal City & Pentagon City",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 38.840355,
+        "maxLat": 38.872046,
+        "minLng": -77.063708,
+        "maxLng": -77.041838
+      },
+      "encodedPolyline": "sealFlzhuMGAm@SgA[m@QWGKEICA?EAg@KKCMEkA_@e@K}Aa@w@S_ASg@MUEQGYGeAY[IaAUWEMCWCIAm@EKAW?Q?a@@A?e@D}AR]BSBa@Fk@J[DE?_@B_@?iAGkAEiAG_@AaBGa@Ac@CkBEc@Cc@CiBIc@C@bA?~@?P_B??bEw@BG?_@A_@?K?sAD_@B]ByAJ_@B]B{AH_@B]ByAJ]Bc@@m@D{@Hc@DAJC`@AJ@B@BDH@BBRB\\?H@XF|C@z@@jAFbFBjA@jAJbF@jA]?yA@_@@]?{A@_@@BfAHzEBfAmBFE?AAQAM?s@?wA?eBAoABAAQAOGOGOMMOKSYZYX]Ta@Ra@NG@cATa@B_@@]AiBScBYs@M{Cs@IAME]Kg@Qk@Uk@QFcC@c@@s@FqALkAFs@^mFTeDHmANqBPuBJmAH{APqCPaCJ}A@SF}@@S@}@@w@DwABg@D}@@IAQ?ICMCMEOGIKKGEYKCAICSEACW?iACYAKo@Ke@UgAKa@Om@Qm@YaAISo@_BO]_@y@_@o@AEo@_A_@e@SUc@a@k@g@YUk@_@SKYOc@SoCqAk@WUOECKGGEECWQCCWS_@_@MQEEU[S]Q]IQYo@O_@c@qAUk@Se@CCS]_@m@OSKOa@c@Zc@bBeCx@iA^c@JKnCxB`Ar@nErDj@d@v@l@fEdDzCnCrDjC~ChBt@`@bEdBPFVHbCv@b@F~AHbFb@pB@L@xFXr@B`@Br@GxBOxB[f@Gf@GhBUjAOf@G~@M|BGh@Dv@DzAJfBThCh@p@LbEbCh@P^JpElCLL|@`@lCx@bB^vD^^?VC|BMrIeAxHuAfBe@nCq@bAWj@SLEBA?JALMlAAH?@ABAB?BAB?BAB?@AB?@ADABABABADAB?BABABA@AB?BABAB?BABAB?BAB?@?BAB?B?BAF?B?D?BA@?B?B?B?B@B?F?B?D@B?B?B@B?B@B?B@@?B@B@D@D@B@B@B@@?B@B@@@B@BBB\\j@^j@@@@BDHjAjBBB@B@@@B@B@B@@@B@B?@BBFPDN?@@B?@@@?B@@?@@@?@?B@B?B@B@B?B@F?B?B@B?B@D?B?B?B@D?D?B?D?B?D?B?B?D?B?B?D?D?@?D?HAB?B?DAH?DAFAD?BAFAB?B?@ABAB?BAB?BABk@~BgAnECLa@IUIGC"
+    },
+    {
+      "id": 13,
+      "name": "Donaldson Run & Woodmont",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 38.89587,
+        "maxLat": 38.929555613673806,
+        "minLng": -77.129979,
+        "maxLng": -77.070469
+      },
+      "encodedPolyline": "ibmlF`enuM?A?E?E?C?G?G?MAC?A?G?G?I?E?E?E?E?G?C?E?I?E?E?A?EAC?E?E?E?C?G?C?G?E?A?A?E?GAE?G?E?C?E?G?E?C?E?E?E?C?E?C?E?C?E?E?E?E?E?E?C?E?C?MAM?G?G?I@G?I?ABc@?C?C?K?G?EAGAG?G?GAGAG?EAIAGAEAEAEAE?G?E?E?C?E?E?CACAECECE@E@IBAD?DC@G@C@E@E@G@E?G?G?G?GAE?GAG?GAG?G?G?GAE?CAE?CACAE?E?E?CBM@CBC@C@E@E@E@E@E?G@E?G?G@G?EAE?EAE?CFKBABC@E?E@G?G?G?I@I@G?G@G@G?G@G@EBGBG@CDMBC@E@E@G@E?G?E?E@E?E@EBC@E@G@E@E?E@E@E@EBO@E@C?C???A?E??@O?A@G@C@C@E@C@E@C@C@E@EF[@E@E@E@E@G@E@E?E@G??BSFWJm@?E@G?G@E?G@E?E@G@E@E?E@G@G@E@E@E?G@E@E?E@CBQ@C@C@E@C?E@C?EBI@G@E@E?C@E@E?E@E@E@G@E@E?E@E?C?E??JuB?G?C?C?E?C?C?A?AAoBAk@Iq@?EAE?E?E?E?G?M?M?E?C?E?YAE?A?EAG?GACAE?AAK?EAEBONUJDB@`@LJDD@RHD@HBn@TXC^@VCnAI@@jB@R?t@BD?R?H?\\@H?AZAnAAXCj@G~BCj@Ah@K~BCj@GfBCbA?b@?Z?zA@`@@f@H`BH|@H|@D^D`@Lx@Jl@Jb@H\\Pr@l@rBL\\N^t@lBd@jAVj@FPVp@Rf@Pf@Nf@F^@DJl@BRD^BZ@R?p@@tB?J?R?p@?^?`B?^?d@?r@@XBd@@JBXBRFd@Ll@VjALn@BJLj@g@c@e@yBMg@Qw@Mk@o@yBEOMe@CIGYCGI\\KVADgAxCCFUj@[~@Uv@KZWz@Ml@ABQ~@K~@Gb@GhAGtA?t@?j@@h@FhA@VNbDFjA@BBn@VzEBXFjA@R?BB\\JvA@ZB\\@JJ~ABXDf@BP@F@RDV@NNpA@J\\lCLt@PdABHDXPn@DN\\lA@DTp@P`@f@bAZh@JPR\\FHTZCd@?B?N[fC[pGAZA`ABbBFfALnANj@Hf@F\\@DRvA@P@H?PAFAPGj@?HCPCVAJO|@EVIh@Kt@SjAKh@ADCN?DGXSnAGXADCPADCRG`@GTERETMb@AFADETAHCLCDADILGJkBfECHINiAfCSf@GJw@fBm@|AQl@Wx@ETMf@Kl@Gd@EZERKbAKnAInACZ?XAzA?`BJpEBj@Bn@FdABPDl@Dd@JfAFl@Fd@D^Fh@Hr@F^@NFd@BTNv@Ln@P~@@DTdAd@|AR~@BJH^BLLj@BLNl@^xAPt@Ln@BJHX^jALd@Ld@bAxDBJTbABJPx@MLCBu@t@QPc@d@GHu@v@m@l@e@b@[\\OPiChCm@n@YXmAnAYZUT]\\g@f@UT[kA]oAq@oCYiAXUfA{@VSOs@IYm@eCIW?CAI?M?E@OAMGUs@uCEKSu@KNc@l@KLMPg@p@MPo@x@k@t@aBrBo@v@c@YaAq@a@[a@[a@]QMkAy@MKc@]}@s@OMMKMQMWGSEWCUAYDs@HoA?a@?YIg@GWIWIMCEYe@_@_@g@c@AA_@e@U_@CIOWOU?AWYqByBkCmCGIEIEQEc@KeAGq@CSGQLG@AZKJCLCpA]|@SBAHCJ?J?B?L@LDHFNNx@dAb@h@RXJNBBBBBDHDNDLBPF?C?QC}@@SDI?GDSBUEIIMGIIIC?C?QOa@c@SSOQEEe@s@W]KMGKOWq@gAGKIK]g@CCwAqAC?KKe@_@m@i@[o@G_@ASAy@Ea@CIQUC?EGGCMG[@ONKDMCQO_CqDUOSOE?GGC?CCo@WM@[IU?[ICAe@YU_@K[EBUJG@gAt@IFIHWV_@\\i@l@WZ]h@QTMTCFOV]`AeAxCCJw@rBa@dAm@jA_A`BQZOTQPML}@l@q@^KDE@ODSF_@HO@UB]?_@Ao@CKA]Ee@A_@Ac@@YDWFMFUH}@f@m@\\OJWJQFUDO@y@BC?I@[DQFG?GBIBOBOFKDe@\\C@GDw@r@SLWLQDODa@HK?c@BM@[?YBO@K@[HaAZa@Ps@Z}@b@w@\\[Lw@Z_Cz@UHs@XuAj@UJ_Ad@UJOUCAUSa@WECWOBEDW@EHy@FU`@gBVqAJg@BW@q@?K?[?]Cc@Io@E[EMOg@GOMUOQMOQM]OECQEOCUAM@]Hk@H_@D]@u@AQ?]@{DAKAUECAECMMGOMc@K[EIMc@EKKc@EMI[]y@I[G]Ga@RERHVA^Qn@EFOVO`@ATSAK@A?AND^Q?GLICE@A??NE?I^[FST@AI@??ALOAC??@CACn@c@Je@?EA???BEC?C@@CD@PSDB?G@??CBBNAFG?E??@GPKDOx@_@FMACBACC?AHC@???n@WBG@A@A?CVADE?C?A?C@A@?BABC@AFEFU??V??C@A?CACJGBA??DC?A@?AC@GJ?`@Y??B?@CJ?DG@?@C@C?G?C@CBC@A@CHIAADGPMBA??FI@?BC?EEA@?DC?A@??CF?@A@?BC@C@E?A@C@?@?@A@??HB??@B???@?d@[BM??d@c@?C?E?GAC?A??^U@OD@AOBCB??ABCD?B??AF?@M@?AC@I@?JBXw@FABW`@O@KPCECROHa@FGAGTGVe@b@WLYAE\\S@MRY?MHAHQ\\KHYJGTe@DSEEP@Rc@XOFSJEG[H@?ST??IVUGOFBBIH@LMH?NO?KHABMR?PKX]Pi@PIAKPAv@e@Xk@D@PQ@Ob@U?IKQBGB?@@@BB@BADHNEb@_@RGCMJ?LSLANYNC@KH@JMRBf@S^Y@KH?DM\\GHKAGz@C@INB@IHEh@CDM\\SAKJE????JEAO?????GBCT?FMNAdBsABC@ABA@CDEBA@CBC@A^]@ABA@CBA@CBA@CDE??FABADABABA@CBABA??`A[t@GNIBABCBA??NKvAg@d@Cx@SrCA\\GvBqAP[Lg@NAVW?A??BE?C@E?C@I??DEBABABCBCDCBCBCDEBABCBC@C?C@ABEDADC@ABC?A@?FM@ABC@CBCBCBE@E@E@CB?DC@C@CBEBCBEBC@C@CBC@E?CCEAA@CBA@CNM??@A@C@G@CBG?C@EBC?ED?@C??BE@CBC@E@CBC@E@C@GDCBE@E@EBC??BC??@C|@cATe@VIx@mA\\s@l@u@NIBECGFIdBcBh@[|@kAf@c@X{@p@u@P_@xAaB^oA\\i@Je@Zq@Nq@Zy@XQ@[LKXk@j@qA@CBC@C@C@CBC@C@C@EBC@C@ABC@EDEBEBC@CBEFI@A???A@A@ADGBE@C@AJ?AS@C@CBE?ADGx@uCXi@j@{Br@}@@a@AA`@q@ZeAFKLc@DOPUAIpAuCR{@b@u@Fk@NK^gAPcAK_@RDHKDiAI[BOCIFCAMJDNODYFIAMDIF{@JY\\wBCYD[R_@EWKIHE?{@JY@]GIPaAJ_ALo@D_@JmADC?c@CA?A?C"
+    },
+    {
+      "id": 14,
+      "name": "Glencarlyn & Dominion Hills",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 38.858109,
+        "maxLat": 38.882205,
+        "minLng": -77.147136,
+        "maxLng": -77.113058
+      },
+      "encodedPolyline": "ibflFzevuMAmBCuA?WCeAAUCaAKcEAO?o@AwAAeACoAA{@CsAA}DGoDMyBImAEm@g@{CMq@{@qFIg@^DJ@z@XrCpAbRvIBBd@XvCdBF@V@F?GVADEJOp@ETBBAnBFr@@BBRHl@Nf@j@x@LJp@?PBNLRVAFFRL|BBxA?V?H@tBBv@BRFx@HTXd@d@RF?`@@\\JF?f@h@Nb@HXNVTJRRFRBZHj@AJBTCBC~@OZU?C?G@?Tj@n@Vl@AJBL@P@|@?ZAh@Bp@FVPTPZPb@Rd@BLRf@FPd@r@NPn@j@R^D?FF]f@cGrIoEhGy@jA[`@SZOPe@l@aAtAkLhPsBtCgCnDoCxDABm@z@UXe@p@EDW^yLxPWZqBrC}@nAaDnEIJGFILc@l@oBlCeCjDo@|@sC|Dq@~@u@bA}D@YCWGWKWMIG_A}@[WoAo@a@WuAw@QIa@U]OIEg@Q_@IOAEAM@OBe@NWBM?Y@[?q@CW@W@YFKDg@RC@a@Ra@VQJQHQFS@C?M@GAC?WGUI[QWI[KOCU?Q?OBIBi@J_@Dw@He@H]FC?E@A?A?G@A@P{@XkA`@gBR{@bAiEDQp@uClA}EzA{GNk@v@mDLH@@XTFFDDDDf@iAxB{Eh@iAfCyCbHgIX[nBuA`D}Bv@c@fDiBx@a@`@OvCoAfAk@PK`B{@vC_BVO~CeClAsA`CaGlAcDj@i@h@Kj@MPMIy@IaA@sB@EJ[h@oBb@_B|A}CBG\\s@`@}@FOT_@?Y"
+    },
+    {
+      "id": 15,
+      "name": "Green Valley",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 38.842926,
+        "maxLat": 38.859663,
+        "minLng": -77.09523,
+        "maxLng": -77.064722
+      },
+      "encodedPolyline": "coclFbpluM?o@AO@_@?U?gB?k@?Q?qB?k@`@AhAAPCFAHEJGDCFETOVMVIRCVAfA?b@?FADCJEJIJODMBS@E@K?Q?K?i@?Y?i@@gB?U?i@?m@?cC?k@u@?cD?K?CAICEGCORO\\WLKb@_@j@i@ZWVOHGRIZKTG\\C\\AH?L@ZBVBVBPB`@HbCXT@^A@?\\Cd@Q\\QHTBDDBF?h@IdBUdBUv@MtASl@MnAWXILGJCVKREKm@AOc@_EK_AHCFCz@UNGB?f@QBN@B@B@B@B@@@BBB@B@D@@@@@B@B@B@@@B@D@BBB@D@B@@?@@B@@@B?@@B@@@B@B?B@B@B@@@D@B@D@B@B@B?B@@@B@B?B@BBF?B@D@B@D@B?B@@BH@B?B@B?B@@?B@B@B?B@B?B@D@B?B@@?B@B?B@B?B@FBL@B?B@B?B?@@B?B@B?B@B?B@B?B?B@B?B@B?B@D?B?B@D?B@B?B?B@D?B@D?B?D?B@F@H?B?B?B@H?H@B?B?B?D?B@D?D?D?B?D?B@B?B?J?D?@?B?B?B?F?D?B?@?B?B?B?D?B?F?B?D?D?B?B?H?FAH?B?B?B?JI|BG`BKzC?H?B?B?@?D?BAF?B?L?D?B?B?B?F?B?F?B?F?B?B?B?H?@?L?@?H?B@J?D?@?B?B?B?F?B@L?B?F?B@J?D?F@B?L@BB`@B`@NpCPnCLhB@X@J@JDjADhABvBCvB?F?B?B?D?D?BAB?D?@ARATE\\G^G`@I`@CNCT?BAB?BAB?B?@?BAF?B?D?B?B?@?B?B?B?B?B?B?B?B?B?B@F?B?B@F?D@D?B@B@F?B@B@D?B?@@B@D@B@D@D@B@B@B?B@B@B@B@@@B@@?BBB?@BB?BB@@D@@BB@B@BB@@B@@BBBB@B@@B@BB@@DFDB@@DBDBB@BBB@B@B@B@\\N[fDOvAAPEZe@bFE\\CZEb@E\\ARiAjLOhCCZAJB?EF?@SvAETAJu@hHCXSpBGf@Kv@ObAIf@[bBs@vDe@jBAF_@bBo@`CENWx@a@nA[z@aAlCIT}@zBECQOECECQMECOKm@a@MKMIg@a@MIOMu@e@QMQMy@k@SMCEQKEC[WuAcA[Wy@k@{CwBQOy@k@]UwAeA]UKIg@]KIUOg@[GGKKAAMQISIYs@cCCGISOUOSCEUQc@WUM[UwA_AEAWQYKOEKAYAS@M?QAK?K@G?]?M?[iCE][yBg@eDi@yDE[]cCGa@PCPEp@MJAj@Ib@GNEh@KFANCQmAE[]}BOgAQkAWwAAAMu@G[K[IWUc@QUk@u@Y_@MQGKCMJ{E?OGOKUMQMIQEU?QBSJOHSOGCMKKKGQCe@?MAMIWKSMQIIa@]o@o@IKKSKU_@wAKWO][c@Yi@KUEQEYKgAC_ACa@E{@EaACWIaD?k@CYC]AIMs@OcA?A?GEWEc@EiAKyAAM?I?W@WBUBOBSFU@MZJ^PPF`Ah@tAv@DBp@`@dCxA\\TlBjAnC`B~ExCNH`DrBDBNHDBd@ZtA~@DBPLAk@"
+    },
+    {
+      "id": 16,
+      "name": "Lyon Village",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 38.883442,
+        "maxLat": 38.898304,
+        "minLng": -77.108317,
+        "maxLng": -77.083907
+      },
+      "encodedPolyline": "_zklFp}nuMr@MPE`@CfBK`@Cn@EtCQp@Et@G~@GdAI`@C^CTAZCBA|AMTEFADJFPFTBJBPDPD^BPBVHhABXBP@LH`@@BBNNh@`@zAJ\\Nh@Lh@n@xBNf@Nf@l@xBNh@J^BJr@`CNj@Rx@^|A\\lATx@JZDFFRVb@Xd@HLBDPZTVFHp@bABDNPHHX^FHHP`@p@HNTZ|@nARZV`@|@lANRZ\\HR@FJRLRFHBBJJn@n@jCnCn@n@JL@?d@f@JLFFXZFHYRED_@Vi@VYLGBE?WH@^@H@PBTL`@Rl@Rh@Nd@h@lBLd@Nb@l@lBLd@J^d@`BL`@YJiAd@YLi@RmAd@OBg@?o@Bc@?kBBc@B?TAdA?V?`@?p@?r@?^?tA?T@~@@vD@lA@jBw@Bo@BwBDw@@_@@cBBa@@q@@sCB??q@AW_BeAaHUaBUwA{@wFCMWuACIGW?CACW{@CGQg@a@cAUg@We@ACW_@SYAACCAA[a@OOSSa@_@UQm@a@]QQKg@SKGi@SAAOE]Mc@Ow@W{Ai@o@Wa@UkAs@YSo@k@MKc@c@q@y@CEU[GIS]KQ[i@g@cAQa@Uq@AE]mAEOQo@EYCIQeAMu@]mCAKOqAAOEWASAGCQEg@CYK_BAKC]A[KwAC]?CASGkACYW{ECo@ACGkAOcDAWGiAAi@?k@?u@FuAFiAFc@J_AP_A@CLm@V{@J[Tw@Z_ATk@BGfAyC@EJWH]BFFXBHLd@DNn@xBLj@Pv@Lf@d@xBf@b@DA"
+    },
+    {
+      "id": 17,
+      "name": "Penrose & Columbia Heights",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 38.855112,
+        "maxLat": 38.870192,
+        "minLng": -77.094554,
+        "maxLng": -77.06292
+      },
+      "encodedPolyline": "wudlFzgluMBX?j@H`DBVD`ADz@B`@B~@JfADXDPJTXh@Zb@N\\JV^vAJTJRHJn@n@`@\\HHLPJRHV@L?LBd@FPJJLJFBRNNIRKPCT?PDLHLPJTFN?NKzEBLFJLPX^j@t@PTTb@HVJZFZLt@@@VvAPjANfA\\|BDZPlAOBG@i@JODc@Fk@HK@q@LQDQBF`@\\bCDZh@xDf@dDZxBD\\ZhCL?\\?CBOJEBIDWPQLqA~@a@XYPkAv@YRSLk@ZMHSL[TYTSNKFe@XKHID[TGDQLABcAn@UN]R_Af@YLMDQFYJE@m@PYFYHi@FSBu@Fu@?_@@I?G?o@@kBB_ABw@BuA@g@@u@?q@B_ALi@LUFw@Ze@ZYRUNo@l@KJQRKNOTOT[j@ADMVMVcA|BCDEIO_@AEK[GUU}AKs@UsA_@_C_@}BUsAIg@U_BCUGe@COE[a@{BIi@Ki@[aBE[AO@[BWAM?SEaAC_@AGC_@Qe@GS]{@KUCGGSCSCU?IAUAeA?_@?c@EkBAc@?e@AcACk@Ae@Ae@GoBAe@Au@Aq@GsBCu@d@Cp@G@?bBWPAd@GbBUbAMNAc@aEvDg@w@aGyDb@wAwK?q@FI\\m@DIHO^o@HMm@cHKaC]aCoCt@EUKo@e@NAYIkACW?IC[AIE_@KkAEUE_@?U?OGs@CUC]?CUwAE]cBuJcA_G_@kAUoACaBNU@CLSrBgDXc@JOz@cA`@]n@_@fAa@JCTGFATG@?DAREb@KTEBANCFAHCNAFA@JF`@@JDb@F`@N`ADP~AnH^|ANj@BHJ`@L`@Vn@LZTd@@@Vf@p@`AHNNRHFXZHHHHn@f@b@XPJh@\\r@X|@Zb@L|@Pr@H`BJn@D|ALhAHN@j@HjARt@N`AVRFDBhAb@ALGTCRCNCTAV?V?H@LJxADhADb@DV?F?@NbALr@@HB\\"
+    },
+    {
+      "id": 18,
+      "name": "Reagan National Airport",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 38.83926,
+        "maxLat": 38.87177090566276,
+        "minLng": -77.05052,
+        "maxLng": -77.03214356144068
+      },
+      "encodedPolyline": "qpblFv{guMcB_@mCy@}@a@MMqEmC_@Ki@QcEcCq@MiCi@gBU{AKw@Ei@E}BF_ALg@FkANiBTg@Fg@FyBZyBNs@Fa@Cs@CyFYMAqBAcFc@_BIc@GcCw@WIQGcEeBu@a@_DiBsDkC{CoCgEeDw@m@k@e@oEsDaAs@oCyBCAQQuAiAaA_AFKBABCBEBCDCBCBEBEDEBEBCDCBEDCBCDADCBCDEBEBCBCDCBCBABABCDABC??DCBA????@ABC@CBEBCBCDCDCDC@ARK@?BCDABCDCBCBCBCBCDCDABCDADABADC@AXMBABA`Am@??BABADCBCHCB?BCBADCBAFEbAa@BABADA@AhAe@JGBAFEFCDCDCDEDCDAFAD?BCDC@Al@Q@?DAFADCDATI@???DCBAb@U??DABAPIBABAD?BAD?BADABADCBADA\\I@?FADADCDAv@SB?FADCDADAHAFA??~@I@?F?@A`@C@?D?D?DABA`BOB?d@?D?@?`@?B?lA\\^R`@n@Fl@AVHVFp@FrCVvA?@@F??DTJpB???@?DAJA@A@I??z@HD?F???F??@\\?@?B@RM~@???FAFAFAHNr@CTm@O|@^HJFG??JHBBBB??BB@?DD?A@?JSEKC?CACAGIAAAC?E?G@G?G@GJc@???ABG?CBEBE@G@G@G@G@GBE@IBG@CBEBEDEBEBC@C@A@CBCBEBCRW??BCBC@C??FU@?BEBCBCBEBE@AJM?ABA@GDE@C@E@C@CBE@E@C@C@C@C@C@CBG@CBG@G@E?E?EACAEAEAECECECCCEAEEECEACCCCECCEEECEC??????EAEAC?C?E?C?C?EAC?C?C?C?E?E?C?C?G?E?EACAACAEAGAEAGCG?CAGAG?E?E?EAC?G?E?C?EAG?E?C?E?E?E?IAI?E?E?I?C?I?EAE?G?EAE?E@E?CAG?E?EAG?GAG?E@A?E?E@E@E@C@ABC@C@C@C?ABCBC@?TCB?D?D?D?DADAD?DAD?DAD?F?DADAD?DArAK??BAPANC@?BAB?DADAFADAB?BAB?DC@?FA??BABA@E@AHB????@?j@M@?B?BA@A@???@ABADEBCBEBC@E@E@E?E?E?G?G?G?GAG?G?G?I@G?EDU@E@ADA@?FLD?@AB?BADADCDEDC@A????BCBEDE@ABEDEBEBGBCDEBGBEBEDE@CDEBEBEBEBCDEBGBCBEDCBEDEBCBC@ABC@ADEDEBEBCBEBC@A@CBC@ABGBEDEBEBG@EDGBEBCBC@AFE@ABABADEBCBABADEDC@ABCDC@ABC@CDCD?B?DAD?B?FADABAB?BADA@?BAdAa@????NI@???hAc@??@A??@?@A@ALG@ABA@A@?@ADCBABA@ABA??@Af@e@??DCDE@AH???BAB?BAB?@?DAB?BAB?BA@?LC@???BABABABABA@?BA@?FC~@c@??BABADABABABCBABADABABABCBABABABCRK??DABAB?BCBADABABABCDABABABABABABABADABABCBABCBABABABABCBABCDABABCBABABCDABABABABABADA@ABCBABABABABABABABA@ADCDCPGDABC@?bACVE@AD?BADAB?BABAB?BABAn@K@?DABAV@@???F?hEg@FA??FADADADADADADADAF?DADADADADABADABCBAHA@AB???\\DpBQ@?D?B?R?D?D@F?D@D?D?D?D?D?D?D?F?D?D?B?D?D?BAD?D?D?F?DA@?B?fAIBAb@J@A?@?AB?b@@??B?@@B@B@D?D@D???LBN?@?B?B?B@B?B?B?D?B?D?D?B?D?B?D?L@D?F?D?D?F?D@D?D?D?B?D?B?B?R@R?L?B@B?B?B?B?B?D?B?BAB?B?B?B?@?P?@?j@Lb@@??@?F?@?B@B?D?B?D?BBB?D@BAD@DBB?B?B@B?B@B?B?D@B?D@B?D?D@B?D@B@D?B@D?B?D@D?@?@?PBB@B@D@D?B@D@B?D@D@B?D@B?B@B?B@D@B?B?~@P??B?B@B@B?B?D@DH`@AB???NB??B@B?t@J@?B@D@B?D@D?B@B?D?@@D?@@D?B@D?B@D@B?D@B?@?VD@?B@D@B?B?B???D@HJBPJKRBFBB@B@BBD@B@B@B@D?B@B@B@D@B@B@B@D@B?B@@?HB@@D@B@B@B@BBB@D@B@B@B?B@B?@@HD@@BBB@??JFlAd@B@@@B?\\NL@D?D@F@B?BAB?D?B@B?B?B@B?D?@Ad@BB?D@B?D?B?D?B?D@B?B?D@B?D@B?B@D?BAB?D?@?PHDNbADHH@@@BBB@?@@@?B?DAB?DCJGDC@?JJAP?@?@?HDHBF@B@@@@@???B@B@F?RAH?HA\\@@?H?F?D?D?^RPfAf@`B?f@f@dBCpALFR\\DvBDDDt@?@?B@H?F@P@F@XCPFrA?F?B?L?z@GzABhBAJETAd@?@A?EJ?BUn@?HA@ABCNABIFGV@B?B@@HRDlBk@fFITk@^]NSAk@VOABBA?ADBB@BBD@BBBBBBBBBB@BBBBBB@BBBBD@BBD@BBD@D@D@@E\\?B??@D?DBD@D@F?B?XG|@MTiA`A{@zACAa@`BE@BDAFA@?@UzAEfA?N?D?F?F?F@H?D?F?D?F?F?F?F?H?D?F?@?@@@?@?B@D?D@B?F?F@D?F?F?F@@?@C@BXBP?RAb@?`@?H?D?B?@?D?@?D?B?BABC@MDk@RcAVoCp@gBd@yHtAsIdA}BLWB_@?wD_@"
+    },
+    {
+      "id": 19,
+      "name": "Rosslyn",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 38.886479,
+        "maxLat": 38.898492,
+        "minLng": -77.083988,
+        "maxLng": -77.06769
+      },
+      "encodedPolyline": "qaklFv_luMJAB?H?T?F?V?`A?T?P?p@?P?PAt@?N?jBCh@?|@Ar@?p@@RDVJx@\\b@LVBV?NCIp@BbCNfPDvD@L@J?V?D?L@n@@NBt@DjA@n@B`@FhB?TCJJzAd@rGJ|Ad@zB^tBv@zCi@`@i@^[Ng@D_AGiAAK@c@DKBu@DwCPO@w@Fo@Dk@DcBJq@FYBmAJYBI@_@BI@[uAEOg@gB]sAQk@AGe@qAYaAQi@aAsC[_Aa@Vu@d@m@\\KDWLu@ZWJYPKHOPKLc@x@Yh@IFC@SDU@sAL{@Fm@DASC[E_@CSKm@AEG_@Og@Qg@Sg@Wq@GQWk@e@kAu@mBO_@M]m@sBQs@I]Kc@Km@My@Ea@E_@I}@I}@IaBAg@Aa@?{A?[?c@BcAFgBBk@J_C@i@Bk@F_CBk@@Y@oA@[Ho@Ls@TwAHa@Pi@Rg@NYNUV[@Cf@k@V_@XQ^ODCXKh@MXGx@Kb@ENAp@Cx@EF?tBQbAMBA|@QP?v@CR?R?^DNB|Bf@TB@?\\Dv@PD?T?LAV?T?P?D?bAGTAf@CpAGIXCFO\\INCDILOV[f@k@bAUb@IRWj@GRKXO`@IRQn@ADOn@Kd@OjACXE\\B?"
+    },
+    {
+      "id": 20,
+      "name": "Shirlington & Fairlington",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 38.827357,
+        "maxLat": 38.846901,
+        "minLng": -77.107033,
+        "maxLng": -77.084621
+      },
+      "encodedPolyline": "_oalFrxnuMD?TKJGPGTEPBVEpAOnBURCb@GpAOb@EZETCr@Ij@Gb@G^EHCRIFAfBa@TE@IX@P@XBnALT?|@DlAF|@DxAH`B\\b@Lr@Tj@Tt@Lb@FlBAf@AHAnA?bBCrAA~AEX?bAAd@Ax@AT@l@DF?r@L^H`@Ph@P@@TJXL`@N\\NTHNHNFLFl@XFBfAr@l@d@`@f@HJl@|@Xd@`@|@QX{ItMABkKbNA@eGpI{AtBo@|@y@lAoBbDu@rAi@|@OVILWh@Q`@KRKRmC`H{BlFCHiBoA@C?K?G?GAECGCE?AEEGCC?E?C?C?C?E@GDCB?BCDABAJ?JBPDJk@~@W`@EF[j@W^[h@Wd@GJ_A|AGHGDEDOJMHa@XUJWJa@JUD]?ENADELMZIRWl@KVa@hAABCHAB]dAEH]PmAbBpCzDs@n@IWACe@`@_A`A{AzAA@A?E?AAA?AAe@aAEMIBUHSFKw@Gu@Eo@?_AGo@Gm@Ss@K[Ua@S]Y_@We@Us@Oq@S_AQy@UaAWkAOy@_@_BESSi@_@k@i@w@a@u@g@y@[s@Oe@G[U_Aa@eBk@_CUkA_@yAm@cBMWe@}@m@aAK]OSEEUUs@k@YU|@{BHU`AmCZ{@`@oAVy@DOn@aC^cB@Gd@kBr@wDZcBHg@NcAJw@Fg@RqBBYt@iH@KDURwA?ADGB@B?N?@?J@b@@JAl@C`@@DAZ?N?"
+    },
+    {
+      "id": 21,
+      "name": "Westover & East Falls Church",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 38.873606,
+        "maxLat": 38.896326,
+        "minLng": -77.165947,
+        "maxLng": -77.124477
+      },
+      "encodedPolyline": "}jjlFzm~uMCCEAIEi@[QKIECCA?MEECo@We@Q}@_@a@OMiAAe@@GAC?IA_@?K?OAq@AO?]AYA}@A[_A{AeEuGQW_@m@OUNIf@]LI`@YNKtA_A^Yp@c@nCgBb@YJIQi@?Cu@yBSi@AIK_@CIIUUu@EKIUIWCEO_@KSWa@?CO[[q@O[GMeAaCs@wAi@mA[m@iAgCCGIQK_@Qu@GQCOYiBEYMu@u@{EAAG]COO}@EQw@iFKi@a@yBKg@Kw@Ou@Q}@Mg@o@oCS{@Kg@c@qBKe@GUUaAGUCOIi@CMIe@_@qBKc@G_@U{AG]AIEW?GQ_AAG]_CO{@I_@G[OaAq@aEQaAIo@MiAIaAEo@IkCA_B?y@AwA?gC@}Gb@APCRE@AZKTMTS~@kAn@y@PQb@q@PUn@cALWJODCFGTS^UTMf@Yn@_@`Ai@d@Wb@Wn@a@j@[PKb@WOe@o@sBQe@Me@k@kBOe@TObAm@TOJE`@UHEjAq@x@g@fCyA`@UjAm@PIn@_@NIZSpAw@ZQZQnAq@XO^?PA@?ZEp@Q`@IXIl@M^I~A_@^IZIpA]XGDV?BBFDHHJJDHBLAV?@T?~@?T@t@FbD@t@Bp@@NF~@Fn@DXDRF\\`@IfBa@`@I`@Iz@Sf@M`@I^Mf@O`@QRMBAXMPKp@c@NKNIn@_@NKFEXQFC^UvAy@\\SNIh@[LIDCRMDC@AHEBALb@Rz@Nl@XfBN~@J|@BRLpA@R@VFbA@z@Bn@BxHB`BBlB?j@@\\@zA?\\?z@@r@?bBBbE@f@@X?vA?NCxACn@Cn@IzAMrAe@hDO`AA@Ov@_@zAw@lDOj@{AzGmA|Eq@tCEPcAhESz@a@fBYjAQz@@AFA@?@?DAB?\\Gd@Iv@I^Eh@KHCNCP?T?NBZJVHZPTHVFB?F@LAB?RAPGPIPK`@W`@SBAf@SJEXGVAVAp@BZ?XAL?VCd@ONCLAD@N@^Hf@PHD\\N`@TPHtAv@`@VnAn@ZV~@|@HFVLVJVFXB|DAkDdEaAvAaBnCkArAgB|BgApBo@lAmDvEiA|AwCxDKLQTcCjDKN]d@UZMNORmBlCy@jAOROTQTGFi@v@IJQTY`@W^SXEBWb@CBWZCFSV}@nAw@fA[`@ABMP[b@ILq@~@CBiA~Ae@j@_AtASZEDi@t@eB`CiA|AKNEFy@jAe@n@SVGJORCBg@r@KNwAnB}@nAON}BfDOPAEAC"
+    },
+    {
+      "id": 22,
+      "name": "Williamsburg",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 38.888287,
+        "maxLat": 38.914006,
+        "minLng": -77.172276,
+        "maxLng": -77.124911
+      },
+      "encodedPolyline": "ijklF`u_vMk@w@y@iAuDeFCGOQEGCE[a@gBeCMQmAaBU]mAaBi@s@iFiH_AsA[c@qEkGa@i@W_@uBuCaAsAqCwDgDyE_EmFsG}IB?Y]ACg@o@AA]i@W_@GGYa@OSCE_AoAOUSYq@}@KOKMyB}Cy@iACC{AuBi@u@g@q@QU}AyBe@o@}@oAKMGIu@eAU]cB_Ca@g@U]IKk@y@MQ[c@EEgA{AGICEGIKMw@iAGGU[GKEEKEGGMSEMMSACOSi@u@g@s@s@aA{AsByB{CJ]Le@BKRm@DQTq@Vk@L]DMXq@LOR[NSLMLQf@u@LOV_@BEfAuAV_@T]LOdAyAd@q@b@m@BGNYBELWBGTi@Nc@HWBGF[J[DQTkAN_AJm@T{A~@qGR{AJq@ZqBBS\\wB^iBNm@Z_ALY^w@h@_AJOLQV[d@i@NQr@o@rAy@VQvAy@`CuAHG^WZWNQf@m@\\e@DGNYl@mAj@oAHU^y@L]d@kAVg@DKPa@@CBEZi@`@m@f@s@t@_AX]JYn@w@`BsBj@u@n@y@LQf@q@LQJMb@m@JORt@DJr@tCFT@LAN?D?L@H?BHVl@dCHXNr@WRgAz@YTXhAp@nC\\nAZjAP^@Bn@nAFJR^TWTWFCPKPINCL?P@NJPLFFBDLTJXVh@Zj@PTRR@IH]FO@ALYLQJKPKTIRC^ADAr@?xAGf@GDATILGDCLGAzI@xD@xAA|G?fC@vA?x@@~AHjCDn@H`ALhAHn@P`Ap@`EN`AFZH^Nz@\\~B@FP~@?FDV@HF\\TzAF^Jb@^pBHd@BLHh@BNFTT`AFTJd@b@pBJf@Rz@n@nCLf@P|@Nt@Jv@Jf@`@xBJh@v@hFDPN|@BNF\\@@t@zELt@DXXhBBNFPPt@J^HPBFhAfCZl@h@lAr@vAdA`CFLNZZp@NZ?BV`@JRN^BDHVHTDJTt@HTBHJ^@HRh@t@xB?BPh@KHc@XoCfBq@b@_@XuA~@OJa@XMHg@\\OHNT^l@PVdEtG~@zA@Z@|@@X?\\@N@p@?N?J@^?H@BAF@d@LhA`@N|@^d@Pn@VDBLD@?BBHDPJh@ZHDD@BB@B@DOPST[`@y@rA]d@KLg@p@y@jAKLo@~@MNq@~@W^_@d@a@n@QRQXQRa@j@]d@_@h@]f@u@bAk@v@ORUZW^e@l@Yb@]d@KLOT]b@GHMPQU"
+    }
+  ],
+  "source": {
+    "method": "geojson",
+    "url": "https://www2.census.gov/geo/tiger/TIGER2024/TRACT/tl_2024_51_tract.zip (Census tracts of Arlington County, Virginia, county FIPS 013, grouped by hand into 22 regions named after local neighbourhoods, trimmed to the Washington DC seed's border)",
+    "license": "US-PD",
+    "attribution": "U.S. Census Bureau"
+  }
+}
