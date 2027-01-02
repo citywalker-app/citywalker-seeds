@@ -1,0 +1,114 @@
+{
+  "id": "texel_nl",
+  "name": "Texel",
+  "countryCode": "NL",
+  "centerLat": 53.084657,
+  "centerLng": 4.80724,
+  "radiusKm": 12.34,
+  "regions": [
+    {
+      "id": 1,
+      "name": "De Cocksdorp",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 53.0910039,
+        "maxLat": 53.1855699,
+        "minLng": 4.7705326,
+        "maxLng": 4.9084473
+      },
+      "encodedPolyline": "mo`cIudn\\tDxFArAuDzPyDlP{TpcA}Iza@s@vDaAlE_AtFcDfC_@vAcA}CwBfCkJmLoJdZuJyLgC|HIKm@dHk~@xjDS]gBqDiGeHiCgDeB{CwAeB_GgFkBmAyAmAgC{CyAsCyBaBgDoDgAwA}CyEgEiDs@kAiBuDuBgBmBgD}FuHkE}D}AeCsAyCoAuB}C{CqDgFaByAiBuBy@kDaCeIo@uDkA{Ew@kBBcEZmBz@cA`@gAXKVd@M|AVvB|@hA|AO|By@d@_@nBsCp@{AJcEVgDA{@p@hAr@mA^mDQ_A?sCQg@CoCf@I`@~CTf@t@DM{DJuAOs@bAeDmAjBUOAwASoDQg@EmBNiBIwBPa@SYUdA@rAc@bCg@NOhAm@nAaAQw@qBc@M{@}@aAaBVaBe@t@SUw@yCh@{ALyA`AeBdAw@f@KnAtAb@Td@hACeAU_@d@yBpA?f@gB{@xAu@KaAxBk@WwA{AmAfAeAnAk@tAOvAg@D]c@GkCqCgBEoCMw@_@i@g@Le@uAJyDIo@k@e@g@iAm@gEM[wAo@X_ABy@tAuAb@sBu@~B}@t@o@rB\\~@n@NX`@j@bE`@bAt@z@EbENbA`@p@x@VNd@KhBNlAa@{@}AQyAwBsBcLgBgHc@a@{@{AsBaCcCkCmAkBMy@LeBz@WRt@rBlB`Ap@r@Jf@f@|@Rl@Sb@JhA{@eAcA]h@s@LgAOkBeBi@K}A}AcAq@WLG_Ai@sA_AiD{D}C]AyA}@gA@}BxB{@aCNqBn@y@@|BdAUp@s@|@Uz@?nAg@n@Nj@OfAeA`@yAd@M@k@c@m@Ck@_A}CNu@p@d@UmAn@SMScAFeAMiAsCJq@\\?P_Af@w@w@qCe@C[s@QkAd@w@@w@kCiBoB?cDu@y@@sBrAe@|@I~CYd@}A`AwBd@cBCc@wAy@kAgAqCIe@g@a@sAcCL~AnB|CzBjEBp@|@x@dEOpBeAb@Ah@cAI_@m@bAT_BIiB^aA~@k@`BQnCd@fAp@|Bf@Rd@KZmAa@eBAoAxC]vCBrBTrAXDEz@Y\\SfBc@E{AwA^bAq@D_@c@Nt@aBRGZs@M[z@oA^pArApAj@iC~@_AYs@}@a@?Sg@oABbARAjAdAI\\`@m@NGd@^\\Lv@HaAf@Bz@i@nA@{ArANXg@fARl@XY?pARbBI~@TTa@vBo@n@Se@ZO[_@DgCa@DSjBXt@]pA`AJ\\q@z@KEs@Ny@R@LtDS~As@jAo@aAiAOmApBFk@q@EKg@_@f@[_@k@hAc@@B}@c@m@m@|@w@_AQaBApBd@r@K~A{@g@c@w@Ir@YOqABQ\\q@[w@DuBxB{BFoAo@e@kAGeAHyA^kDk@`CKnAHrCb@tAd@b@Pt@_Ab@KdAlBOXPMz@Im@cAA[Zx@hBPvBLKGeCNI\\lAKv@JnAZVf@w@R`A`@BNkBr@RTy@|@i@jA?n@[`AN@r@_@tAj@BTe@tBFKy@k@UKp@KgA_@GFk@a@^a@y@[V}@SKZc@iAxBi@j@b@hBMd@j@RhAv@fAz@Xp@nAh@dDx@p@P|@l@Dj@n@p@GtA{Br@q@RcDRo@`@IbAR|@j@xBxBn@zA[mBk@YqA{C[[kBu@o@EOkAq@QWaCYYYbAIoCz@oAhCZrCj@Vs@HoBn@cA|B}@RJdAa@pBNh@tAjApLF`EXzAx@tAn@^tDv@vB~Bz@dBr@vDfBbI\\v@RbBh@|BfA~BD`@eAtAwAZoBKOm@?oE[}@u@i@Wq@r@u@{Aw@oB_DiAiAmByCy@eCa@o@u@aCg@mAm@y@o@}AqBqCq@yCYIjArFBl@rBjC`BrFnC~H@rASCi@_AYmAGZb@jB`BtBv@tAj@bBf@nDN|BMf@aACy@{BOBp@hDv@nBxAxAn@|B~@`@?g@r@nATnAf@h@b@nBh@SCeAf@p@FqBp@~AnAF`@]FoCPYTeBf@h@l@QUwBLgAv@j@^?l@jBp@tCt@bBfAfAd@tBg@`Cc@h@mAzBkB|EmAnBc@MCkA{Bc@Se@Ls@}@t@e@Uy@kD]?YjCYp@kA`Fm@xBJv@k@zCmAjCqAp@s@@iBUg@c@cE{BqAy@SX|@`B~@~@|@`@nE~ClDrB|Ch@l@d@JtA`@nAx@p@\\z@x@p@TlA@bBw@{@{As@yEwEwH}HmFeFgA{AeC{E_GwGeRyPqFgFkHmGqGoFiCeCaDoCuEwEaF_FqB}BwEaFsAmAeDoDyG}GeCyBmGqGeLaN_FsEyGmFoDgEgBoCsC_EkCaEqJ}JqBqB_BaCyGsN{AoCwDkHoE}HkLyLyEuD{FyEk@u@mAa@oB~DqFjKESfHsNoBSqAa@k@q@McBaBuGw@oDg@uCOcB@oAo@_E_@eDQcFRWz@ZRQN{AFyCCmBS{Dg@cEKqBBuH\\iH^wC~@eEzCcHjDyFnAuAxFyFSw@LUTbAdAaArFoDjEeEjCeDlEcFzBwCnAsBnDeIvBcDtJwKvCwCzC_ClDeBzAKhA]l@rAW`AhBPvK_BNKFwAYG^iAE_BZ]Fv@VPb@o@^eBhAmHx@kBl@y@d@_BfBsCx@g@pAJ@`@w@`@Gr@k@f@nApAl@@vBqBl@Uf@VpAc@x@_Ch@q@OfBo@vAiAv@eA?s@Vi@~@oArAwAvCMrAu@v@n@Xp@Mx@PlCOFtA`@NbAGnAYrB@X^bB_@lJcBnCo@YcDJETzCp@KXm@MyAXDRhA`EyFbHgJDsC?sDyAoGgAgFe@LZk@i@aC?}@g@eAr@b@`AwAn@wAz@_D~AaDQi@`@NdBiCbMaSvAsBp@q@jUmRxB{A~IgFb@y@|CqCh@S~@yAIuBVbA`@TjByAvAiCrAeAnAiBh@?t@i@fB{BZm@bBaAxAoAnAwArBiBhBsB`BcAv@KbAoAjATV`AGxBL|@`@z@Oh@_@s@{@IgAnAm@fBPxDn@hAi@}BC}C`@y@hAeAb@Lf@hAh@OE{Ag@oAHyCEq@[i@Zw@fAm@Xw@fBcBhCeAhDs@JObBLz@TN|Ah@`Ah@sA^fBj@Jx@l@J|@b@ALrAf@t@@h@c@~@c@MB`Ay@fAcA|BmAb@uAjAMd@_AJ[b@q@Jl@Rn@o@j@?dBeB|AYNjEGfA_@vAkA|AoA\\wBwAm@v@qA\\j@DfAs@n@L|@z@j@Bz@Yv@{@v@}Ah@gC`@f@kAbD?j@j@Db@v@z@`@jBK~@c@p@^f@OIe@sAe@d@e@bBiFA_Aa@kAOkAkAgCH{@zAYtAbAJZBfBTl@|B`BO\\^z@Qr@j@`AnBx@j@v@U|B~A^G}BVwAf@u@f@QnAb@XUp@f@@i@q@iBg@]h@Mp@h@v@hCNtAc@_@KxAP|@h@Wx@nNKnxArOjGxJ`EzC~AbEhC`TbMrErCbAlBlRzg@lWhr@~ExMTf@xRl]~@pBf@|CtClTdKtv@dAxH^vArHdPp@jAfGlJjYlc@"
+    },
+    {
+      "id": 2,
+      "name": "De Koog",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 53.0625278,
+        "maxLat": 53.1176622,
+        "minLng": 4.7245506,
+        "maxLng": 4.8031585
+      },
+      "encodedPolyline": "}abcIsth\\mC~FxAjKlFvD~CfIpBdAfDs@lTlMpFiCpFiIRHbA~PvRjJrLqBtAsAb@NZ~KnKbGvM|GfAr@q@rHq@jD~T`RfQtLvGbBlI^?HbI`@UfRfAjBCbBo@lAFdGmG|SIzEkCDc@tYoDQaDfJGvFY`DQhJFFEvD[?OpKN|ATbTxBfJlCn@MvAnA~U|@dPtBl@n@c@dKc@pSmCbFd@^_CzAVr@~ChAlDlA~Ca@~@g@b@_BlCMrA{AlE_@b@Y`Bk@xB_AdFOrBk@hDuArFI~A_BtGyAdE?t@w@~Gm@z@Kz@GtFYbDk@tDeGoDyF_EgEwBcCcBiDmCcC_B{DmByCgCmCmBcEaDsCmCs@]uBa@wAgAkFyFsEqBkDoCsGeGyBiB{B}AgAcAoDaEcF_DeE}Cw@cAoHyGqLsLaD}DuFqFaHeGgCuCkBsCgAaAgEyAaA{@sAcBwFgGw@g@iIoJ{BwBuDkBkA{@mAmBgB{DmBoBcCgBwAoAwDaEeG_GcCeBcCkD_BsCkA}@wJ{IgCcCuCsD}HwH_IaIeAuA_A{AR\\j~@yjDl@eHHJfC}HtJxLnJeZjJlLvBgCbA|C"
+    },
+    {
+      "id": 3,
+      "name": "De Waal",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 53.053241,
+        "maxLat": 53.1007048,
+        "minLng": 4.7861123,
+        "maxLng": 4.8655398
+      },
+      "encodedPolyline": "oq{bIi}t\\nYfINBjOl@jAQl@g@h@oArEyQjG`LvIhPxF~Jl@vBFjBEtIy@bGgApEcCrHw@vD{@|GEr@eAyAoBGuABgBhAsBvHu@n_@gCrC@LONa@xIyAhBy@pB{@dD[rBInA`BjPLzCGpFc@nD{MfFK\\rBbMrBbJwAvE_@vDOzC~AnNVvCsHtLeGrHoEfHdBbEgLzKl@bCZzEFjE|BxFS`E}AvBUHeCeGcO}ZsAcDk@oB}@kEk@wESLq@~Ek@nKc@xCuBfGaAdDuBbF[`A}BbFy@|Ad@zFp@hEl@lCLrAk@hDq@tCFdCX~BnApHvAxJ`AdE|AtDdCGaAhBaCrD}CjDSlAgCxCkADcB~@]r@aAlFq@pAgD|Es@t@iCnD[VkN|BgAs@wM}GoKcG[_Lc@OuArAsLpBwRkJcA_QSIqFhIqFhCmTmMgDr@qBeA_DgImFwDyAkKlC_G^wAbDgC~@uF`AmEr@wD|I{a@zTqcAxDmPtD{P@sAuDyFtIwZrFFlFmS@c@p@s@q@kC{@aCeAaCkBmFwAwEpL}KX[fJqMzKqGcBcJbFmFtChJfGeKjHsKpEoGrBuAbIrTpWmFd@sA`B|@J[_DwZ~AkHdGqHzG]|A|DzAyFvBgJjB}I"
+    },
+    {
+      "id": 4,
+      "name": "Den Burg",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 53.029495,
+        "maxLat": 53.0802529,
+        "minLng": 4.7099074,
+        "maxLng": 4.8423612
+      },
+      "encodedPolyline": "mc~bIexe\\jN}BZWhCoDr@u@fD}Ep@qA`AmF\\s@bB_AjAEfCyCRmA|CkD`CsD`AiBeCF}AuDaAeEwAyJoAqHY_CGeCp@uCj@iDMsAm@mCq@iEe@{Fx@}A|BcFZaAtBcF`AeDtBgGb@yCj@oKp@_FRMj@vE|@jEj@nBrAbDbO|ZdCdGTI|AwBRaE}ByFGkE[{Em@cCfL{KeBcEnEgHdGsHrHuLWwC_BoNN{C^wDvAwEsBcJsBcMJ]zMgFb@oDFqFM{CaBkPHoAZsBz@eDx@qBxAiB`@yINOzFjB|A_ExBbHdA|DbE~M~NaKv@n@ChNIbA{BbJeAjDUvFAhJPtB\\|A|G`NvEpX|@~FjDmAzAy@fF}BfCs@fDFz@{@bAnA\\eFj@iBr@qDr@{EXJv@YBeA\\cARcEdCyArDrC|@u@h@LfB~DzBpCj@jAl@vBr@dFjApMTdFHn@dAbEbIkG^e@rByG`B}DRkC\\cA`@k@rFgGvAuA\\dBnDfN`E_EnHiJa@pVFhHh@jUSxGDxBPdA|AfDD~FDbA`BjAH^]hDi@nUGt@q@tCe@~Dc@xHz@|GYlFYxCD~CxArADz@MzEAbGE`CNrD~A|HBj@]lEBrBUlAsA|D_FdP_@_@cBjFgAlAUr@h@pj@oIfEcHd@_Iq[oC`Bo@}DZ_DKa@oBgAmHzDr@pDaCjM{DlE`BtJqCrByHdJlAvBcGlFeNjEEj@pBjOAfNvCrJaKbPeDaHiG~H{E_AkAgC}ByKStAsA|AKtRsFhJiKbPbDdNbGxXyApC_AnKp@jCXXrFh@vCyD`CxGu@jA`D|Jw@tAw@l@^nDNrCdAj@hEKx@u@rBrA~BnCrAhHjDfBlMtDtFtHl@xJITcBH_AfJXxB|AjFXHbAW@RyB`c@JxfAkAoAq@[_AKfBbBIZ}@SmA`TMSlAuSyEwBqEeAwBJmB[g@_@_EuBCw@mA_@s@s@}Ca@wC{A_BgAu@NoAM{@a@eJkBi@eAyAs@eCy@cAQaEuAk@CaHmAcCgA{Ac@oAo@sD{AuBmAcGsBsAo@qEiCsC}@cAMaCqC_BuAuAq@eCWeAc@j@uDXcDFuFJ{@l@{@v@_H?u@xAeE~AuGH_BtAsFj@iDNsB~@eFj@yBXaB^c@zAmELsA~AmCf@c@`@_AmA_DiAmDs@_D{AW_@~BcFe@qSlCeKb@o@b@uBm@}@ePoA_VLwAmCo@yBgJUcTO}ANqKZ?DwDGGPiJXaDFwF`DgJnDPb@uYjCEH{ElG}SGeGn@mABcBgAkBTgRcIa@?ImI_@wGcBgQuL_UaRp@kDp@sH"
+    },
+    {
+      "id": 5,
+      "name": "Den Hoorn",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 52.9837432,
+        "maxLat": 53.0550455,
+        "minLng": 4.7060337,
+        "maxLng": 4.8275694
+      },
+      "encodedPolyline": "uptbI}vm\\X_AFkAjDPMfI^z[XxGRbAp@~@f@o@W`ApK|NnNdRbH`KvDdFzHzKhGlIbI`LR\\xE|G|GfJxDrFvAhBzLzPpKxNjAtAvBfDn@FtAe@hAgAGkAZe@[cQDoAR}@l@mAd@Pu@rBCjA`@EZdS|CnBb@{Dd@gCvBcHG[oCyCRs@`BjBXmA@q@VCh@~@bEfJPjAzBfFbBz@x@t@Xx@XrDRfGIlGNzF?tMZfBEp@^v@Y\\[s@aK`Jy@pAOjBh@tB\\@l@u@vBmDHLkBxC]v@VXx@y@DPqAtACj@Z`AM`@Zj@tCgGNl@hC_C`@qB^k@PcBZZDhAQnCi@pCc@r@cE`EQl@b@V_@TSjB_@\\ReBa@a@u@pDwCpLQbCe@r@}@zB{@xAsBtE_@j@c@pBU~CSjHLbAh@x@N|@s@dEc@tAkAvA_@bAy@pIcB~M}@lFeEtRgB`HoCjMKl@C`Ca@|CMpCWTk@vFHRKdGYjCGnB\\sAN@XoBVQm@dDh@g@HmB^AWhDk@rCl@gATf@d@G[xAPz@WpAZb@Ad@`@_@Nn@jAgD|@U~@{CtAa@bB}BRcAb@Q`BiDpAsAfDyEr@WNm@fCiC\\_Ar@}@^KFg@dA{ChA}A~@}B~@iETi@hEeSp@}F}AwAk@gC^Sh@xC|AdAr@uDsAwAPW?sDcAL{@x@Uq@p@}@lAm@EiCpEuCb@}Cl@o@ZyATqDc@{DCuBb@oDx@KzAo@h@c@lAcCT_AI_DNm@|Ai@tBIvARhA_Az@a@`@@JrAYfC?v@g@|BV|AJfBObBAnDHtA`@lAC`Ad@~DGl@k@_@]kDAiAUo@i@hE[vE}@tIOrBGpCChH`@vDHbEV|GRnCp@fFQxHNfCVjCh@`Cx@lGTEbAbDV`@^g@hArA`B{Er@Vp@hDL~BXdCU|Bi@dBoAtAPjB~Al@`AvAb@vAb@zD`@vAb@l@t@`@hBWf@sAh@eEt@a@l@f@l@a@z@kBx@]P}@AcAU{Bk@kD_@_DSyGUuCPw@PpAbB|F\\hBfAlEb@`Cp@`IPjJErF[bDO~CIvKFjKHdCf@fB^f@Nx@\\Df@xAdBjLPLd@q@Lo@nAlEdB~D^h@hAx@dD`AhFF\\h@i@^i@hAe@jBeB|DkEpHoEvDaCdBu@bAGd@^CrBqA`E{CrAYpAwBdCqEdBoDlAaDv@mA\\TMj@oC`GkItNoBxCk@XaHzFqDtEuCdCuBrBcBdAu@bBkBzCgC~Cw@hCyAlCmCxCkMzO_EjFkD~BoEnAyDc@}Bo@}Cq@uBUcDC}BD{Az@uCtAI`A`AX~DV`D?jGx@tCFhG]jBk@Nh@Yd@}@d@mAXeE^mDAwDm@{Gk@uDMoIA}BRm@XqBEmA\\yAzAkCNoDn@{IrBwCBq@XwAnAsF~@sAZqBNV|NSAUwNyCEiEc@yAJyDh@qB@wE[sBIaDVqAMwBf@aC?yCu@qBKaG\\UtPMKPeP{Cg@oAs@mBc@aAa@iAAiALkAAwCo@mACyBYqIu@u@Aq@jRMDn@{R{Cw@sAA_Aw@Y}AaCs@c@\\|@NI|@kMoBqEqBs@SsCGsAOwCkAwBi@sA?iCW_@OKyfAxBac@AScAVYI}AkFYyB~@gJbBIHUm@yJuFuHmMuDkDgBsAiH_CoCsBsAy@t@iEJeAk@OsC_@oDv@m@v@uAaD}Jt@kAaCyGwCxDsFi@YYq@kC~@oKxAqCcGyXcDeNhKcPrFiJJuRrA}ARuA|BxKjAfCzE~@hG_IdD`H`KcPwCsJ@gNqBkODk@dNkEbGmFmAwBxHeJpCsBaBuJzDmE`CkMs@qDlH{DnBfAJ`@[~Cn@|DnCaB~Hp[bHe@nIgEi@qj@Ts@fAmAbBkF^^~EePrA}DTmACsB\\mECk@_B}HOsDDaC@cGL{EE{@yAsAE_DXyCXmF{@}Gb@yHd@_Ep@uCFu@h@oU\\iDI_@aBkAEcAE_G}AgDQeAEyBRyGi@kUGiH`@qV"
+    },
+    {
+      "id": 6,
+      "name": "Oosterend",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 53.0650716,
+        "maxLat": 53.1258382,
+        "minLng": 4.8290689,
+        "maxLng": 4.9024953
+      },
+      "encodedPolyline": "ux|bIqwy\\DHoAxBp@~AbAdDrAbH`@xDX|DJtMJ~CjAbK~@zEpAlErB|EbBlChCtCjBzAbB~@vBr@`CX`IVgAjCyAxFwBIX~WOnFi@lFkB|IwBfJ{AxF}A}D{G\\eGpH_BjH~CvZKZaB}@e@rAqWlFcIsTsBtAqEnGkHrKgGdKuCiJcFlFbBbJ{KpGgJpMYZqL|KvAvEjBlFdA`Cz@`Cp@jCq@r@Ab@mFlSsFGuIvZkYmc@gGmJq@kAsHeP_@wAeAyHeKuv@uCmTg@}C_AqByRm]Ug@_FyMmWir@mR{g@cAmBsEsCaTcMcEiC{C_ByJaEsOkGJoxAy@oNFg@Sw@OuA`@J`A~D`AvF^Z~Bt@xDT~CXpBDtATbTb@lOVpF@zGJdGPrDBpT^pKZ`JN|BJdEFjITTR\\]~Hs@^K~A_Df@]~Cv@|Dh@`H{@rAI~Dq@pM}AjG[lFOlFJbGZnGx@hGzA~B|@|DrBjBhAdBrA~Az@vCXfBv@fCjCb@x@^vA`DtK~AjCjMvRdBlChAnC"
+    },
+    {
+      "id": 7,
+      "name": "Oudeschild",
+      "osmId": null,
+      "adminLevel": null,
+      "isPointFallback": false,
+      "boundingBox": {
+        "minLat": 53.0295936,
+        "maxLat": 53.073277,
+        "minLng": 4.8201538,
+        "maxLng": 4.8884071
+      },
+      "encodedPolyline": "uptbI}vm\\oHhJaE~DoDgN]eBwAtAsFfGa@j@]bASjCaB|DsBxG_@d@cIjGeAcEIo@UeFkAqMs@eFm@wBk@kA{BqCgB_Ei@M}@t@sDsCeCxASbE]bACdAw@XYKs@zEs@pDk@hB]dFcAoA{@z@gDGgCr@gF|B{Ax@kDlA}@_GwEqX}GaN]}AQuB@iJTwFdAkDzBcJHcABiNw@o@_O`KcE_NeA}DyBcH}A~D{FkBAMfCsCt@o_@rBwHfBiAtACnBFdAxADs@z@}Gv@wDbCsHfAqEx@cGDuIGkBm@wByF_KwIiPkGaLsExQi@nAm@f@kAPkOm@OCoYgIh@mFNoFY_XvBHxAyFfAkCaIWaCYwBs@cB_AkB{AiCuCcBmCsB}EqAmE_A{EkAcKK_DKuMY}Da@yDsAcHcAeDq@_BnAyBEIn@~A|A`FbAjFx@|Fh@fLJ|@pAdF?d@f@z@jBdBnB?x@}@`AHh@`B`AzAn@@rBs@d@DzAt@l@dA|@bDhDbE`@zFdAlEB|CNdB`@p@h@\\xJJhCEdEUzNuApCO|C[tA?nB^hA}HJYh@l@SfAYOu@|F`CdA|@dA~GrMhInPpHlOhBnDdHlLn@rAb@Ij@sAx@n@jAOrAxDbHzAfC|@v@f@Pd@HvBf@f@f@s@j@ClAnA`FrG~@x@jCvDb@dARxCB|C|@pEj@n@v@Rj@{B`@FDh@w@fE[FeBaA]e@qAcGaCsAFe@qBkAGi@x@kGwHqJs@WsATe@_@aByD{@m@gBo@iEy@}@i@m@xA\\~@pJnO^~@h@TdAcACcD`@a@\\R\\hALhBTZnDtBTTGbAUb@kBiA[pBRhLzFbDF[nH`EzA~@h@|A_B|Bv@xBf@Hz@kAy@_CNQrBvFLDx@yDeBsEHOtA_JVRPhCjA~AtNhMpB`C|CdFnAlCzBpGrF|SbDtLt@bDr@vDt@jF\\bDl@rKpAvVZr@k@j@h@DEj@JbGIlFkDQGjAY~@"
+    }
+  ],
+  "source": {
+    "method": "geojson",
+    "url": "https://service.pdok.nl/lv/bag/wfs/v2_0?service=WFS&version=2.0.0&request=GetFeature&typeNames=bag:woonplaats (the 7 official villages of Texel, cut to the land area of CBS municipality GM0448, wijken-en-buurten-2025, CC BY 4.0; outlines simplified by about 10 m; detached pieces without streets left out)",
+    "license": "CC-BY-4.0",
+    "attribution": "CBS (Centraal Bureau voor de Statistiek); village areas: Kadaster, Basisregistratie Adressen en Gebouwen (CC0)"
+  }
+}
